@@ -1,0 +1,123 @@
+"""Generic calendar fetcher.
+
+Most event sites are built on a handful of systems. Rather than one custom
+scraper per site, this tries the common ones in order and keeps the first
+that returns events:
+
+  1. The Events Calendar (WordPress plugin) REST API
+  2. An iCal feed
+  3. schema.org Event data embedded in the page (JSON-LD)
+
+If a site needs something special later, add a dedicated file in sources/.
+"""
+from __future__ import annotations
+
+import json
+import logging
+from datetime import timedelta
+from urllib.parse import urljoin, urlparse
+
+from bs4 import BeautifulSoup
+
+import config
+from .common import get, make_event, now_local
+from .ical import parse_ics
+
+log = logging.getLogger(__name__)
+
+
+def fetch(src: dict) -> list[dict]:
+    name, url = src["name"], src.get("url", "")
+    for method in (_tribe_api, _ical, _jsonld):
+        try:
+            events = method(src)
+        except Exception as exc:  # noqa: BLE001 — any failure just means "try the next way"
+            log.debug("%s: %s failed: %s", name, method.__name__, exc)
+            continue
+        if events:
+            log.info("%s: %d events via %s", name, len(events), method.__name__.strip("_"))
+            return events
+    log.warning("%s: no events found at %s", name, url)
+    return []
+
+
+def _tribe_api(src):
+    parts = urlparse(src["url"])
+    base = f"{parts.scheme}://{parts.netloc}"
+    start = now_local().date()
+    end = start + timedelta(days=config.DAYS_AHEAD)
+    api = f"{base}/wp-json/tribe/events/v1/events"
+    out, page = [], 1
+    while page <= 5:
+        data = get(api, params={"start_date": str(start), "end_date": str(end),
+                                "per_page": 50, "page": page}).json()
+        for e in data.get("events", []):
+            venue = e.get("venue") or {}
+            if isinstance(venue, list):
+                venue = venue[0] if venue else {}
+            address = ", ".join(x for x in (venue.get("address"), venue.get("city"),
+                                            venue.get("zip")) if x)
+            out.append(make_event(
+                title=e.get("title"), start=e.get("start_date"), end=e.get("end_date"),
+                url=e.get("url"), venue=venue.get("venue", ""), address=address,
+                description=e.get("description", ""), price_text=e.get("cost", ""),
+                source=src["name"], all_day=e.get("all_day", False),
+            ))
+        if not data.get("next_rest_url"):
+            break
+        page += 1
+    return out
+
+
+def _ical(src):
+    url = src.get("ical_url") or (src["url"].rstrip("/") + "/?ical=1")
+    resp = get(url)
+    if "BEGIN:VCALENDAR" not in resp.text[:500]:
+        return []
+    return parse_ics(resp.text, src["name"])
+
+
+def _jsonld(src):
+    soup = BeautifulSoup(get(src["url"]).text, "html.parser")
+    out = []
+    for tag in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(tag.string or "")
+        except (json.JSONDecodeError, TypeError):
+            continue
+        for item in _walk(data):
+            t = item.get("@type")
+            types = t if isinstance(t, list) else [t]
+            if not any(str(x).endswith("Event") for x in types) or not item.get("startDate"):
+                continue
+            loc = item.get("location") or {}
+            if isinstance(loc, list):
+                loc = loc[0] if loc else {}
+            addr = loc.get("address", "") if isinstance(loc, dict) else ""
+            if isinstance(addr, dict):
+                addr = ", ".join(str(addr.get(k, "")) for k in
+                                 ("streetAddress", "addressLocality", "postalCode") if addr.get(k))
+            offers = item.get("offers") or {}
+            if isinstance(offers, list):
+                offers = offers[0] if offers else {}
+            price = offers.get("price", "") if isinstance(offers, dict) else ""
+            out.append(make_event(
+                title=item.get("name"), start=item["startDate"], end=item.get("endDate"),
+                url=urljoin(src["url"], item.get("url", "") or ""),
+                venue=loc.get("name", "") if isinstance(loc, dict) else str(loc),
+                address=addr, description=item.get("description", ""),
+                price_text=("$" + str(price)) if price not in ("", None) else "",
+                source=src["name"],
+            ))
+    return out
+
+
+def _walk(data):
+    if isinstance(data, list):
+        for x in data:
+            yield from _walk(x)
+    elif isinstance(data, dict):
+        yield data
+        for key in ("@graph", "itemListElement", "item", "subEvent"):
+            if key in data:
+                yield from _walk(data[key])
