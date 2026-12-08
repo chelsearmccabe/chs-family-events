@@ -2,8 +2,8 @@ name: Refresh events
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
-  workflow_dispatch:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
   push:
     branches: [main]
     paths: ["**.py", "data/manual_events.csv", "requirements.txt", ".github/workflows/update.yml"]
@@ -20,6 +20,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Put files in their folders (fixes a flat upload; does nothing otherwise)
+        run: |
+          mkdir -p sources data docs
+          for f in __init__.py calendar.py common.py ical.py manual.py; do
+            if [ -f "$f" ]; then git mv -f "$f" sources/; fi
+          done
+          for f in manual_events.csv sample_events.json; do
+            if [ -f "$f" ]; then git mv -f "$f" data/; fi
+          done
+          for f in index.html events.json; do
+            if [ -f "$f" ]; then git mv -f "$f" docs/; fi
+          done
+          if [ -f download ] && [ ! -f .gitignore ]; then git mv download .gitignore; fi
+          if [ -f update.yml ]; then git rm -q update.yml; fi
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -30,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html docs/events.json
+          git add -A
           git diff --cached --quiet && { echo "No changes"; exit 0; }
           git commit -m "Refresh events $(date -u '+%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do git push && exit 0; git pull --rebase origin main; done
