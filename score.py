@@ -107,7 +107,7 @@ def drive_minutes(ev):
     return config.UNKNOWN_DRIVE_MINUTES
 
 
-def enrich(ev, max_drive=None):
+def enrich(ev, max_drive=None, multiplier=1.0, badge=None):
     """Add category, ages, price, drive time, flags and score. Returns None to drop."""
     text = _text(ev)
     if has(text, config.EXCLUDED_KEYWORDS):
@@ -128,6 +128,7 @@ def enrich(ev, max_drive=None):
     cost = price(ev, text)
     score = (weight * fit * config.drive_multiplier(minutes) * config.price_multiplier(cost)
              * config.day_multiplier(start.weekday(), hour))
+    score *= multiplier
     if any(a.lower() in text for a in config.ATTENDED_BEFORE):
         score *= config.ATTENDED_BEFORE_DAMPEN
 
@@ -139,6 +140,7 @@ def enrich(ev, max_drive=None):
         "indoor": has(f"{ev['title']} {ev['venue']}".lower(), INDOOR),
         "register": has_unnegated(text, REGISTER),
         "score": round(min(score, 1.0), 2),
+        "badge": badge,
     })
     return ev if ev["score"] >= config.MIN_SCORE else None
 
@@ -180,6 +182,12 @@ def bucket(events, today: date):
                 continue
             picks.append(ev)
         picks.sort(key=lambda e: e["start"])
-        top = sorted(picks, key=lambda e: -e["score"])[:config.TOP_PICKS]
+        top, titles = [], set()
+        for e in sorted(picks, key=lambda e: -e["score"]):   # one per title in Top picks
+            if e["title"].lower() not in titles:
+                top.append(e)
+                titles.add(e["title"].lower())
+            if len(top) == config.TOP_PICKS:
+                break
         out.append({**w, "events": picks, "top": top})
     return out

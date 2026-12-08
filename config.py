@@ -169,12 +169,13 @@ SOURCES = [
     {"name": "Littles in the Lowcountry", "type": "calendar", "url": "https://littlesinthelowcountry.com/"},
     {"name": "Lowcountry Little Ones", "type": "calendar", "url": "https://lowcountrylittleones.com/events"},
     {"name": "CHS for Less", "type": "calendar", "url": "https://chsforless.com/"},
-    {"name": "CHS Today", "type": "calendar", "url": "https://6amcity.com/sc/charleston/events"},
+    {"name": "CHS Today", "type": "rss", "url": "https://6amcity.com/sc/charleston/events/feed.xml"},
     {"name": "Charleston City Paper", "type": "calendar", "url": "https://charlestoncitypaper.com/"},
     {"name": "City Paper Tickets", "type": "calendar", "url": "https://citypapertickets.com/"},
     {"name": "Charleston Magazine", "type": "calendar", "url": "https://charlestonmag.com/"},
 
     # 2. Official tourism and community calendars
+    # Blocks automated visitors; kept in case that changes.
     {"name": "Explore Charleston", "type": "calendar", "url": "https://www.charlestoncvb.com/events/"},
     {"name": "Experience Mount Pleasant", "type": "calendar", "url": "https://experiencemountpleasant.com/events/"},
     {"name": "Mount Pleasant Made", "type": "calendar", "url": "https://mountpleasantmade.com/holiday/"},
@@ -183,16 +184,17 @@ SOURCES = [
     {"name": "City of Folly Beach", "type": "calendar", "url": "https://www.cityoffollybeach.com/"},
     {"name": "Town of James Island", "type": "calendar", "url": "https://www.jamesislandsc.us/town-hall/town-calendar"},
     {"name": "Daniel Island POA", "type": "calendar", "url": "https://www.dipoa.com/"},
-    {"name": "Charleston County Parks", "type": "calendar", "url": "https://www.ccprc.com/events/"},
+    {"name": "Charleston County Parks", "type": "rss", "url": "https://www.ccprc.com/event/rss/"},
     {"name": "The Refinery CHS", "type": "calendar", "url": "https://www.therefinerychs.com/"},
 
     # Libraries, museums and attractions your monthly docs use often
-    {"name": "Charleston County Library", "type": "calendar",
-     "url": "https://ccplsc.libcal.com/calendar",
-     "ical_url": "https://ccplsc.libcal.com/ical_subscribe.php?src=p&cid=-1"},
+    {"name": "Charleston County Library", "type": "libcal", "url": "https://ccplsc.libcal.com",
+     "audiences_skip": ["Teens", "Adults", "Seniors"]},
     {"name": "Charleston Museum", "type": "calendar", "url": "https://www.charlestonmuseum.org/events/"},
-    {"name": "SC Aquarium", "type": "calendar", "url": "https://scaquarium.org/events/"},
-    {"name": "Kiawah Island Resort", "type": "calendar", "url": "https://kiawahresort.com/events/"},
+    {"name": "SC Aquarium", "type": "calendar", "url": "https://scaquarium.org/calendar-of-events"},
+    # Many resort activities are for resort guests and property owners only.
+    {"name": "Kiawah Island Resort", "type": "calendar", "url": "https://kiawahresort.com/events/",
+     "score_multiplier": 0.8, "badge": "Resort guests — check access"},
 
     # 3. Holiday and Christmas
     {"name": "Christmas in Charleston", "type": "calendar", "url": "https://www.christmasincharleston.com/events/"},
@@ -224,4 +226,5 @@ SOURCES = [
 
 DAYS_AHEAD = 21          # how far ahead to keep events
 REQUEST_TIMEOUT = 15
-USER_AGENT = "Mozilla/5.0 (compatible; chs-family-events/1.0; +https://github.com/)"
+USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")

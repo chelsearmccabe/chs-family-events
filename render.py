@@ -63,6 +63,8 @@ def card(ev, big=False) -> str:
         flags.append('<span class="badge warn">Register ahead</span>')
     if ev["indoor"]:
         flags.append('<span class="badge">Indoor</span>')
+    if ev.get("badge"):
+        flags.append(f'<span class="badge warn">{esc(ev["badge"])}</span>')
     desc = ev["description"]
     if len(desc) > (260 if big else 160):
         desc = desc[: (260 if big else 160)].rsplit(" ", 1)[0] + "…"

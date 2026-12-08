@@ -16,7 +16,7 @@ from pathlib import Path
 import config
 import render
 import score
-from sources import FETCHERS
+from sources import FETCHERS, NOTES
 from sources.common import make_event, now_local
 
 ROOT = Path(__file__).parent
@@ -35,8 +35,10 @@ def fetch_all():
             got = fetcher(src)
         except Exception as exc:  # noqa: BLE001 — one broken source never stops the run
             log.warning("%s failed: %s", src["name"], exc)
+            NOTES[src["name"]] = f"error: {type(exc).__name__}: {str(exc)[:120]}"
             got = []
-        report.append({"source": src["name"], "count": len(got)})
+        note = NOTES.get(src["name"]) or ("ok" if got else "no events")
+        report.append({"source": src["name"], "count": len(got), "note": note})
         events.extend(got)
     return events, report
 
@@ -46,20 +48,27 @@ def load_sample():
     return [make_event(**e) for e in raw], [{"source": "Sample data", "count": len(raw)}]
 
 
+def _norm(title):
+    return re.sub(r"[^a-z0-9]", "", title.lower())
+
+
 def dedupe(events):
-    seen, out = {}, []
-    for ev in events:
-        if not ev["start"]:
-            continue
-        key = (re.sub(r"[^a-z0-9]", "", ev["title"].lower())[:40], ev["start"][:10])
-        if key in seen:
-            prev = seen[key]   # keep the richer record
-            if len(ev["description"]) > len(prev["description"]):
-                out[out.index(prev)] = ev
-                seen[key] = ev
-            continue
-        seen[key] = ev
-        out.append(ev)
+    """Same event listed by two sources: same day, and one title starts like the other."""
+    out = []
+    for ev in sorted((e for e in events if e["start"]), key=lambda e: -len(e["description"])):
+        t, day = _norm(ev["title"]), ev["start"][:10]
+        dup = False
+        for kept in out:
+            if kept["start"][:10] != day:
+                continue
+            k = _norm(kept["title"])
+            short, long_ = sorted((t, k), key=len)
+            same_time = kept["start"][11:16] == ev["start"][11:16] or ev["all_day"] or kept["all_day"]
+            if short and len(short) >= 8 and long_.startswith(short[:max(8, int(len(short) * .8))]) and same_time:
+                dup = True
+                break
+        if not dup:
+            out.append(ev)
     return out
 
 
@@ -74,12 +83,14 @@ def main():
     raw, report = load_sample() if args.sample else fetch_all()
     horizon = today + timedelta(days=config.DAYS_AHEAD)
 
-    max_drive = {s["name"]: s.get("max_drive_minutes") for s in config.SOURCES}
+    by_name = {s["name"]: s for s in config.SOURCES}
     kept = []
     for ev in dedupe(raw):
         d = datetime.fromisoformat(ev["start"]).date()
         if today <= d <= horizon:
-            enriched = score.enrich(ev, max_drive.get(ev["source"]))
+            src = by_name.get(ev["source"], {})
+            enriched = score.enrich(ev, src.get("max_drive_minutes"),
+                                    src.get("score_multiplier", 1.0), src.get("badge"))
             if enriched:
                 kept.append(enriched)
     log.info("%d raw events → %d kept", len(raw), len(kept))
