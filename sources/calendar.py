@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from datetime import timedelta
 from urllib.parse import urljoin, urlparse
 
@@ -26,18 +27,65 @@ from .ical import parse_ics
 log = logging.getLogger(__name__)
 
 
+NOTES: dict[str, str] = {}   # source name -> what happened (shown in events.json)
+
+
 def fetch(src: dict) -> list[dict]:
     name, url = src["name"], src.get("url", "")
-    for method in (_tribe_api, _ical, _jsonld):
+    tried = []
+    for method in (_tribe_api, _ical, _jsonld, _discover):
         try:
             events = method(src)
         except Exception as exc:  # noqa: BLE001 — any failure just means "try the next way"
-            log.debug("%s: %s failed: %s", name, method.__name__, exc)
+            tried.append(f"{method.__name__.strip('_')}: {_short(exc)}")
             continue
         if events:
+            NOTES[name] = f"ok via {method.__name__.strip('_')}"
             log.info("%s: %d events via %s", name, len(events), method.__name__.strip("_"))
             return events
-    log.warning("%s: no events found at %s", name, url)
+        tried.append(f"{method.__name__.strip('_')}: none")
+    NOTES[name] = "; ".join(tried)
+    log.warning("%s: no events (%s)", name, NOTES[name])
+    return []
+
+
+def _short(exc) -> str:
+    resp = getattr(exc, "response", None)
+    if resp is not None:
+        return f"HTTP {resp.status_code}"
+    return type(exc).__name__
+
+
+def _discover(src):
+    """Look on the page for a calendar feed or an events page, then read that."""
+    page_url = src["url"]
+    soup = BeautifulSoup(get(page_url).text, "html.parser")
+    host = urlparse(page_url).netloc.replace("www.", "")
+    feeds, pages = [], []
+    for a in soup.find_all(["a", "link"], href=True):
+        href = urljoin(page_url, a["href"].replace("webcal://", "https://"))
+        low = href.lower()
+        if any(k in low for k in (".ics", "ical=1", "ical_subscribe", "/ical", "outlook-ical")):
+            feeds.append(href)
+        elif (urlparse(href).netloc.replace("www.", "") == host
+              and re.search(r"/(events?|calendar|things-to-do)(/|$|\?)", urlparse(href).path + "/")
+              and href.rstrip("/") != page_url.rstrip("/")):
+            pages.append(href)
+    for feed in dict.fromkeys(feeds):
+        resp = get(feed)
+        if "BEGIN:VCALENDAR" in resp.text[:500]:
+            events = parse_ics(resp.text, src["name"])
+            if events:
+                return events
+    for page in list(dict.fromkeys(pages))[:2]:
+        sub = {**src, "url": page, "ical_url": None}
+        for method in (_ical, _jsonld):
+            try:
+                events = method(sub)
+            except Exception:  # noqa: BLE001
+                continue
+            if events:
+                return events
     return []
 
 
