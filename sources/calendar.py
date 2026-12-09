@@ -126,7 +126,23 @@ def _ical(src):
 
 
 def _jsonld(src):
-    soup = BeautifulSoup(get(src["url"]).text, "html.parser")
+    """Event data embedded in the page. With "pages": N, also reads ?page=2…N
+    (Eventbrite search results come 20 to a page)."""
+    out = _jsonld_page(src, src["url"])
+    for n in range(2, (src.get("pages") or 1) + 1):
+        sep = "&" if "?" in src["url"] else "?"
+        try:
+            more = _jsonld_page(src, f"{src['url']}{sep}page={n}")
+        except Exception:  # noqa: BLE001 — keep what we have if a later page fails
+            break
+        if not more:
+            break
+        out.extend(more)
+    return out
+
+
+def _jsonld_page(src, url):
+    soup = BeautifulSoup(get(url).text, "html.parser")
     out = []
     for tag in soup.find_all("script", type="application/ld+json"):
         try:
@@ -151,7 +167,7 @@ def _jsonld(src):
             price = offers.get("price", "") if isinstance(offers, dict) else ""
             out.append(make_event(
                 title=item.get("name"), start=item["startDate"], end=item.get("endDate"),
-                url=urljoin(src["url"], item.get("url", "") or ""),
+                url=urljoin(url, item.get("url", "") or ""),
                 venue=loc.get("name", "") if isinstance(loc, dict) else str(loc),
                 address=addr, description=item.get("description", ""),
                 price_text=("$" + str(price)) if price not in ("", None) else "",
