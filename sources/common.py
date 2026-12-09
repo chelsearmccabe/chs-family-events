@@ -55,8 +55,14 @@ def clean(text) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+DEAD_HOSTS: set[str] = set()   # sites that timed out or refused this run — skip further calls
+
+
 def get(url, **kwargs):
     """GET with a browser-like identity and one retry for slow or flaky sites."""
+    host = url.split("/")[2] if "://" in url else url
+    if host in DEAD_HOSTS:
+        raise requests.ConnectionError(f"{host} already unreachable this run")
     headers = {"User-Agent": config.USER_AGENT,
                "Accept": "text/html,application/xhtml+xml,application/json,*/*;q=0.8",
                "Accept-Language": "en-US,en;q=0.9", **kwargs.pop("headers", {})}
@@ -70,6 +76,7 @@ def get(url, **kwargs):
             return resp
         except (requests.ConnectionError, requests.Timeout):
             if attempt == 2:
+                DEAD_HOSTS.add(host)
                 raise
             time.sleep(3)
 

@@ -1,4 +1,4 @@
-from . import calendar, fullcalendar, libcal, manual, revize, rss
+from . import calendar, fullcalendar, libcal, manual, revize, rss, runsignup, venue_ical, wprest
 from .common import get, make_event
 from .ical import parse_ics
 
@@ -22,6 +22,9 @@ FETCHERS = {
     "libcal": libcal.fetch,
     "revize": revize.fetch,
     "fullcalendar": fullcalendar.fetch,
+    "wprest": wprest.fetch,
+    "venue_ical": venue_ical.fetch,
+    "runsignup": runsignup.fetch,
     "rss": rss.fetch,
     "manual": manual.fetch,
 }
