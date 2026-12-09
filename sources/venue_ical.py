@@ -13,7 +13,7 @@ from urllib.parse import urljoin
 from .common import get, now_local
 from .ical import parse_ics
 
-MAX_EVENTS = 60
+MAX_EVENTS = 150
 
 
 def fetch(src: dict) -> list[dict]:
@@ -21,7 +21,11 @@ def fetch(src: dict) -> list[dict]:
     pattern = re.compile(src.get("ical_link_pattern", r"/events/ical/[^\"'\s<>]+"))
     today = now_local()
     links = []
-    for month in (today, today.replace(day=1) + timedelta(days=32)):
+    months, first = [], today.replace(day=1)
+    for _ in range(4):                       # this month and the next three
+        months.append(first)
+        first = (first + timedelta(days=32)).replace(day=1)
+    for month in months:
         page = src["month_url"].format(base=base, year=month.year, month=month.month)
         for link in pattern.findall(get(page).text):
             full = urljoin(base + "/", link)

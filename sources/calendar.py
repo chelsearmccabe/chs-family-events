@@ -96,7 +96,7 @@ def _tribe_api(src):
     end = start + timedelta(days=config.DAYS_AHEAD)
     api = f"{base}/wp-json/tribe/events/v1/events"
     out, page = [], 1
-    while page <= 5:
+    while page <= 12:
         data = get(api, params={"start_date": str(start), "end_date": str(end),
                                 "per_page": 50, "page": page}).json()
         for e in data.get("events", []):

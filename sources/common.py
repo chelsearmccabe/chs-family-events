@@ -28,7 +28,7 @@ def make_event(*, title, start, end=None, url="", venue="", address="",
         "url": (url or "").strip(),
         "venue": clean(venue),
         "address": clean(address),
-        "description": clean(description)[:600],
+        "description": tidy_description(clean(description))[:600],
         "price_text": clean(price_text),
         "source": source,
     }
@@ -45,6 +45,22 @@ def to_local(value):
     if value.tzinfo is None:
         value = value.replace(tzinfo=TZ)
     return value.astimezone(TZ)
+
+
+JUNK = [
+    re.compile(r"\bEvent Type:\s*[^:]*?(?=\s+[A-Z][a-z]+:|$)"),     # Holy City Sinner labels
+    re.compile(r"\b(?:Holiday|Link|Website|Tickets|More info):\s*(?:No\b|Yes\b)?\s*"),
+    re.compile(r"https?://\S+"),                                     # bare web addresses
+    re.compile(r"\b(?:Read more|Learn more|Click here|View on site|More details)\b[.…]*", re.I),
+    re.compile(r"[👉📍🎟️🎫]+"),
+]
+
+
+def tidy_description(text: str) -> str:
+    """Strip labels, bare links and 'read more' clutter some feeds put in descriptions."""
+    for pattern in JUNK:
+        text = pattern.sub(" ", text)
+    return re.sub(r"\s+", " ", text).strip(" -–—|:")
 
 
 def clean(text) -> str:

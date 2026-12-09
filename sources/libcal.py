@@ -8,7 +8,7 @@ from __future__ import annotations
 from .common import get, make_event
 
 PER_PAGE = 100
-MAX_PAGES = 10
+MAX_PAGES = 20
 
 
 def fetch(src: dict) -> list[dict]:
