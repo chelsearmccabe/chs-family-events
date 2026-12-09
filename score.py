@@ -186,14 +186,57 @@ def windows(today: date):
     fri, sun = weekend_of(today)
     next_fri, next_sun = fri + timedelta(days=7), sun + timedelta(days=7)
     return [
-        {"id": "this-weekend", "label": "This weekend", "start": fri, "end": sun},
-        {"id": "next-weekend", "label": "Next weekend", "start": next_fri, "end": next_sun},
+        {"id": "this-weekend", "label": "This weekend", "start": fri, "end": sun, "kind": "days"},
+        {"id": "next-weekend", "label": "Next weekend", "start": next_fri, "end": next_sun, "kind": "days"},
         {"id": "weekdays", "label": "Weekdays", "start": today, "end": next_fri - timedelta(days=1),
-         "weekdays_only": True},
+         "weekdays_only": True, "kind": "days"},
+        {"id": "coming-up", "label": "Coming up", "start": next_sun + timedelta(days=1),
+         "end": today + timedelta(days=p_days()), "kind": "weeks"},
     ]
 
 
+def p_days():
+    return config.DAYS_AHEAD
+
+
+def _series_key(ev):
+    """Same event on several days: same title at the same place."""
+    title = re.sub(r"[^a-z0-9]", "", ev["title"].lower())[:40]
+    venue = re.sub(r"[^a-z0-9]", "", (ev["venue"] or ev["address"]).lower())[:20]
+    return title, venue
+
+
+def time_of_day(ev):
+    if ev.get("ongoing") or ev["all_day"]:
+        return "any"
+    h = datetime.fromisoformat(ev["start"]).hour
+    return "morning" if h < 12 else ("afternoon" if h < 17 else "evening")
+
+
+def _collapse(events, all_dates):
+    """One card per series: the best-scoring date represents it, the rest are listed."""
+    groups = {}
+    for ev in events:
+        groups.setdefault(_series_key(ev), []).append(ev)
+    out = []
+    for key, evs in groups.items():
+        evs.sort(key=lambda e: e["start"])
+        rep = dict(max(evs, key=lambda e: (e["score"], -len(e["start"]))))
+        rep = dict(evs[0], score=rep["score"])      # earliest date, best score
+        rep["dates"] = sorted({e["start"][:10] for e in evs})
+        rep["series_dates"] = all_dates.get(key, rep["dates"])
+        rep["tod"] = time_of_day(rep)
+        out.append(rep)
+    return out
+
+
 def bucket(events, today: date, p=config):
+    all_dates = {}
+    for ev in events:
+        if not ev.get("ongoing"):
+            all_dates.setdefault(_series_key(ev), set()).add(ev["start"][:10])
+    all_dates = {k: sorted(v) for k, v in all_dates.items()}
+
     out = []
     for w in windows(today):
         picks, ongoing = [], []
@@ -201,21 +244,47 @@ def bucket(events, today: date, p=config):
             d = datetime.fromisoformat(ev["start"]).date()
             if ev.get("ongoing"):
                 if d <= w["end"] and datetime.fromisoformat(ev["end"]).date() >= w["start"]:
-                    ongoing.append(ev)
+                    ongoing.append(dict(ev, tod="any", dates=[], series_dates=[]))
                 continue
             if not (w["start"] <= d <= w["end"]):
                 continue
             if w.get("weekdays_only") and d.weekday() >= 4:
                 continue
             picks.append(ev)
-        picks.sort(key=lambda e: e["start"])
-        top, titles = [], set()
-        for e in sorted(picks, key=lambda e: -e["score"]):   # one per title in Top picks
-            if e["title"].lower() not in titles:
-                top.append(e)
-                titles.add(e["title"].lower())
-            if len(top) == p.TOP_PICKS:
-                break
-        ongoing.sort(key=lambda e: -e["score"])
-        out.append({**w, "events": picks, "top": top, "ongoing": ongoing})
+
+        cards = _collapse(picks, all_dates)
+        top = sorted(cards, key=lambda e: -e["score"])[:p.TOP_PICKS]
+        top_keys = {_series_key(e) for e in top}
+        rest = [c for c in cards if _series_key(c) not in top_keys]
+
+        tab = {**w, "count": len(cards), "top": top,
+               "ongoing": sorted(ongoing, key=lambda e: -e["score"])}
+        if w["kind"] == "days":
+            days = {}
+            for c in rest:
+                days.setdefault(c["start"][:10], []).append(c)
+            tab["sections"] = [{"date": d, "groups": _by_category(days[d])} for d in sorted(days)]
+        else:
+            weeks = {}
+            for c in rest:
+                d = date.fromisoformat(c["start"][:10])
+                monday = d - timedelta(days=d.weekday())
+                weeks.setdefault(monday, []).append(c)
+            tab["sections"] = [{"week": m, "groups": _by_category(weeks[m], per_group_cap=25)}
+                               for m in sorted(weeks)]
+        out.append(tab)
     return out
+
+
+def _by_category(cards, per_group_cap=None):
+    """Categories in order of their best event; best events first within each."""
+    groups = {}
+    for c in cards:
+        groups.setdefault(c["category"], []).append(c)
+    ordered = []
+    for cat, items in groups.items():
+        items.sort(key=lambda e: (-e["score"], e["start"]))
+        ordered.append({"category": cat, "items": items[:per_group_cap] if per_group_cap else items,
+                        "total": len(items)})
+    ordered.sort(key=lambda g: -g["items"][0]["score"])
+    return ordered

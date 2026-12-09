@@ -22,9 +22,12 @@ what fits, scores it, and publishes a fresh page on GitHub Pages.
 
    Adult-only events, events outside ages 4–10, and anything more than ~50
    minutes away are dropped.
-4. **Render** (`render.py`) writes `docs/index.html`: tabs for this weekend,
-   next weekend and weekdays; top 3 picks per tab; filters for Free,
-   Indoor/rainy day and Register ahead.
+4. **Render** (`render.py`) writes the pages: tabs for this weekend, next weekend,
+   weekdays and "Coming up" (the next 3 months, by week). Each tab has 3 top picks,
+   then each day (or week) grouped by category, with the best 3 shown and the rest
+   behind "Show more". Events that repeat on several days appear once ("Fri, Sat &
+   Sun · runs thru Dec 28"). Search, a category menu, and Free / Indoor / Register
+   ahead / Morning / Afternoon / Evening filters work across everything.
 5. **GitHub Actions** (`.github/workflows/update.yml`) runs all of this every
    3 hours and saves the new page.
 

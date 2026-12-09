@@ -119,6 +119,11 @@ EXCLUDED_KEYWORDS = [
     "21+", "21 and over", "18+", "adults only", "adult only", "bar crawl", "pub crawl",
     "wine tasting", "beer tasting", "burlesque", "comedy roast", "drag brunch",
     "haunted house", "high-scare", "speed dating", "singles",
+    # drinking-focused events (bars, pop-up bars, tastings, tours)
+    "bar", "pop-up bar", "popup bar", "cocktail", "cocktails", "tipsy", "boozy", "happy hour",
+    "mimosa", "mimosas", "margarita", "bourbon", "whiskey", "tequila", "spirits", "wine",
+    "winery", "vineyard", "sip and", "sip &", "sip n", "sip 'n", "pub", "tavern", "brunch crawl",
+    "bottle release", "bottle signing", "tap takeover", "21 & up", "21 and up",
     # government calendars
     "city council", "town council", "committee", "commission", "board of zoning",
     "zoning appeals", "public hearing", "planning commission", "agenda", "office hours",
@@ -306,7 +311,7 @@ SOURCES = [
     #   Removed (websites don't exist): Charleston with Kids, Littles in the Lowcountry, CHS for Less
 ]
 
-DAYS_AHEAD = 21          # how far ahead to keep events
+DAYS_AHEAD = 90          # how far ahead to keep events (about 3 months)
 REQUEST_TIMEOUT = 25
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
