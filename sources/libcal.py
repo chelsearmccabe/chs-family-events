@@ -13,7 +13,6 @@ MAX_PAGES = 10
 
 def fetch(src: dict) -> list[dict]:
     base = src["url"].rstrip("/")
-    skip = {a.lower() for a in src.get("audiences_skip", [])}
     out = []
     for page in range(1, MAX_PAGES + 1):
         data = get(f"{base}/ajax/calendar/list", params={
@@ -23,9 +22,6 @@ def fetch(src: dict) -> list[dict]:
         results = data.get("results") or []
         for e in results:
             audiences = [a.get("name", "") for a in e.get("audiences") or []]
-            # Drop teen/adult-only programs; keep anything that also lists kids or families.
-            if audiences and all(a.lower() in skip for a in audiences):
-                continue
             branch = e.get("campus") or e.get("calendar") or ""
             venue = e.get("location") or ""
             if branch and "library" not in branch.lower():
@@ -35,7 +31,7 @@ def fetch(src: dict) -> list[dict]:
                 ("Category: " + e["categories"]) if e.get("categories") else "",
                 "Registration required." if e.get("registration") else "",
             ) if x)
-            out.append(make_event(
+            ev = make_event(
                 title=e.get("title"),
                 start=e.get("startdt"), end=e.get("enddt"),
                 all_day=e.get("all_day", False),
@@ -44,7 +40,9 @@ def fetch(src: dict) -> list[dict]:
                 description=f"{e.get('description', '')} {extra}",
                 price_text=e.get("registration_cost") or "Free",
                 source=src["name"],
-            ))
+            )
+            ev["audiences"] = audiences   # each page decides which audiences to keep
+            out.append(ev)
         if len(results) < PER_PAGE or page * PER_PAGE >= int(data.get("total_results") or 0):
             break
     return out

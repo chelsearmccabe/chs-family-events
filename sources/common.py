@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import re
+import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -55,10 +56,22 @@ def clean(text) -> str:
 
 
 def get(url, **kwargs):
-    headers = {"User-Agent": config.USER_AGENT, **kwargs.pop("headers", {})}
-    resp = requests.get(url, headers=headers, timeout=config.REQUEST_TIMEOUT, **kwargs)
-    resp.raise_for_status()
-    return resp
+    """GET with a browser-like identity and one retry for slow or flaky sites."""
+    headers = {"User-Agent": config.USER_AGENT,
+               "Accept": "text/html,application/xhtml+xml,application/json,*/*;q=0.8",
+               "Accept-Language": "en-US,en;q=0.9", **kwargs.pop("headers", {})}
+    for attempt in (1, 2):
+        try:
+            resp = requests.get(url, headers=headers, timeout=config.REQUEST_TIMEOUT, **kwargs)
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt == 1:
+                time.sleep(3)
+                continue
+            resp.raise_for_status()
+            return resp
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 2:
+                raise
+            time.sleep(3)
 
 
 def now_local() -> datetime:
