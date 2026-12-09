@@ -7,6 +7,8 @@ from datetime import datetime
 import config
 
 CATEGORY_ICONS = {
+    "Food & drink": "🍤", "Happy hours & nightlife": "🍸", "Markets & shopping": "🛍️", "Outdoors & fitness": "🌿",
+    "Festivals & holidays": "🎉", "Music & shows": "🎶", "Arts & learning": "🖼️",
     "Santa & holiday": "🎄", "Parade & festival": "🎉", "STEAM & crafts": "🎨",
     "Animals & nature": "🐢", "Library & storytime": "📚", "Shows & movies": "🎭",
     "Markets": "🧺", "Music & outdoor fun": "🎶", "Family fun": "⭐",
@@ -24,6 +26,8 @@ def fmt_range(a, b) -> str:
 
 
 def fmt_time(ev) -> str:
+    if ev.get("ongoing"):
+        return ev.get("when_text", "").replace("Through ", "Thru ").split(",", 1)[-1].strip()
     if ev["all_day"]:
         return "All day"
     s = datetime.fromisoformat(ev["start"])
@@ -75,7 +79,7 @@ def card(ev, big=False) -> str:
     return f"""
     <article class="card{' big' if big else ''}" {data}>
       <div class="meta"><span class="cat">{icon} {esc(ev['category'])}</span>
-        <span class="when">{s:%a} · {esc(fmt_time(ev))}</span></div>
+        <span class="when">{"Ongoing" if ev.get("ongoing") else f"{s:%a}"} · {esc(fmt_time(ev))}</span></div>
       <h3>{title_html}</h3>
       <p class="where">{esc(where)}{f' · <span class="drive">~{ev["drive_minutes"]} min drive</span>' if where else ''}</p>
       <div class="badges">{price_badge(ev)}{age_badge(ev)}{''.join(flags)}</div>
@@ -86,7 +90,7 @@ def card(ev, big=False) -> str:
 
 def tab_panel(tab, first) -> str:
     events = tab["events"]
-    if not events:
+    if not events and not tab.get("ongoing"):
         body = '<p class="empty">Nothing found for these dates yet — check back after the next refresh.</p>'
     else:
         top_ids = {id(e) for e in tab["top"]}
@@ -106,11 +110,16 @@ def tab_panel(tab, first) -> str:
             days.append("</div></section>")
         body = (f'<section class="top"><h2>Top picks</h2><div class="grid top-grid">{top}</div></section>'
                 + "".join(days))
+    if tab.get("ongoing"):
+        body += ('<section class="day ongoing"><h2>Ongoing &amp; recurring</h2>'
+                 '<p class="note">Happy hours, weekly nights and runs that span these dates — '
+                 'check which days they run.</p><div class="grid">'
+                 + "".join(card(e) for e in tab["ongoing"]) + "</div></section>")
     return (f'<div class="panel" id="{tab["id"]}" role="tabpanel"{"" if first else " hidden"}>'
             f'{body}<p class="none-match" hidden>No events match that filter.</p></div>')
 
 
-def page(tabs, generated: datetime, report) -> str:
+def page(tabs, generated: datetime, report, p=config, nav=()) -> str:
     buttons = "".join(
         f'<button role="tab" data-tab="{t["id"]}" aria-selected="{"true" if i == 0 else "false"}">'
         f'{esc(t["label"])}<small>{esc(fmt_range(t["start"], t["end"]))} · {len(t["events"])}</small></button>'
@@ -118,7 +127,10 @@ def page(tabs, generated: datetime, report) -> str:
     panels = "".join(tab_panel(t, i == 0) for i, t in enumerate(tabs))
     sources = " · ".join(f'{esc(r["source"])} ({r["count"]})' for r in report)
     updated = generated.strftime("%a %b %-d, %-I:%M %p").replace("AM", "a.m.").replace("PM", "p.m.")
-    return TEMPLATE.format(title=esc(config.SITE_TITLE), tagline=esc(config.SITE_TAGLINE),
+    nav_html = "".join(
+        f'<a href="{esc(href)}"{" aria-current=page" if cur else ""}>{esc(name)}</a>'
+        for name, href, cur in nav) if len(nav) > 1 else ""
+    return TEMPLATE.format(title=esc(p.SITE_TITLE), tagline=esc(p.SITE_TAGLINE), nav=nav_html,
                            updated=esc(updated), buttons=buttons, panels=panels, sources=sources)
 
 
@@ -146,6 +158,11 @@ TEMPLATE = """<!DOCTYPE html>
   h1 {{ font-family: Fraunces, Georgia, serif; font-size: clamp(30px, 5vw, 44px); margin: 0 0 6px; line-height: 1.1; }}
   header p {{ margin: 0; opacity: .9; }}
   header .updated {{ font-size: 14px; opacity: .75; margin-top: 10px; }}
+  .pages {{ display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }}
+  .pages a {{ color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 6px 14px;
+    border-radius: 999px; border: 1px solid rgba(255,255,255,.45); }}
+  .pages a[aria-current] {{ background: #fff; color: var(--marsh); border-color: #fff; }}
+  .pages:empty {{ display: none; }}
   .tabs {{ display: flex; gap: 10px; margin-top: -36px; overflow-x: auto; padding-bottom: 4px; }}
   .tabs button {{ flex: 1 0 auto; min-width: 150px; background: var(--card); border: 2px solid transparent;
     border-radius: var(--radius); padding: 12px 16px; font: 700 16px "Nunito Sans", sans-serif; color: var(--ink);
@@ -177,6 +194,7 @@ TEMPLATE = """<!DOCTYPE html>
   .badge.muted {{ background: #f0ece4; color: var(--soft); }}
   .desc {{ margin: 2px 0 0; font-size: 14px; }}
   .src {{ margin: auto 0 0; padding-top: 4px; font-size: 12px; color: var(--soft); }}
+  .note {{ margin: -6px 0 12px; color: var(--soft); font-size: 14px; }}
   .empty, .none-match {{ background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius);
     padding: 24px; color: var(--soft); text-align: center; margin-top: 24px; }}
   footer {{ margin: 48px 0 32px; font-size: 13px; color: var(--soft); }}
@@ -189,6 +207,7 @@ TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
 <header><div class="wrap">
+  <nav class="pages">{nav}</nav>
   <h1>{title}</h1>
   <p>{tagline}</p>
   <p class="updated">Updated {updated} · refreshes every 3 hours</p>

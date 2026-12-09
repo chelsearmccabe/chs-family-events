@@ -14,6 +14,13 @@ TIMEZONE = "America/New_York"
 # ---------------------------------------------------------------------------
 KID_MIN_AGE = 4
 KID_MAX_AGE = 10
+PAGE_PATH = ""                # the family page is the site's front page
+NAV_LABEL = "Family"          # its link at the top of each page
+# Library programs whose only audiences are these are left off this page.
+SKIP_AUDIENCES = ["Teens", "Adults", "Seniors"]
+KIDS_ONLY_AUDIENCES = []
+KIDS_ONLY_KEYWORDS = []       # (used by the all-around page)
+CATEGORIZE_ON_VENUE = True    # "…Library" in the venue makes it a library event
 
 # ---------------------------------------------------------------------------
 # Home base and rough drive times (minutes) from Johns Island.
@@ -58,7 +65,7 @@ CATEGORIES = {
     "Santa & holiday": {
         "weight": 1.0,
         "keywords": ["santa", "mrs. claus", "grinch", "elf", "christmas", "holiday lights",
-                     "festival of lights", "menorah", "hanukkah", "snow queen", "gingerbread",
+                     "festival of lights", "tree lighting", "menorah", "hanukkah", "snow queen", "gingerbread",
                      "nutcracker", "halloween", "trick-or-treat", "trunk or treat", "easter egg",
                      "egg hunt", "pumpkin"],
     },
@@ -109,6 +116,10 @@ EXCLUDED_KEYWORDS = [
     "21+", "21 and over", "18+", "adults only", "adult only", "bar crawl", "pub crawl",
     "wine tasting", "beer tasting", "burlesque", "comedy roast", "drag brunch",
     "haunted house", "high-scare", "speed dating", "singles",
+    # government calendars
+    "city council", "town council", "committee", "commission", "board of zoning",
+    "zoning appeals", "public hearing", "planning commission", "agenda", "office hours",
+    "cancelled", "canceled", "garbage", "recycling collection", "city offices closed",
 ]
 
 # Recurring things you've already done — they score a bit lower.
@@ -163,56 +174,71 @@ SOURCES = [
 
     # 1. Family activities and local event aggregators
     {"name": "Charleston Moms", "type": "calendar", "url": "https://charlestonmoms.com/calendar/"},
-    {"name": "Charleston Moms Network", "type": "calendar", "url": "https://charlestonmomsnetwork.com/calendar/"},
     {"name": "Kidding Around Charleston", "type": "calendar", "url": "https://kiddingaroundcharleston.com/"},
-    {"name": "Charleston with Kids", "type": "calendar", "url": "https://charlestonwithkids.com/"},
-    {"name": "Littles in the Lowcountry", "type": "calendar", "url": "https://littlesinthelowcountry.com/"},
     {"name": "Lowcountry Little Ones", "type": "calendar", "url": "https://lowcountrylittleones.com/events"},
-    {"name": "CHS for Less", "type": "calendar", "url": "https://chsforless.com/"},
     {"name": "CHS Today", "type": "rss", "url": "https://6amcity.com/sc/charleston/events/feed.xml"},
     {"name": "Charleston City Paper", "type": "calendar", "url": "https://charlestoncitypaper.com/"},
     {"name": "City Paper Tickets", "type": "calendar", "url": "https://citypapertickets.com/"},
     {"name": "Charleston Magazine", "type": "calendar", "url": "https://charlestonmag.com/"},
 
     # 2. Official tourism and community calendars
-    # Blocks automated visitors; kept in case that changes.
-    {"name": "Explore Charleston", "type": "calendar", "url": "https://www.charlestoncvb.com/events/"},
     {"name": "Experience Mount Pleasant", "type": "calendar", "url": "https://experiencemountpleasant.com/events/"},
     {"name": "Mount Pleasant Made", "type": "calendar", "url": "https://mountpleasantmade.com/holiday/"},
     {"name": "Freshfields Village", "type": "calendar", "url": "https://freshfieldsvillage.com/events/"},
     {"name": "Visit Folly Beach", "type": "calendar", "url": "https://visitfolly.com/annual-events/"},
-    {"name": "City of Folly Beach", "type": "calendar", "url": "https://www.cityoffollybeach.com/"},
-    {"name": "Town of James Island", "type": "calendar", "url": "https://www.jamesislandsc.us/town-hall/town-calendar"},
     {"name": "Daniel Island POA", "type": "calendar", "url": "https://www.dipoa.com/"},
     {"name": "Charleston County Parks", "type": "rss", "url": "https://www.ccprc.com/event/rss/"},
     {"name": "The Refinery CHS", "type": "calendar", "url": "https://www.therefinerychs.com/"},
 
-    # Libraries, museums and attractions your monthly docs use often
-    {"name": "Charleston County Library", "type": "libcal", "url": "https://ccplsc.libcal.com",
-     "audiences_skip": ["Teens", "Adults", "Seniors"]},
-    {"name": "Charleston Museum", "type": "calendar", "url": "https://www.charlestonmuseum.org/events/"},
-    {"name": "SC Aquarium", "type": "calendar", "url": "https://scaquarium.org/calendar-of-events"},
-    # Many resort activities are for resort guests and property owners only.
-    {"name": "Kiawah Island Resort", "type": "calendar", "url": "https://kiawahresort.com/events/",
-     "score_multiplier": 0.8, "badge": "Resort guests — check access"},
-
-    # 3. Holiday and Christmas
-    {"name": "Christmas in Charleston", "type": "calendar", "url": "https://www.christmasincharleston.com/events/"},
-    {"name": "The Charleston Santa", "type": "calendar", "url": "https://thecharlestonsanta.com/"},
-    # Worth-the-drive: kept even though it's ~2 hours away
-    {"name": "Brookgreen Gardens", "type": "calendar", "url": "https://www.brookgreen.org/events/",
-     "max_drive_minutes": 150},
-
-    # 4. Event discovery and ticket platforms
+    # Event discovery and ticket platforms (some runs get blocked; that's OK)
     {"name": "Eventbrite — Charleston", "type": "calendar", "url": "https://www.eventbrite.com/d/sc--charleston/events/"},
     {"name": "Eventbrite — West Ashley", "type": "calendar", "url": "https://www.eventbrite.com/d/sc--charleston/west-ashley/"},
     {"name": "Eventbrite — Johns Island", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/johns-island/"},
     {"name": "Eventbrite — James Island", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/james-island/"},
     {"name": "Eventbrite — Folly Beach", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/folly-beach/"},
     {"name": "Eventbrite — Wadmalaw", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/wadmalaw-island/"},
+    {"name": "Holy City Sinner", "type": "ical", "urls": [
+        "https://www.trumba.com/calendars/holycitysinner.ics",
+        "https://www.trumba.com/calendars/holy-city-sinner.ics",
+        "https://mylonews.trumba.com/calendars/holycitysinner.ics"]},
+    {"name": "Explore Charleston", "type": "calendar", "url": "https://www.charlestoncvb.com/events/"},
+    {"name": "Charleston Moms Network", "type": "calendar", "url": "https://charlestonmomsnetwork.com/calendar/"},
+    {"name": "Christmas in Charleston", "type": "calendar", "url": "https://www.christmasincharleston.com/events/"},
+    {"name": "Conservancy of the Sea Islands", "type": "calendar", "url": "https://conservancyoftheseaislands.org/"},
+    {"name": "Charleston Museum", "type": "calendar", "url": "https://www.charlestonmuseum.org/events/"},
+
+    # City and town calendars (meetings and room bookings are skipped)
+    {"name": "City of Folly Beach", "type": "revize", "url": "https://www.cityoffollybeach.com",
+     "webspace": "follybeachsc", "revize_host": "//builder1.revize.com"},
+    {"name": "City of North Charleston", "type": "revize", "url": "https://www.northcharleston.org",
+     "webspace": "cityofnorthcharleston", "revize_host": "//cms2.revize.com"},
+    {"name": "Town of James Island", "type": "fullcalendar", "url": "https://www.jamesislandsc.us",
+     "venue": "Town of James Island, 1122 Dills Bluff Rd, James Island 29412"},
+    {"name": "City of Isle of Palms", "type": "fullcalendar", "url": "https://www.isleofpalms.gov",
+     "venue": "Isle of Palms"},
+    {"name": "Town of Mount Pleasant", "type": "ical", "urls": [
+        f"https://www.tompsc.com/common/modules/iCalendar/iCalendar.aspx?catID={c}&feed=calendar"
+        for c in (14, 27, 34, 41)]},   # Main, Recreation, Recreation Programs, Police Youth Programs
+    # Covers Johns Island, West Ashley and Daniel Island
+    {"name": "City of Charleston", "type": "ical", "urls": [
+        f"https://www.charleston-sc.gov/common/modules/iCalendar/iCalendar.aspx?catID={c}&feed=calendar"
+        for c in (37, 22, 23, 25)]},   # Events, Recreation, Cultural Affairs, Keep Charleston Beautiful
+
+    # Libraries, museums and attractions your monthly docs use often
+    {"name": "Charleston County Library", "type": "libcal", "url": "https://ccplsc.libcal.com"},
+    {"name": "SC Aquarium", "type": "calendar", "url": "https://scaquarium.org/calendar-of-events"},
+    # Many resort activities are for resort guests and property owners only.
+    {"name": "Kiawah Island Resort", "type": "calendar", "url": "https://kiawahresort.com/events/",
+     "score_multiplier": 0.8, "badge": "Resort guests — check access"},
+
+    # 3. Holiday and Christmas
+    {"name": "The Charleston Santa", "type": "calendar", "url": "https://thecharlestonsanta.com/"},
+    # Worth-the-drive: kept even though it's ~2 hours away
+    {"name": "Brookgreen Gardens", "type": "calendar", "url": "https://www.brookgreen.org/events/",
+     "max_drive_minutes": 150},
+
 
     # 5. Volunteer opportunities
-    {"name": "Conservancy of the Sea Islands", "type": "calendar", "url": "https://conservancyoftheseaislands.org/"},
     {"name": "CHS Today Volunteer Guide", "type": "calendar",
      "url": "https://6amcity.com/sc/charleston/things-to-do/volunteer-opportunities-charleston-sc"},
 
@@ -220,11 +246,12 @@ SOURCES = [
     {"name": "Tattooed Moose", "type": "calendar", "url": "https://www.tattooedmoose.com/"},
 
     # Not fetched automatically (check by hand, then add to data/manual_events.csv):
-    #   Instagram #christmasincharleston, Charleston Moms Network Linktree,
-    #   Christmas in Charleston "Spread the Joy" statue map, Palmetto Parents (URL unconfirmed)
+    #   Social / no feed: Instagram #christmasincharleston, Charleston Moms Network Linktree,
+    #     "Spread the Joy" statue map, Palmetto Parents (URL unconfirmed)
+    #   Removed (websites don't exist): Charleston with Kids, Littles in the Lowcountry, CHS for Less
 ]
 
 DAYS_AHEAD = 21          # how far ahead to keep events
-REQUEST_TIMEOUT = 15
+REQUEST_TIMEOUT = 25
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")

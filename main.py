@@ -13,6 +13,7 @@ import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+import allround
 import config
 import render
 import score
@@ -72,6 +73,16 @@ def dedupe(events):
     return out
 
 
+# The pages this site builds. To add another, copy allround.py and list it here.
+PAGES = [config, allround]
+
+
+def _rel(here, there):
+    """Link from one page to another (pages live at docs/ or docs/<PAGE_PATH>/)."""
+    up = "../" if here.PAGE_PATH else ""
+    return up + (there.PAGE_PATH + "/" if there.PAGE_PATH else "") or "./"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sample", action="store_true")
@@ -84,24 +95,33 @@ def main():
     horizon = today + timedelta(days=config.DAYS_AHEAD)
 
     by_name = {s["name"]: s for s in config.SOURCES}
-    kept = []
-    for ev in dedupe(raw):
-        d = datetime.fromisoformat(ev["start"]).date()
-        if today <= d <= horizon:
+    def in_range(ev):
+        start = datetime.fromisoformat(ev["start"]).date()
+        if ev.get("ongoing"):                       # repeating series: still running?
+            return datetime.fromisoformat(ev["end"]).date() >= today and start <= horizon
+        return today <= start <= horizon
+
+    upcoming = [ev for ev in dedupe(raw) if in_range(ev)]
+    generated = now_local()
+
+    for p in PAGES:
+        kept = []
+        for ev in upcoming:
             src = by_name.get(ev["source"], {})
             enriched = score.enrich(ev, src.get("max_drive_minutes"),
-                                    src.get("score_multiplier", 1.0), src.get("badge"))
+                                    src.get("score_multiplier", 1.0), src.get("badge"), p=p)
             if enriched:
                 kept.append(enriched)
-    log.info("%d raw events → %d kept", len(raw), len(kept))
-
-    tabs = score.bucket(kept, today)
-    DOCS.mkdir(exist_ok=True)
-    (DOCS / "index.html").write_text(render.page(tabs, now_local(), report), encoding="utf-8")
-    (DOCS / "events.json").write_text(json.dumps(
-        {"generated": now_local().isoformat(), "sources": report, "events": kept},
-        indent=2, default=str), encoding="utf-8")
-    log.info("Wrote docs/index.html")
+        out_dir = DOCS / p.PAGE_PATH if p.PAGE_PATH else DOCS
+        out_dir.mkdir(parents=True, exist_ok=True)
+        tabs = score.bucket(kept, today, p)
+        nav = [(q.NAV_LABEL, _rel(p, q), q is p) for q in PAGES]
+        (out_dir / "index.html").write_text(render.page(tabs, generated, report, p, nav),
+                                            encoding="utf-8")
+        (out_dir / "events.json").write_text(json.dumps(
+            {"generated": generated.isoformat(), "sources": report, "events": kept},
+            indent=2, default=str), encoding="utf-8")
+        log.info("%s: %d raw → %d kept → %s/index.html", p.SITE_TITLE, len(raw), len(kept), out_dir)
 
 
 if __name__ == "__main__":

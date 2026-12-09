@@ -44,17 +44,17 @@ def _text(ev):
                      ev["price_text"]]).lower()
 
 
-def categorize(ev, text):
+def categorize(ev, text, p=config):
     """Title decides first; if the title says nothing, use the full listing."""
     for hay in (ev["title"].lower(), text):
         best, weight = None, 0.0
-        for name, cat in config.CATEGORIES.items():
+        for name, cat in p.CATEGORIES.items():
             if cat["weight"] > weight and has(hay, cat["keywords"]):
                 best, weight = name, cat["weight"]
         if best:
             return best, weight
-    if has(text, config.KID_FRIENDLY_KEYWORDS):
-        return "Family fun", config.KID_SIGNAL_DEFAULT_WEIGHT
+    if p.KID_FRIENDLY_KEYWORDS and has(text, p.KID_FRIENDLY_KEYWORDS):
+        return "Family fun", p.KID_SIGNAL_DEFAULT_WEIGHT
     return None, 0.0
 
 
@@ -76,14 +76,18 @@ def age_range(text):
     return None
 
 
-def age_fit(ages):
+def age_fit(ages, p=config):
+    if p.KID_MIN_AGE is None:           # all-around page: no kids' window
+        if ages and ages[1] <= p.KIDS_ONLY_MAX_AGE:
+            return p.KIDS_ONLY_MULTIPLIER
+        return 1.0
     if ages is None:
         return 0.9
     lo, hi = ages
-    overlap = min(hi, config.KID_MAX_AGE) - max(lo, config.KID_MIN_AGE)
+    overlap = min(hi, p.KID_MAX_AGE) - max(lo, p.KID_MIN_AGE)
     if overlap < 0:
         return 0.0
-    span = config.KID_MAX_AGE - config.KID_MIN_AGE
+    span = p.KID_MAX_AGE - p.KID_MIN_AGE
     return 0.75 + 0.25 * min(1.0, (overlap + 1) / (span + 1)) if span else 1.0
 
 
@@ -99,38 +103,57 @@ def price(ev, text):
     return None
 
 
-def drive_minutes(ev):
+def drive_minutes(ev, p=config):
     hay = f"{ev['venue']} {ev['address']} {ev['title']} {ev['description']}".lower()
-    for needle, minutes in config.AREA_DRIVE_MINUTES:
+    for needle, minutes in p.AREA_DRIVE_MINUTES:
         if needle in hay:
             return minutes
-    return config.UNKNOWN_DRIVE_MINUTES
+    return p.UNKNOWN_DRIVE_MINUTES
 
 
-def enrich(ev, max_drive=None, multiplier=1.0, badge=None):
-    """Add category, ages, price, drive time, flags and score. Returns None to drop."""
+def audience_fit(ev, p=config):
+    """Library programs list audiences (Children, Teens, Adults…)."""
+    aud = [a.lower() for a in ev.get("audiences") or []]
+    if not aud:
+        return 1.0
+    if p.SKIP_AUDIENCES and all(a in {x.lower() for x in p.SKIP_AUDIENCES} for a in aud):
+        return 0.0
+    if p.KIDS_ONLY_AUDIENCES and all(a in {x.lower() for x in p.KIDS_ONLY_AUDIENCES} for a in aud):
+        return p.KIDS_ONLY_MULTIPLIER
+    return 1.0
+
+
+def enrich(ev, max_drive=None, multiplier=1.0, badge=None, p=config):
+    """Add category, ages, price, drive time, flags and score. Returns None to drop.
+    `p` is the page's settings: config (family page) or allround (all-around page)."""
+    ev = dict(ev)                       # each page scores its own copy
     text = _text(ev)
-    if has(text, config.EXCLUDED_KEYWORDS):
+    if has(text, p.EXCLUDED_KEYWORDS):
         return None
-    category, weight = categorize(ev, text)
+    cat_text = text if p.CATEGORIZE_ON_VENUE else " ".join(
+        [ev["title"], ev["description"], ev["price_text"]]).lower()
+    category, weight = categorize(ev, cat_text, p)
     if category is None:
         return None
     ages = age_range(text)
-    fit = age_fit(ages)
+    fit = age_fit(ages, p) * audience_fit(ev, p)
+    if p.KIDS_ONLY_KEYWORDS and fit > p.KIDS_ONLY_MULTIPLIER and has(
+            f"{ev['title']} {ev['description']}".lower(), p.KIDS_ONLY_KEYWORDS):
+        fit = p.KIDS_ONLY_MULTIPLIER
     if fit == 0:
         return None
-    minutes = drive_minutes(ev)
-    if minutes > (max_drive or config.MAX_DRIVE_MINUTES):
+    minutes = drive_minutes(ev, p)
+    if minutes > max(max_drive or 0, p.MAX_DRIVE_MINUTES):
         return None
 
     start = datetime.fromisoformat(ev["start"])
     hour = None if ev["all_day"] else start.hour
     cost = price(ev, text)
-    score = (weight * fit * config.drive_multiplier(minutes) * config.price_multiplier(cost)
-             * config.day_multiplier(start.weekday(), hour))
+    day = 0.9 if ev.get("ongoing") else p.day_multiplier(start.weekday(), hour)
+    score = weight * fit * p.drive_multiplier(minutes) * p.price_multiplier(cost) * day
     score *= multiplier
-    if any(a.lower() in text for a in config.ATTENDED_BEFORE):
-        score *= config.ATTENDED_BEFORE_DAMPEN
+    if any(a.lower() in text for a in p.ATTENDED_BEFORE):
+        score *= p.ATTENDED_BEFORE_DAMPEN
 
     ev.update({
         "category": category,
@@ -142,7 +165,7 @@ def enrich(ev, max_drive=None, multiplier=1.0, badge=None):
         "score": round(min(score, 1.0), 2),
         "badge": badge,
     })
-    return ev if ev["score"] >= config.MIN_SCORE else None
+    return ev if ev["score"] >= p.MIN_SCORE else None
 
 
 # ---------------------------------------------------------------------------
@@ -170,12 +193,16 @@ def windows(today: date):
     ]
 
 
-def bucket(events, today: date):
+def bucket(events, today: date, p=config):
     out = []
     for w in windows(today):
-        picks = []
+        picks, ongoing = [], []
         for ev in events:
             d = datetime.fromisoformat(ev["start"]).date()
+            if ev.get("ongoing"):
+                if d <= w["end"] and datetime.fromisoformat(ev["end"]).date() >= w["start"]:
+                    ongoing.append(ev)
+                continue
             if not (w["start"] <= d <= w["end"]):
                 continue
             if w.get("weekdays_only") and d.weekday() >= 4:
@@ -187,7 +214,8 @@ def bucket(events, today: date):
             if e["title"].lower() not in titles:
                 top.append(e)
                 titles.add(e["title"].lower())
-            if len(top) == config.TOP_PICKS:
+            if len(top) == p.TOP_PICKS:
                 break
-        out.append({**w, "events": picks, "top": top})
+        ongoing.sort(key=lambda e: -e["score"])
+        out.append({**w, "events": picks, "top": top, "ongoing": ongoing})
     return out

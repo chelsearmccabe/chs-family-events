@@ -40,6 +40,17 @@ is discovery-only: check the organizer's announcement, then add the event to
 The page footer and `docs/events.json` show how many events each source returned
 on the latest run; a 0 means that site needs a dedicated reader in `sources/`.
 
+## Two pages
+
+Every run builds two pages from the same events:
+
+- **Family** (`docs/index.html`): settings in `config.py`, kids ages 4–10 near Johns Island.
+- **Everything** (`docs/all/index.html`): settings in `allround.py`. Food & drink, markets and
+  outdoors rank first, the whole Charleston area, all-ages events only.
+
+`allround.py` starts from `config.py` and changes only what differs. To add a third
+page, copy `allround.py`, give it a new `PAGE_PATH`, and add it to `PAGES` in `main.py`.
+
 ## Changing what shows up
 
 Everything is in `config.py`:
@@ -62,8 +73,15 @@ Open `data/manual_events.csv` on GitHub, click the pencil, and add a line:
 Santa at the Farm,2026-12-19 10:00,2026-12-19 13:00,Legare Farms,Johns Island SC 29455,Free,https://example.com,Hayrides and photos with Santa,
 ```
 
-Columns: `title, start, end, venue, address, price, url, description, source`.
+Columns: `title, start, end, venue, address, price, url, description, source, repeat, until`.
 Save, and the page rebuilds within a minute or two.
+
+For something that repeats, like a favorite happy hour, enter the first date and times once
+and set `repeat` to `weekdays`, `weekends`, `daily` or `weekly` (`until` is optional):
+
+```
+Oyster Happy Hour,2026-12-07 16:00,2026-12-07 18:00,Bowens Island Restaurant,Bowens Island SC,$1 oysters,,Half-price drinks,,weekdays,2027-03-31
+```
 
 ## Publishing on GitHub Pages (one time)
 
