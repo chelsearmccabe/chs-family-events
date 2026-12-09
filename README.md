@@ -30,7 +30,7 @@ what fits, scores it, and publishes a fresh page on GitHub Pages.
 
 ## Sources
 
-38 calendars are listed in `config.SOURCES`, grouped as: family aggregators
+About 70 calendars across Charleston County and Summerville are listed in `config.SOURCES`, grouped as: family aggregators
 (Charleston Moms, Kidding Around Charleston, CHS for Less…), official tourism and
 town calendars, libraries/museums/attractions, holiday guides, Eventbrite area
 searches, volunteer groups and venues. Social media (e.g. #christmasincharleston)

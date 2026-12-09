@@ -39,6 +39,8 @@ AREA_DRIVE_MINUTES = [
     ("north charleston", 35), ("29405", 35), ("29406", 35), ("29418", 35),
     ("daniel island", 40), ("isle of palms", 45), ("sullivan", 40),
     ("summerville", 50), ("goose creek", 50),
+    ("bowens island", 15), ("ladson", 45), ("hanahan", 40),
+    ("cane bay", 60), ("moncks corner", 60),
     ("brookgreen", 120), ("murrells inlet", 120), ("myrtle beach", 120),
     ("charleston", 25),  # generic fallback
 ]
@@ -71,7 +73,8 @@ CATEGORIES = {
     },
     "Parade & festival": {
         "weight": 0.95,
-        "keywords": ["parade", "festival", "fair", "carnival", "fireworks", "block party"],
+        "keywords": ["parade", "festival", "fair", "carnival", "fireworks", "block party",
+                     "fun run", "kids run", "kids' run", "kids fun run", "family walk", "1 mile"],
     },
     "STEAM & crafts": {
         "weight": 0.95,
@@ -223,6 +226,58 @@ SOURCES = [
     {"name": "City of Charleston", "type": "ical", "urls": [
         f"https://www.charleston-sc.gov/common/modules/iCalendar/iCalendar.aspx?catID={c}&feed=calendar"
         for c in (37, 22, 23, 25)]},   # Events, Recreation, Cultural Affairs, Keep Charleston Beautiful
+
+    {"name": "Town of Summerville", "type": "ical", "urls": [
+        f"https://www.summervillesc.gov/common/modules/iCalendar/iCalendar.aspx?catID={c}&feed=calendar"
+        for c in (29, 31, 14)]},   # Approved Special Events, Parks & Rec Programs, Main
+    {"name": "Summerville DREAM", "type": "calendar", "url": "https://summervilledream.org/events/"},
+    {"name": "What's Up Summerville", "type": "calendar", "url": "https://www.whatsupsummerville.com/events/"},
+    {"name": "Town of Kiawah Island", "type": "calendar", "url": "https://www.kiawahisland.org/events/"},
+    {"name": "Town of Seabrook Island", "type": "calendar", "url": "https://www.townofseabrookisland.org/events.html"},
+    {"name": "Town of Sullivan's Island", "type": "calendar", "url": "https://sullivansisland-sc.com/calendar"},
+
+    # Venues and theaters
+    {"name": "North Charleston Coliseum & PAC", "type": "venue_ical",
+     "url": "https://www.northcharlestoncoliseumpac.com",
+     "month_url": "{base}/events/calendar/{year}/{month}?v=2&detail_partial=modules%2Fevents%2Fpartials%2Ffull_page_calendar_event_item",
+     "venue": "North Charleston Coliseum & PAC, 5001 Coliseum Dr, North Charleston 29418"},
+    {"name": "Charleston Gaillard Center", "type": "calendar", "url": "https://gaillardcenter.org/events/"},
+    {"name": "Charleston Music Hall", "type": "calendar", "url": "https://charlestonmusichall.com/calendar/"},
+    {"name": "Charleston Stage", "type": "calendar", "url": "https://www.charlestonstage.com/"},
+    {"name": "Pour House", "type": "calendar", "url": "https://charlestonpourhouse.com/"},
+    {"name": "Charleston Symphony", "type": "calendar", "url": "https://www.charlestonsymphony.org/events/"},
+    {"name": "Palmetto City Ballet", "type": "calendar", "url": "https://palmettocityballet.org/"},
+    {"name": "Woolfe Street Playhouse", "type": "calendar", "url": "https://www.woolfestreetplayhouse.com/"},
+    {"name": "Gibbes Museum of Art", "type": "calendar", "url": "https://www.gibbesmuseum.org/events/"},
+    {"name": "Charleston Library Society", "type": "calendar", "url": "https://charlestonlibrarysociety.org/events/"},
+
+    # Attractions, gardens, farms and animals
+    {"name": "Children's Museum of the Lowcountry", "type": "calendar", "url": "https://explorecml.org/events/"},
+    {"name": "Charleston Animal Society", "type": "calendar", "url": "https://charlestonanimalsociety.org/events/"},
+    {"name": "Charleston Parks Conservancy", "type": "calendar", "url": "https://www.charlestonparksconservancy.org/calendar/"},
+    {"name": "Patriots Point", "type": "calendar", "url": "https://www.patriotspoint.org/events"},
+    {"name": "Middleton Place", "type": "calendar", "url": "https://www.middletonplace.org/news-and-events/events/"},
+    {"name": "Magnolia Plantation", "type": "calendar", "url": "https://www.magnoliaplantation.com/events/"},
+    {"name": "Drayton Hall", "type": "calendar", "url": "https://www.draytonhall.org/events/"},
+    {"name": "Boone Hall Plantation", "type": "wprest", "url": "https://boonehallplantation.com",
+     "post_types": ["special_event", "education_program"],
+     "venue": "Boone Hall Plantation, Mount Pleasant 29464"},
+    {"name": "Charleston Tea Garden", "type": "calendar", "url": "https://www.charlestonteagarden.com/events"},
+    {"name": "Full Circle Farm", "type": "calendar", "url": "https://fullcirclefarm.cc/"},
+    {"name": "Sea Island Farmers Market", "type": "calendar", "url": "https://www.seaislandfarmersmarket.com/"},
+    {"name": "Lowcountry Local First", "type": "calendar", "url": "https://lowcountrylocalfirst.org/events/"},
+
+    # Food, drink and breweries
+    {"name": "Firefly Distillery", "type": "wprest", "url": "https://fireflydistillery.com",
+     "post_types": ["event"], "venue": "Firefly Distillery, 6775 Bears Bluff Rd, Wadmalaw Island 29487"},
+    {"name": "Holy City Brewing", "type": "calendar", "url": "https://holycitybrewing.com/"},
+    {"name": "Edmund's Oast Brewing", "type": "calendar", "url": "https://www.edmundsoast.com/events"},
+    {"name": "Low Tide Brewing", "type": "calendar", "url": "https://lowtidebrewing.com/events/"},
+
+    # Races, fun runs and walks
+    {"name": "RunSignup races", "type": "runsignup",
+     "cities": ["Charleston", "Mount Pleasant", "North Charleston", "Johns Island", "James Island",
+                "Folly Beach", "Isle of Palms", "Kiawah Island", "Daniel Island", "Summerville"]},
 
     # Libraries, museums and attractions your monthly docs use often
     {"name": "Charleston County Library", "type": "libcal", "url": "https://ccplsc.libcal.com"},

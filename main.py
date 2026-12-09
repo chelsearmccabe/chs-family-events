@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import logging
 import re
@@ -25,22 +26,27 @@ DOCS = ROOT / "docs"
 log = logging.getLogger("main")
 
 
+def _fetch_one(src):
+    fetcher = FETCHERS.get(src["type"])
+    if not fetcher:
+        log.warning("Unknown source type %s", src["type"])
+        return src, []
+    try:
+        return src, fetcher(src)
+    except Exception as exc:  # noqa: BLE001 — one broken source never stops the run
+        log.warning("%s failed: %s", src["name"], exc)
+        NOTES[src["name"]] = f"error: {type(exc).__name__}: {str(exc)[:120]}"
+        return src, []
+
+
 def fetch_all():
+    """Fetch every source, several at a time, and report how each did."""
     events, report = [], []
-    for src in config.SOURCES:
-        fetcher = FETCHERS.get(src["type"])
-        if not fetcher:
-            log.warning("Unknown source type %s", src["type"])
-            continue
-        try:
-            got = fetcher(src)
-        except Exception as exc:  # noqa: BLE001 — one broken source never stops the run
-            log.warning("%s failed: %s", src["name"], exc)
-            NOTES[src["name"]] = f"error: {type(exc).__name__}: {str(exc)[:120]}"
-            got = []
-        note = NOTES.get(src["name"]) or ("ok" if got else "no events")
-        report.append({"source": src["name"], "count": len(got), "note": note})
-        events.extend(got)
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for src, got in pool.map(_fetch_one, config.SOURCES):   # keeps config order
+            note = NOTES.get(src["name"]) or ("ok" if got else "no events")
+            report.append({"source": src["name"], "count": len(got), "note": note})
+            events.extend(got)
     return events, report
 
 

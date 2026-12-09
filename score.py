@@ -138,7 +138,7 @@ def enrich(ev, max_drive=None, multiplier=1.0, badge=None, p=config):
     ages = age_range(text)
     fit = age_fit(ages, p) * audience_fit(ev, p)
     if p.KIDS_ONLY_KEYWORDS and fit > p.KIDS_ONLY_MULTIPLIER and has(
-            f"{ev['title']} {ev['description']}".lower(), p.KIDS_ONLY_KEYWORDS):
+            ev["title"].lower(), p.KIDS_ONLY_KEYWORDS):      # title says it's for kids
         fit = p.KIDS_ONLY_MULTIPLIER
     if fit == 0:
         return None
