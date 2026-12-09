@@ -104,9 +104,16 @@ def price(ev, text):
 
 
 def drive_minutes(ev, p=config):
-    hay = f"{ev['venue']} {ev['address']} {ev['title']} {ev['description']}".lower()
-    for needle, minutes in p.AREA_DRIVE_MINUTES:
-        if needle in hay:
+    place = f"{ev['venue']} {ev['address']}".lower()
+    for needle, minutes in p.AREA_DRIVE_MINUTES:          # 1. a local town in the address
+        if needle in place:
+            return minutes
+    for needle, minutes in p.FAR_DRIVE_MINUTES:           # 2. a far-away town in the address
+        if needle in place:
+            return minutes
+    text = f"{ev['title']} {ev['description']}".lower()
+    for needle, minutes in p.AREA_DRIVE_MINUTES:          # 3. a local town mentioned anywhere
+        if needle in text:
             return minutes
     return p.UNKNOWN_DRIVE_MINUTES
 
@@ -128,7 +135,9 @@ def enrich(ev, max_drive=None, multiplier=1.0, badge=None, p=config):
     `p` is the page's settings: config (family page) or allround (all-around page)."""
     ev = dict(ev)                       # each page scores its own copy
     text = _text(ev)
-    if has(text, p.EXCLUDED_KEYWORDS):
+    # Judge exclusions on what the event is, not where: "Brunch with Santa" at a
+    # pub can be a family event; "Holiday Cocktail Night" anywhere is not.
+    if has(f"{ev['title']} {ev['description']} {ev['price_text']}".lower(), p.EXCLUDED_KEYWORDS):
         return None
     cat_text = text if p.CATEGORIZE_ON_VENUE else " ".join(
         [ev["title"], ev["description"], ev["price_text"]]).lower()

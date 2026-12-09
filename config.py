@@ -44,6 +44,20 @@ AREA_DRIVE_MINUTES = [
     ("brookgreen", 120), ("murrells inlet", 120), ("myrtle beach", 120),
     ("charleston", 25),  # generic fallback
 ]
+# Elsewhere in South Carolina — statewide searches like Eventbrite's include these.
+# Only checked against an event's address, after the local list above finds nothing,
+# so "Aiken-Rhett House, Charleston" still counts as Charleston.
+FAR_DRIVE_MINUTES = [
+    ("walterboro", 55), ("edisto", 60), ("st. george", 60), ("georgetown", 80),
+    ("pawleys island", 100), ("orangeburg", 90), ("beaufort", 90), ("saint helena", 95),
+    ("st. helena", 95), ("bluffton", 110), ("hilton head", 120), ("okatie", 100),
+    ("hardeeville", 110), ("columbia", 120), ("lexington", 130), ("irmo", 130),
+    ("neeses", 100), ("santee", 75), ("sumter", 120), ("florence", 120), ("aiken", 150),
+    ("conway", 120), ("surfside", 120), ("north myrtle", 130), ("little river", 140),
+    ("rock hill", 180), ("fort mill", 180), ("lake wylie", 180), ("greenville", 210),
+    ("greer", 210), ("spartanburg", 210), ("boiling springs", 210), ("anderson", 220),
+    ("clemson", 220), ("simpsonville", 210), ("savannah", 120), ("charlotte", 200),
+]
 MAX_DRIVE_MINUTES = 50          # farther than this is dropped
 UNKNOWN_DRIVE_MINUTES = 30      # assumed when no area matches
 
@@ -199,12 +213,12 @@ SOURCES = [
     {"name": "The Refinery CHS", "type": "calendar", "url": "https://www.therefinerychs.com/"},
 
     # Event discovery and ticket platforms (some runs get blocked; that's OK)
-    {"name": "Eventbrite — Charleston", "type": "calendar", "url": "https://www.eventbrite.com/d/sc--charleston/events/"},
-    {"name": "Eventbrite — West Ashley", "type": "calendar", "url": "https://www.eventbrite.com/d/sc--charleston/west-ashley/"},
-    {"name": "Eventbrite — Johns Island", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/johns-island/"},
-    {"name": "Eventbrite — James Island", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/james-island/"},
-    {"name": "Eventbrite — Folly Beach", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/folly-beach/"},
-    {"name": "Eventbrite — Wadmalaw", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/wadmalaw-island/"},
+    {"name": "Eventbrite — Charleston", "type": "calendar", "url": "https://www.eventbrite.com/d/sc--charleston/events/", "pages": 30},
+    {"name": "Eventbrite — West Ashley", "type": "calendar", "url": "https://www.eventbrite.com/d/sc--charleston/west-ashley/", "pages": 5},
+    {"name": "Eventbrite — Johns Island", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/johns-island/", "pages": 50},
+    {"name": "Eventbrite — James Island", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/james-island/", "pages": 5},
+    {"name": "Eventbrite — Folly Beach", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/folly-beach/", "pages": 5},
+    {"name": "Eventbrite — Wadmalaw", "type": "calendar", "url": "https://www.eventbrite.com/d/united-states--south-carolina/wadmalaw-island/", "pages": 5},
     {"name": "Holy City Sinner", "type": "ical", "urls": [
         "https://www.trumba.com/calendars/holycitysinner.ics",
         "https://www.trumba.com/calendars/holy-city-sinner.ics",
@@ -278,6 +292,9 @@ SOURCES = [
     {"name": "Holy City Brewing", "type": "calendar", "url": "https://holycitybrewing.com/"},
     {"name": "Edmund's Oast Brewing", "type": "calendar", "url": "https://www.edmundsoast.com/events"},
     {"name": "Low Tide Brewing", "type": "calendar", "url": "https://lowtidebrewing.com/events/"},
+
+    {"name": "Charleston Sports Pub", "type": "popmenu", "url": "https://www.charlestonsportspub.com/events",
+     "venue_prefix": "Charleston Sports Pub ", "skip_locations": ["Greenville", "Clemson"]},
 
     # Races, fun runs and walks
     {"name": "RunSignup races", "type": "runsignup",

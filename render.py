@@ -7,7 +7,7 @@ from datetime import datetime
 import config
 
 CATEGORY_ICONS = {
-    "Food & drink": "🍤", "Happy hours & nightlife": "🍸", "Markets & shopping": "🛍️", "Outdoors & fitness": "🌿",
+    "Food & drink": "🍤", "Happy hours & nightlife": "🍸", "Trivia & games": "🧠", "Markets & shopping": "🛍️", "Outdoors & fitness": "🌿",
     "Festivals & holidays": "🎉", "Music & shows": "🎶", "Arts & learning": "🖼️",
     "Santa & holiday": "🎄", "Parade & festival": "🎉", "STEAM & crafts": "🎨",
     "Animals & nature": "🐢", "Library & storytime": "📚", "Shows & movies": "🎭",

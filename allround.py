@@ -27,11 +27,17 @@ KIDS_ONLY_KEYWORDS = ["kids", "kid's", "children", "children's", "child", "toddl
 CATEGORIZE_ON_VENUE = False
 
 CATEGORIES = {
+    "Trivia & games": {
+        "weight": 1.0,
+        "keywords": ["trivia", "music trivia", "pub quiz", "quiz night", "bingo", "music bingo",
+                     "drag bingo", "game night", "games night", "name that tune", "jeopardy",
+                     "family feud", "the office trivia", "friends trivia", "disney trivia"],
+    },
     "Happy hours & nightlife": {
         "weight": 1.0,
         "keywords": ["happy hour", "happy hours", "half-price", "half price", "drink specials",
-                     "oyster happy hour", "$1 oysters", "wine down", "trivia", "music trivia",
-                     "bingo", "karaoke", "tap takeover", "rooftop", "oyster roast",
+                     "oyster happy hour", "$1 oysters", "wine down",
+                     "karaoke", "tap takeover", "rooftop", "oyster roast",
                      "industry night", "ladies night", "date night", "after work"],
     },
     "Food & drink": {
