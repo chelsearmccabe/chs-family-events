@@ -22,6 +22,11 @@
   h1 { font-family: Fraunces, Georgia, serif; font-size: clamp(30px, 5vw, 44px); margin: 0 0 6px; line-height: 1.1; }
   header p { margin: 0; opacity: .9; }
   header .updated { font-size: 14px; opacity: .75; margin-top: 10px; }
+  .pages { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+  .pages a { color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 6px 14px;
+    border-radius: 999px; border: 1px solid rgba(255,255,255,.45); }
+  .pages a[aria-current] { background: #fff; color: var(--marsh); border-color: #fff; }
+  .pages:empty { display: none; }
   .tabs { display: flex; gap: 10px; margin-top: -36px; overflow-x: auto; padding-bottom: 4px; }
   .tabs button { flex: 1 0 auto; min-width: 150px; background: var(--card); border: 2px solid transparent;
     border-radius: var(--radius); padding: 12px 16px; font: 700 16px "Nunito Sans", sans-serif; color: var(--ink);
@@ -53,6 +58,7 @@
   .badge.muted { background: #f0ece4; color: var(--soft); }
   .desc { margin: 2px 0 0; font-size: 14px; }
   .src { margin: auto 0 0; padding-top: 4px; font-size: 12px; color: var(--soft); }
+  .note { margin: -6px 0 12px; color: var(--soft); font-size: 14px; }
   .empty, .none-match { background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius);
     padding: 24px; color: var(--soft); text-align: center; margin-top: 24px; }
   footer { margin: 48px 0 32px; font-size: 13px; color: var(--soft); }
@@ -65,12 +71,13 @@
 </head>
 <body>
 <header><div class="wrap">
+  <nav class="pages"><a href="./" aria-current=page>Family</a><a href="all/">Everything</a></nav>
   <h1>Charleston Family Events</h1>
   <p>Family outings around Johns Island &amp; the Lowcountry · ages 4–10</p>
-  <p class="updated">Updated Wed Dec 9, 6:34 a.m. · refreshes every 3 hours</p>
+  <p class="updated">Updated Wed Dec 9, 11:12 a.m. · refreshes every 3 hours</p>
 </div></header>
 <main class="wrap">
-  <nav class="tabs" role="tablist"><button role="tab" data-tab="this-weekend" aria-selected="true">This weekend<small>Dec 11–13 · 145</small></button><button role="tab" data-tab="next-weekend" aria-selected="false">Next weekend<small>Dec 18–20 · 84</small></button><button role="tab" data-tab="weekdays" aria-selected="false">Weekdays<small>Dec 9–17 · 105</small></button></nav>
+  <nav class="tabs" role="tablist"><button role="tab" data-tab="this-weekend" aria-selected="true">This weekend<small>Dec 11–13 · 156</small></button><button role="tab" data-tab="next-weekend" aria-selected="false">Next weekend<small>Dec 18–20 · 94</small></button><button role="tab" data-tab="weekdays" aria-selected="false">Weekdays<small>Dec 9–17 · 192</small></button></nav>
   <div class="filters" role="group" aria-label="Filter events">
     <button data-filter="all" aria-pressed="true">All</button>
     <button data-filter="free" aria-pressed="false">Free</button>
@@ -78,6 +85,15 @@
     <button data-filter="register" aria-pressed="false">Register ahead</button>
   </div>
   <div class="panel" id="this-weekend" role="tabpanel"><section class="top"><h2>Top picks</h2><div class="grid top-grid">
+    <article class="card big" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Sat · 12 p.m.–1 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545989" target="_blank" rel="noopener">Adult Fun Day: Crafts, Puzzles, Word Games and More</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Baxter-Patrick Library – Let your hair down and enjoy a fun afternoon with friends and family! Audience: Adults Category: Games/Activities</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card big" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
         <span class="when">Sat · 1 p.m.–2 p.m.</span></div>
@@ -95,15 +111,6 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge">Ages 6–16</span><span class="badge">Indoor</span></div>
       <p class="desc">Do you want to catch `em all?! Join us for our Pokémon Trade Hour! Meet other Pokémon Trainers, show off your favorites, compare/trade cards, and maybe even battle! Geared towards ages 6-16. Audience: Kids &amp; Families, Teens Category: Games/Activities</p>
       <p class="src">via Charleston County Library</p>
-    </article>
-    <article class="card big" data-free="1" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
-        <span class="when">Sat · 9 a.m.–11 a.m.</span></div>
-      <h3><a href="https://charlestonmoms.com/event/breakfast-with-santa-at-tides-folly-beach/" target="_blank" rel="noopener">Breakfast with Santa at Tides Folly Beach</a></h3>
-      <p class="where">Tides Hotel · <span class="drive">~25 min drive</span></p>
-      <div class="badges"><span class="badge free">Free</span></div>
-      <p class="desc">Santa’s coming to the beach! Enjoy a magical oceanfront Breakfast with Santa, festive treats and family Christmas fun on Folly Beach. On Saturday, December 12th, gather the family for a merry morning filled with a delicious holiday breakfast, festive cheer,…</p>
-      <p class="src">via Charleston Moms</p>
     </article></div></section><section class="day"><h2>Friday, December 11</h2><div class="grid">
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -231,6 +238,15 @@
       <p class="desc">Hip-hip-POOH-ray! Winnie the Pooh turns 100! Celebrate Pooh and pals at a Hundred-Acre Wood birthday bash! Ages 5 and under. Audience: Kids &amp; Families…</p>
       <p class="src">via Charleston County Library</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Fri · 10 a.m.–12 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17885001" target="_blank" rel="noopener">Mah Jongg at the Folly Library</a></h3>
+      <p class="where">Folly Beach, Folly Beach Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Open play sessions. All levels welcome. Audience: Adults Category: Community Engagement, Games/Activities</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Fri · 11 a.m.–8 p.m.</span></div>
@@ -276,6 +292,15 @@
       <p class="desc">Take on our weekly challenge! A fun, hands-on activity for curious minds. Free with museum admission. 🎟️ Cost: Free with museum admission. 📍 Location:…</p>
       <p class="src">via Kidding Around Charleston</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Fri · 2 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17558951" target="_blank" rel="noopener">Wando Cinema: Jingle All the Way</a></h3>
+      <p class="where">Wando - Community Room B, Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO MOUNT PLEASANT LIBRARY - Community Room B - This holiday comedy follows a father (played by Arnold Schwarzenegger) as he races to find a popular toy.…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="1" data-indoor="1" data-register="1">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Fri · 2:30 p.m.–4 p.m.</span></div>
@@ -302,6 +327,15 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Join Curator of Natural History Matthew Gibson on Fridays from 3:30 – 4:30 PM in the Bunting Natural History Gallery lab. He will be on hand to share projects…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Fri · 3:30 p.m.–4:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545977" target="_blank" rel="noopener">Sound Bath</a></h3>
+      <p class="where">Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Relax and restore with the soothing vibrations of crystal singing bowls. Please bring a mat, blanket, pillow, or anything else you need to get cozy. Audience:…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
@@ -529,6 +563,15 @@
       <p class="src">via Freshfields Village</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🧺 Markets</span>
+        <span class="when">Sat · 12 a.m.</span></div>
+      <h3><a href="https://www.eventbrite.com/e/charleston-drag-bruch-holiday-spectacular-party-tickets-1991166035212" target="_blank" rel="noopener">Charleston Drag Bruch Holiday Spectacular Party</a></h3>
+      <p class="where">49 S Market St · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      
+      <p class="src">via Eventbrite — Charleston</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
         <span class="when">Sat · 6 a.m.–7:45 a.m.</span></div>
       <h3><a href="https://kiawahresort.com/event/packet-pick-up-3/" target="_blank" rel="noopener">Packet Pick-up</a></h3>
@@ -590,6 +633,15 @@
       <div class="badges"><span class="badge muted">Price not listed</span><span class="badge warn">Resort guests — check access</span></div>
       <p class="desc">On your mark, get set, go… to our 48th Annual Marathon on Kiawah Island, where 26.2 miles (or 13.1 miles) has never looked so beautiful. Enjoy the ultimate…</p>
       <p class="src">via Kiawah Island Resort</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Sat · 9 a.m.–11 a.m.</span></div>
+      <h3><a href="https://charlestonmoms.com/event/breakfast-with-santa-at-tides-folly-beach/" target="_blank" rel="noopener">Breakfast with Santa at Tides Folly Beach</a></h3>
+      <p class="where">Tides Hotel · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Santa’s coming to the beach! Enjoy a magical oceanfront Breakfast with Santa, festive treats and family Christmas fun on Folly Beach. On Saturday, December…</p>
+      <p class="src">via Charleston Moms</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
@@ -728,6 +780,15 @@
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 10:30 a.m.–12:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17562054" target="_blank" rel="noopener">Tech Team Help Lab</a></h3>
+      <p class="where">Baxter-Patrick James Island, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Whether you need help using your laptop, smartphone, tablet, or getting started with CCPL’s downloadable and streaming services, our tech librarian is here to…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Sat · 10:30 a.m.–11:15 a.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/18132135" target="_blank" rel="noopener">Yoga for Kids</a></h3>
       <p class="where">Otranto Road, Otranto Road Library · <span class="drive">~30 min drive</span></p>
@@ -852,6 +913,15 @@
       <p class="desc">Add some sparkle to your holidays with a free family photo session provided by local photographer, Fabrice Jean-Gilles of Jean-Gilles Photography! All…</p>
       <p class="src">via Charleston County Library</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 12 p.m.–5 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17551993" target="_blank" rel="noopener">Wando METinee: Samson et Dalila</a></h3>
+      <p class="where">Wando - Community Room B, Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO MOUNT PLEASANT - Community Room B - Sacred, scandalous, and irresistibly alluring, Saint-Saëns’s spectacular take on the biblical hero of legendary…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Sat · 12 p.m.</span></div>
@@ -860,6 +930,24 @@
       <div class="badges"><span class="badge free">Free</span></div>
       <p class="desc">Santa&#x27;s favorite beach town rolls out the holiday cheer! Line up along Center Street for floats, marching bands and community groups, then follow the fun to…</p>
       <p class="src">via Kidding Around Charleston</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="1">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 1 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17849012" target="_blank" rel="noopener">Dungeons &amp; Dragons Game Night</a></h3>
+      <p class="where">Main at Morrison - Second Floor Programming Room, Main at Morrison Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge warn">Register ahead</span><span class="badge">Indoor</span></div>
+      <p class="desc">Fans and first-timers are invited to join us for a dive into the world of Dungeons and Dragons! We&#x27;ll be playing short, one-shot campaigns within the Forgotten…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 1 p.m.–3:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/16948470" target="_blank" rel="noopener">Twilight Saga Saturdays...&quot;Breaking Dawn Part Two&quot;</a></h3>
+      <p class="where">Mt. Pleasant - Community Room, Mt. Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Things get even more chaotic in Breaking Dawn – Part 2 with vampire politics, supernatural powers, and one unforgettable final showdown. Join us for themed…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -933,6 +1021,24 @@
       <p class="desc">All new for 2026! Brad and Jennifer Moranz have delighted audiences of all ages with their holiday musical show featuring some of the country’s most talented…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Sat · 2 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17032922" target="_blank" rel="noopener">Hook, Yarn, and Thimble</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Let’s make some progress on our “Works in Progress”. Bring your current knitting, crochet, or sewing project into the Hurd / St. Andrews Library and make some…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 2 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18032322" target="_blank" rel="noopener">Knit, Stitch, and Crochet at West Ashley Library</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join your fellow yarn &amp; fiber enthusiasts for a chance to socialize and work on your projects. All skill levels and crafts welcome! Audience: Adults Category:…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
         <span class="when">Sat · 2:30 p.m.–10 p.m.</span></div>
@@ -941,6 +1047,15 @@
       <div class="badges"><span class="badge">From $26</span><span class="badge warn">Resort guests — check access</span></div>
       <p class="desc">Beginning at 2:30pm Following the race, join us at the Treehouse Activity Center in Night Heron Park for a post-event celebration. Enjoy beer on tap and casual…</p>
       <p class="src">via Kiawah Island Resort</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 3 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/15844709" target="_blank" rel="noopener">Adult Book Discussion</a></h3>
+      <p class="where">Dorchester - Community Room, Dorchester Road Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Dorchester Road - Bring one of your favorite books (from any genre) to discuss with the group and learn about the book discussion themes that will be featured…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -1051,22 +1166,13 @@
       <p class="src">via Eventbrite — Johns Island</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
-        <span class="when">Sun · 12 a.m.</span></div>
-      <h3><a href="https://www.eventbrite.com/e/smokey-sundays-tickets-2000314869622" target="_blank" rel="noopener">Smokey Sundays</a></h3>
-      <p class="where">New Realm Brewing Co., Island Park Drive, Charleston, SC, USA · <span class="drive">~40 min drive</span></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">Daniel Island is getting BBQ. Join us every Sunday starting September 20th for an all-day BBQ menu!</p>
-      <p class="src">via Eventbrite — Wadmalaw</p>
-    </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Sun · 12 a.m.</span></div>
-      <h3><a href="https://www.eventbrite.com/e/cookies-with-santa-tickets-2003161453832" target="_blank" rel="noopener">Cookies with Santa</a></h3>
-      <p class="where">Mercantile &amp; Mash · <span class="drive">~25 min drive</span></p>
+      <h3><a href="https://www.eventbrite.com/e/seafields-by-bishop-gadsden-team-member-christmas-party-2026-tickets-2005223258746" target="_blank" rel="noopener">Seafields by Bishop Gadsden Team Member Christmas Party 2026</a></h3>
+      <p class="where">Sea Island Mini Golf &amp; Arcade · <span class="drive">~5 min drive</span></p>
       <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">Join us Sunday, December 13 for our annual Cookies with Santa celebration!</p>
-      <p class="src">via Eventbrite — Charleston</p>
+      <p class="desc">Join the Bishop Gadsden team at Seafields for a fun, in-person Christmas party in 2026!</p>
+      <p class="src">via Eventbrite — Wadmalaw</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -1076,6 +1182,15 @@
       <div class="badges"><span class="badge muted">Price not listed</span></div>
       
       <p class="src">via Freshfields Village</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Sun · 12 a.m.</span></div>
+      <h3><a href="https://www.eventbrite.com/e/cookies-with-santa-tickets-2003161453832" target="_blank" rel="noopener">Cookies with Santa</a></h3>
+      <p class="where">Mercantile &amp; Mash · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      
+      <p class="src">via Eventbrite — Charleston</p>
     </article>
     <article class="card" data-free="1" data-indoor="0" data-register="1">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -1321,15 +1436,6 @@
       <p class="src">via Kidding Around Charleston</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
-        <span class="when">Sun · 4 p.m.</span></div>
-      <h3><a href="https://www.citypapertickets.com/events/186874521/charleston-men-s-chorus-gloria-a-christmas-celebration" target="_blank" rel="noopener">Charleston Men’s Chorus - Gloria! A Christmas Celebration</a></h3>
-      <p class="where">St. Philips Church · <span class="drive">~25 min drive</span></p>
-      <div class="badges"><span class="badge">From $32</span></div>
-      <p class="desc">There is nothing quite like Christmas in Charleston, and the Charleston Men’s Chorus - Gloria! A Christmas Celebration has become a beloved way to celebrate…</p>
-      <p class="src">via City Paper Tickets</p>
-    </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🧺 Markets</span>
         <span class="when">Sun · 5 p.m.–8 p.m.</span></div>
       <h3><a href="https://charlestonmoms.com/event/holidays-on-hutson/2026-12-13/" target="_blank" rel="noopener">Holidays on Hutson</a></h3>
@@ -1383,6 +1489,15 @@
       <p class="desc">Hop in the car with your family and friends and follow a picturesque path through thousands of brilliant, twinkling lights. Proceeds benefit local charities.…</p>
       <p class="src">via Charleston Moms</p>
     </article></div></section><p class="none-match" hidden>No events match that filter.</p></div><div class="panel" id="next-weekend" role="tabpanel" hidden><section class="top"><h2>Top picks</h2><div class="grid top-grid">
+    <article class="card big" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Sat · 11 a.m.–12 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17546003" target="_blank" rel="noopener">Murderous Yarns</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">We knit, crochet, sew, and listen to true crime podcasts...and there are cookies. Drop in with a project to work on or just come for the crime! Audience: Adults Category: Crafts/Hobbies</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card big" data-free="1" data-indoor="1" data-register="1">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Fri · All day</span></div>
@@ -1400,15 +1515,6 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Baxter-Patrick Library – Join us for a special family storytime to get you in the holiday spirit! Audience: Kids &amp; Families Category: Family Literacy, Storytimes</p>
       <p class="src">via Charleston County Library</p>
-    </article>
-    <article class="card big" data-free="1" data-indoor="1" data-register="0">
-      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
-        <span class="when">Fri · 3:30 p.m.–4:30 p.m.</span></div>
-      <h3><a href="https://charlestonmoms.com/event/fossil-friday/2026-12-18/" target="_blank" rel="noopener">Fossil Friday</a></h3>
-      <p class="where">The Charleston Museum · <span class="drive">~25 min drive</span></p>
-      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
-      <p class="desc">Join Curator of Natural History Matthew Gibson on Fridays from 3:30 – 4:30 PM in the Bunting Natural History Gallery lab. He will be on hand to share projects currently being worked on and to help identify your fossil finds. This program is for children of…</p>
-      <p class="src">via Charleston Moms</p>
     </article></div></section><section class="day"><h2>Friday, December 18</h2><div class="grid">
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -1455,6 +1561,15 @@
       <p class="desc">The American Alligator is a guest favorite and one of our most intriguing wildlife species. Join a naturalist as we visit some gator habitats and learn how…</p>
       <p class="src">via Kiawah Island Resort</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Fri · 10 a.m.–12 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17885002" target="_blank" rel="noopener">Mah Jongg at the Folly Library</a></h3>
+      <p class="where">Folly Beach, Folly Beach Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Open play sessions. All levels welcome. Audience: Adults Category: Community Engagement, Games/Activities</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Fri · 11 a.m.–8 p.m.</span></div>
@@ -1462,6 +1577,33 @@
       <p class="where">Hotel Bennett · <span class="drive">~25 min drive</span></p>
       <div class="badges"><span class="badge muted">Price not listed</span></div>
       <p class="desc">Experience Chef Remy’s beloved tradition of creating a life-size gingerbread house. The house is crafted from 320lbs of gingerbread and 120lbs of royal icing,…</p>
+      <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Fri · 1 p.m.–3 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17739902" target="_blank" rel="noopener">Teen Movie Day</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Celebrate the start of winter break with a movie! Snacks and popcorn will be provided. Audience: Teens Category: Films</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Fri · 2 p.m.–3:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17874966" target="_blank" rel="noopener">Science Friday Book Club</a></h3>
+      <p class="where">Main at Morrison - Second Floor Programming Room, Main at Morrison Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Charleston County Public Library is proud to partner with the Science Friday podcast to host the Science Friday Book Club! Please join us in person where we…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Fri · 3:30 p.m.–4:30 p.m.</span></div>
+      <h3><a href="https://charlestonmoms.com/event/fossil-friday/2026-12-18/" target="_blank" rel="noopener">Fossil Friday</a></h3>
+      <p class="where">The Charleston Museum · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join Curator of Natural History Matthew Gibson on Fridays from 3:30 – 4:30 PM in the Bunting Natural History Gallery lab. He will be on hand to share projects…</p>
       <p class="src">via Charleston Moms</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
@@ -1564,6 +1706,15 @@
       <p class="src">via Charleston Moms</p>
     </article></div></section><section class="day"><h2>Saturday, December 19</h2><div class="grid">
     <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Sat · 12 a.m.</span></div>
+      <h3><a href="https://www.eventbrite.com/e/drag-queen-sip-and-paint-charleston-the-drag-queen-paint-experience-tickets-1042051824057" target="_blank" rel="noopener">Drag Queen Sip and Paint Charleston The Drag Queen Paint experience</a></h3>
+      <p class="where">30 Ann St · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Drag Queen Sip N Paint by Sip and Paint USA Welcome to Drag Queen Sip N Paint, a fabulous experience brought to you by Sip and Paint USA</p>
+      <p class="src">via Eventbrite — Charleston</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
         <span class="when">Sat · 12 a.m.</span></div>
       <h3><a href="https://www.eventbrite.com/e/washington-crossing-the-delaware-the-crossing-film-history-livestream-tickets-1288476210029" target="_blank" rel="noopener">Washington Crossing the Delaware / The Crossing - Film History Livestream</a></h3>
@@ -1582,22 +1733,13 @@
       <p class="src">via Eventbrite — Johns Island</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
-        <span class="when">Sat · 12 a.m.</span></div>
-      <h3><a href="https://www.eventbrite.com/e/5th-annual-holiday-party-with-charleston-social-events-tickets-2006078218955" target="_blank" rel="noopener">5th Annual Holiday Party with Charleston Social Events</a></h3>
-      <p class="where">Coconut Joe&#x27;s · <span class="drive">~25 min drive</span></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">Get ready to mix, mingle, and celebrate the holidays in style with Charleston Social Events’ biggest holiday event yet!</p>
-      <p class="src">via Eventbrite — Folly Beach</p>
-    </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Sat · 12 a.m.</span></div>
       <h3><a href="https://www.eventbrite.com/e/holiday-candle-making-island-candles-tickets-2003755799536" target="_blank" rel="noopener">Holiday Candle Making @ Island Candles</a></h3>
       <p class="where">Island Candles · <span class="drive">~15 min drive</span></p>
       <div class="badges"><span class="badge muted">Price not listed</span></div>
       <p class="desc">Second date! Pour a holiday candle in your favorite seasonal scent — last chance before Christmas.</p>
-      <p class="src">via Eventbrite — Johns Island</p>
+      <p class="src">via Eventbrite — Wadmalaw</p>
     </article>
     <article class="card" data-free="1" data-indoor="0" data-register="1">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -1651,6 +1793,15 @@
       <p class="where">St. Paul&#x27;s Hollywood, St. Paul&#x27;s Hollywood Library · <span class="drive">~25 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Lend a hand in the St. Paul&#x27;s Community Garden and get a little time outside. Come for 30 minutes or stay for the whole time! We hope you&#x27;ll learn something…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Sat · 10 a.m.–11:30 a.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/16826911" target="_blank" rel="noopener">Beach Lovers Book Club at Poe Branch Library</a></h3>
+      <p class="where">Poe/Sullivan&#x27;s Island, Poe/Sullivan&#x27;s Island Library · <span class="drive">~40 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join us for a lively discussion of bestsellers in a variety of genres. Monthly titles are chosen based on current availability within the library&#x27;s collection.…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
@@ -1779,6 +1930,15 @@
       <p class="desc">Saturday, December 19, 2026 12:00 PM – 3:00 PM Christmas crafts with Mrs. Claus, cookies, and motorcycle sleigh rides… we will have it all here at LCHD before…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Sat · 12:30 p.m.–2 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545751" target="_blank" rel="noopener">Saturday Movie: The Bad Guys 2</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room B, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">In the new action-packed chapter from DreamWorks Animation&#x27;s acclaimed comedy smash about a crackerjack crew of animal outlaws, our now-reformed Bad Guys are…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
         <span class="when">Sat · 1 p.m.–9:30 p.m.</span></div>
@@ -1805,6 +1965,15 @@
       <div class="badges"><span class="badge muted">Price not listed</span><span class="badge">Indoor</span><span class="badge warn">Resort guests — check access</span></div>
       <p class="desc">Get ready to create a super cute and functional accessory in this hands-on craft class! In this workshop, you’ll design your own ChapStick keychain—perfect for…</p>
       <p class="src">via Kiawah Island Resort</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Sat · 1 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/15796873" target="_blank" rel="noopener">Movie Club: The Director&#x27;s Cut - &quot;It&#x27;s a Wonderful Life&quot; (1946)</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join us on Saturday the 19th for a special, extra-long movie screening! This month is &quot;It&#x27;s a Wonderful Life&quot;, a 1946 fantasy drama movie directed by Frank…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
@@ -1842,6 +2011,24 @@
       <p class="desc">All new for 2026! Brad and Jennifer Moranz have delighted audiences of all ages with their holiday musical show featuring some of the country’s most talented…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 2 p.m.–3 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18080722" target="_blank" rel="noopener">Happily Ever After Book Club</a></h3>
+      <p class="where">Otranto Road, Otranto Road Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join our romance book club to celebrate the end of the reading year and submit your bingo card for a chance to win! Read books that interest you or follow…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Sat · 2 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17970893" target="_blank" rel="noopener">Paint n&#x27; Sip at the West Ashley Library</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Come out to our winter/holiday themed Paint n&#x27; Sip where you can paint while enjoying hot chocolate with marshmallows! All painting materials and refreshments…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
         <span class="when">Sat · 3 p.m.–4 p.m.</span></div>
@@ -1859,6 +2046,15 @@
       <div class="badges"><span class="badge">From $40</span><span class="badge warn">Resort guests — check access</span></div>
       <p class="desc">A naturalist favorite: this tour will take you on a leisurely bike ride to discover the fascinating wildlife that inhabits Kiawah’s diverse ecosystems. You’ll…</p>
       <p class="src">via Kiawah Island Resort</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Sat · 3 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17205552" target="_blank" rel="noopener">Teen Writing Club</a></h3>
+      <p class="where">Bees Ferry West Ashley, Bees Ferry West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Love to write? Stop by the writing club for a judgement free and safe space to write and share with your community. Meets in the Teen Room the last Saturday of…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2193,15 +2389,6 @@
       <p class="desc">12/09/2026 to 12/09/2026 - Join us on one or more of our regular bird walks. Our trek through many distinct habitats will allow us to view and discuss a…</p>
       <p class="src">via Charleston County Parks</p>
     </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
-        <span class="when">Wed · All day</span></div>
-      <h3><a href="https://freshfieldsvillage.com/event/letters-to-santa/2026-12-09/" target="_blank" rel="noopener">Letters to Santa</a></h3>
-      <p class="where"></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      
-      <p class="src">via Freshfields Village</p>
-    </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Wed · 10 a.m.–10 p.m.</span></div>
@@ -2220,6 +2407,15 @@
       <p class="desc">Date: Wednesday, December 9, 2026 Time: 10:00am - 10:30am Location: Bees Ferry West Ashley Branch: Bees Ferry West Ashley Sing songs and enjoy rhymes, movement…</p>
       <p class="src">via Lowcountry Little Ones</p>
     </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 10 a.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/garden-club-of-charleston-holiday-decorations-at-the-joseph-manigault-house-233650aa" target="_blank" rel="noopener">Garden Club of Charleston Holiday Decorations at the Joseph Manigault House</a></h3>
+      <p class="where">The Joseph Manigault House, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Annually, the Garden Club of Charleston uses this magnificent antebellum house as a backdrop for their creative holiday arrangements, using plant material that…</p>
+      <p class="src">via CHS Today</p>
+    </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Wed · 10:30 a.m.–11 a.m.</span></div>
@@ -2228,6 +2424,15 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Date: Wednesday, December 9, 2026 Time: 10:30am - 11:00am Location: Main at Morrison - Second Floor Programming Room Branch: Main at Morrison Enjoy stories,…</p>
       <p class="src">via Lowcountry Little Ones</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 10:30 a.m.–11:30 a.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17923443" target="_blank" rel="noopener">Santa&#x27;s Tech Escape Room</a></h3>
+      <p class="where">John&#x27;s Island, John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Santa&#x27;s Tech Escape Room Wednesday, December 9 at 10:30 a.m. You&#x27;ve been recruited as Santa&#x27;s Tech Support Team! Work together to solve four festive technology…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
@@ -2238,23 +2443,41 @@
       <p class="desc">Date: Wednesday, December 9, 2026 Time: 10:30am - 11:00am Location: Bees Ferry West Ashley Branch: Bees Ferry West Ashley Sing songs and enjoy rhymes, movement…</p>
       <p class="src">via Lowcountry Little Ones</p>
     </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
-        <span class="when">Wed · 10:30 a.m.–11:30 a.m.</span></div>
-      <h3><a href="https://kiddingaroundcharleston.com/events/santas-tech-escape-room" target="_blank" rel="noopener">Santa&#x27;s Tech Escape Room</a></h3>
-      <p class="where">John&#x27;s Island, 3531 Maybank Hwy, Johns Island, SC, 29455, United States · <span class="drive">~5 min drive</span></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">You&#x27;ve been recruited as Santa&#x27;s Tech Support Team! Work together to solve four festive technology challenges and help save Christmas. (Morning session). 📍…</p>
-      <p class="src">via Kidding Around Charleston</p>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 10:30 a.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/concurrent-exhibitions-by-carrie-wooden-and-theresa-zingg-4804451f" target="_blank" rel="noopener">Concurrent Exhibitions by Carrie Wooden and Theresa Zingg</a></h3>
+      <p class="where">Park Circle Gallery, North Charleston, SC · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">The City of North Charleston’s Cultural Arts Department is pleased to announce that concurrent exhibitions of analog collages by Carrie Wooden (James Island,…</p>
+      <p class="src">via CHS Today</p>
     </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 11 a.m.–12:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17858150" target="_blank" rel="noopener">A Tale of Two Cookies Benne Wafers &amp; Moravian Spice Cookies: A Sweet History of the Carolinas</a></h3>
+      <p class="where">Village, Village Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Two beloved cookies, two distinct cultural traditions, and centuries of fascinating history! Join us for a delicious journey through the Carolinas as we…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Wed · 1 p.m.–2 p.m.</span></div>
-      <h3><a href="https://kiddingaroundcharleston.com/events/santas-tech-escape-room-100-pm-session" target="_blank" rel="noopener">Santa&#x27;s Tech Escape Room (1:00 PM Session)</a></h3>
-      <p class="where">John&#x27;s Island, 3531 Maybank Hwy, Johns Island, SC, 29455, United States · <span class="drive">~5 min drive</span></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">You&#x27;ve been recruited as Santa&#x27;s Tech Support Team! Work together to solve four festive technology challenges and help save Christmas. (Afternoon session.). 📍…</p>
-      <p class="src">via Kidding Around Charleston</p>
+      <h3><a href="https://ccplsc.libcal.com/event/17923459" target="_blank" rel="noopener">Santa&#x27;s Tech Escape Room</a></h3>
+      <p class="where">John&#x27;s Island, John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Santa&#x27;s Tech Escape Room Wednesday, December 9 at 1 p.m. You&#x27;ve been recruited as Santa&#x27;s Tech Support Team! Work together to solve four festive technology…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 1:30 p.m.–2:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545838" target="_blank" rel="noopener">Joy of Meditation</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Enjoy 30 minutes of group meditation in a quiet, supportive setting, followed by optional reflection and conversation. All experience levels are welcome.…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
@@ -2264,6 +2487,15 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Join us after school in our Children’s area for a cozy afternoon of gift making. We’ll make a special winter craft that can be given to friends or family. *…</p>
       <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 3 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/photos-with-santa-b10dc59f" target="_blank" rel="noopener">Photos with Santa</a></h3>
+      <p class="where">Mount Pleasant Towne Centre · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Mount Pleasant Towne Centre is preparing for the holiday season with a lineup of festive events, including its annual tree lighting celebration, Black Friday…</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
@@ -2319,14 +2551,86 @@
       <p class="desc">Do you love yarn, fabric, and all things fiber? Join other fiber friends to turn a paper plate and some yarn into a tree! Audience: Kids &amp; Families Category:…</p>
       <p class="src">via Charleston County Library</p>
     </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 3:30 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/free-santa-pictures-with-santa-at-tweedle-beedle-summerville-9b7ef5c7" target="_blank" rel="noopener">Free Santa Pictures with Santa at Tweedle Beedle Summerville</a></h3>
+      <p class="where">Tweedle Beedle, Summerville, SC · <span class="drive">~50 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">FREE Santa Visits at Tweedle Beedle! One of our favorite Christmas traditions is back! Since opening Tweedle Beedle in 2020 Categories: Festivals</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Wed · 4 p.m.–5 p.m.</span></div>
-      <h3><a href="https://kiddingaroundcharleston.com/events/teen-dd-holiday-one-shot-burn-down-the-goat" target="_blank" rel="noopener">Teen D&amp;D Holiday One-Shot: Burn Down the Goat!</a></h3>
-      <p class="where">Hurd/St. Andrews, 1735 N Woodmere Dr, Charleston, SC, 29407, United States · <span class="drive">~20 min drive</span></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">Teens can play a holiday D&amp;D one-shot inspired by the giant straw Yule Goat of Gävle, Sweden, and the unofficial tradition of trying to burn it down! 📍…</p>
-      <p class="src">via Kidding Around Charleston</p>
+      <h3><a href="https://ccplsc.libcal.com/event/17793507" target="_blank" rel="noopener">Teen D&amp;D Holiday One-Shot: Burn Down the Goat!</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">A beloved Christmas tradition in the Swedish town of Gävle is the construction of a giant straw Yule Goat. Another (unofficial) tradition is that someone tries…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Wed · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/rookie-d45ef9c9" target="_blank" rel="noopener">Rookie</a></h3>
+      <p class="where">D1 Training - East Cooper, Mount Pleasant, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge">From $35</span><span class="badge">Ages 7–11</span></div>
+      <p class="desc">D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/be-like-water-98847515" target="_blank" rel="noopener">Be Like Water</a></h3>
+      <p class="where">The Gibbes Museum, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge">From $40</span><span class="badge">Indoor</span></div>
+      <p class="desc">Be Like Water: An Immersive Sound Journey at the Gibbes Art Museum Invites Charleston to Reconnect with Nature An experiential gathering blending mindfulness,…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 4 p.m.–6 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18024998" target="_blank" rel="noopener">Magic the Gathering</a></h3>
+      <p class="where">Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO LIBRARY- Magic the Gathering Club for children and teens. MTG is a fantasy and strategy card game. No prior experience or cards are required to attend.…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/christmas-pop-up-at-stars-1e743fd9" target="_blank" rel="noopener">Christmas Pop-up at Stars</a></h3>
+      <p class="where">Stars + Satellite Rooftop Bar, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">IT’S OFFICIAL, CHARLESTON. CHRISTMAS AT STARS IS HERE. We’ve turned our downstairs bar into a Christmas pop-up, decked out in colored lights and big red bows.…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/dog-friendly-mingle-bark-871ccc73" target="_blank" rel="noopener">Dog-Friendly Mingle + Bark</a></h3>
+      <p class="where">Broken Leash Dog Park &amp; Bar, North Charleston, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Weekly Spotlight Breed Meetup with drinks, casual mingling, and relaxed playtime for dogs. Categories: Community</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 5 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/photos-with-santa-557e94bf" target="_blank" rel="noopener">Photos with Santa!!</a></h3>
+      <p class="where">The Dog Wash, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Your pup needs to get in the holiday spirit! Join The Dog Wash with Sandy Paws and HCB Creative for a evening of holiday photos December 9, 5:00 to 7:30 PM 138…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🧺 Markets</span>
+        <span class="when">Wed · 5 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/business-and-brotherhood-92c33672" target="_blank" rel="noopener">Business and Brotherhood</a></h3>
+      <p class="where">Henry&#x27;s On The Market Bar and Restaurant, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Building relationships, growing businesses, and serving our community. Join us every 3rd Wednesday, 5-7 PM at Henry’s. Categories: Community</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2336,6 +2640,15 @@
       <div class="badges"><span class="badge">From $25</span></div>
       <p class="desc">The Holiday Festival of Lights at James Island County Park features more than 750 illuminated displays, millions of twinkling lights, festive gift shops, a…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Wed · 5:30 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/adult-ballet-1bba284e" target="_blank" rel="noopener">Adult Ballet</a></h3>
+      <p class="where">Get Move Breathe, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge">From $27</span></div>
+      <p class="desc">This isn’t your childhood ballet class —its a playful, feel-good ballet class for every body and any background. Categories: Arts</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">⭐ Family fun</span>
@@ -2364,6 +2677,42 @@
       <p class="desc">Hop in the car with your family and friends and follow a picturesque path through thousands of brilliant, twinkling lights. Proceeds benefit local charities.…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Wed · 6 p.m.–7 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17205524" target="_blank" rel="noopener">WIP (Work in Progress) Wednesday</a></h3>
+      <p class="where">Bees Ferry West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">It&#x27;s Work in Progress Wednesday! Do you have a craft you&#x27;re working on and need some time to focus? Come meet with other crafters to showcase your current…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/the-grinch-205cfaef" target="_blank" rel="noopener">The GRINCH</a></h3>
+      <p class="where">Mercantile &amp; Mash, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge">From $56</span></div>
+      <p class="desc">Please arrive at least 15 minutes early. Parking is free in their lot beginning at 4 PM. Enter through Bar Mash, our class is down the hallway towards the…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/girl-dinner-26a3868c" target="_blank" rel="noopener">Girl Dinner</a></h3>
+      <p class="where">880 Island Park Dr, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Get ready for a chill hangout full of good vibes, tasty bites, and great company. Categories: Food &amp; Drink</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/bingo-monday-s-ea066150" target="_blank" rel="noopener">BINGO Monday&#x27;s!</a></h3>
+      <p class="where">DIG In The Park, North Charleston, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Join us every Monday for BINGO! Categories: Nightlife</p>
+      <p class="src">via CHS Today</p>
+    </article>
     <article class="card" data-free="1" data-indoor="1" data-register="1">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Wed · 6:30 p.m.–7:30 p.m.</span></div>
@@ -2373,6 +2722,51 @@
       <p class="desc">Join a lively discussion series on selections from The Best American Short Stories 2025 , edited by Celeste Ng. This program will simultaneously be streamed…</p>
       <p class="src">via Charleston County Library</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="1">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 6:30 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17563509" target="_blank" rel="noopener">Find Your Next Read</a></h3>
+      <p class="where">Baxter-Patrick James Island, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge warn">Register ahead</span><span class="badge">Indoor</span></div>
+      <p class="desc">Baxter-Patrick Library – Want to find your next read but don&#x27;t know where to start? Come to the Library! We will explore different websites and apps that allow…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Wed · 6:30 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/knotty-and-nice-a-festive-macrame-workshop-14bc6321" target="_blank" rel="noopener">Knotty &amp; Nice- A Festive Macrame Workshop</a></h3>
+      <p class="where">House Of Brews, West Ashley, Charleston, SC · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge">From $23</span></div>
+      <p class="desc">Join us for a merry evening at House of Brews as we make a holiday gnomes and Santa ornaments Categories: Classes &amp; Courses</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 6:30 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545853" target="_blank" rel="noopener">Qigong</a></h3>
+      <p class="where">Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Gentle movement, breath, and mindfulness practice. No experience necessary. Audience: Adults Category: Health/Wellness</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Wed · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/team-trivia-e45ede4f" target="_blank" rel="noopener">Team Trivia</a></h3>
+      <p class="where">Fam&#x27;s Brewing Co., Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Wednesday night is for the teams who “just came for one beer” and somehow end up debating over a 1998 movie soundtrack, state capitals, and which friend is…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Wed · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/trivia-wednesday-s-78600861" target="_blank" rel="noopener">Trivia Wednesday&#x27;s!</a></h3>
+      <p class="where">DIG In The Park, North Charleston, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Join us every Wednesday for Tip of the Tongue Trivia! Categories: Community</p>
+      <p class="src">via CHS Today</p>
+    </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Wed · 7:30 p.m.–9:30 p.m.</span></div>
@@ -2381,6 +2775,15 @@
       <div class="badges"><span class="badge">From $61</span><span class="badge">Indoor</span></div>
       <p class="desc">A CHRISTMAS CAROL NOV. 29 – DEC. 20, 2026 Adapted for the Stage by Julian Wiles From the Novel by Charles Dickens The holiday season shines bright once again…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Wed · 8 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/a-christmas-carol-d2e2d465" target="_blank" rel="noopener">A Christmas Carol</a></h3>
+      <p class="where">Dock Street Theatre, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span><span class="badge">Indoor</span></div>
+      <p class="desc">When: Wednesday, December 9 · 8 p.m. Categories: Festivals</p>
+      <p class="src">via CHS Today</p>
     </article></div></section><section class="day"><h2>Thursday, December 10</h2><div class="grid">
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
@@ -2391,14 +2794,14 @@
       <p class="desc">12/10/2026 to 12/10/2026 - Get into the holiday spirit with the Charleston Caroling Company! Enjoy the sounds of your favorite holiday classics as this…</p>
       <p class="src">via Charleston County Parks</p>
     </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
-        <span class="when">Thu · All day</span></div>
-      <h3><a href="https://freshfieldsvillage.com/event/letters-to-santa/2026-12-10/" target="_blank" rel="noopener">Letters to Santa</a></h3>
-      <p class="where"></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      
-      <p class="src">via Freshfields Village</p>
+        <span class="when">Thu · 12 a.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/letters-to-santa-1fadffdb" target="_blank" rel="noopener">Letters to Santa</a></h3>
+      <p class="where">Freshfields Village · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Freshfields Village announced a lineup of free holiday events for families, neighbors and visitors. Beginning with a Thanksgiving week farmers market and…</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2408,6 +2811,15 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge warn">Resort guests — check access</span></div>
       <p class="desc">Oh, no! All of Santa’s reindeer have gone missing and we need your help finding them! Grab a sheet from the Treehouse Activity Center to start your adventure.…</p>
       <p class="src">via Kiawah Island Resort</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Thu · 10 a.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/garden-club-of-charleston-holiday-decorations-at-the-joseph-manigault-house-b7d7d79d" target="_blank" rel="noopener">Garden Club of Charleston Holiday Decorations at the Joseph Manigault House</a></h3>
+      <p class="where">The Joseph Manigault House, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Annually, the Garden Club of Charleston uses this magnificent antebellum house as a backdrop for their creative holiday arrangements, using plant material that…</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
@@ -2428,12 +2840,39 @@
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Thu · 10:30 a.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/concurrent-exhibitions-by-carrie-wooden-and-theresa-zingg-1f151388" target="_blank" rel="noopener">Concurrent Exhibitions by Carrie Wooden and Theresa Zingg</a></h3>
+      <p class="where">Park Circle Gallery, North Charleston, SC · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">The City of North Charleston’s Cultural Arts Department is pleased to announce that concurrent exhibitions of analog collages by Carrie Wooden (James Island,…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 11 a.m.–12 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18032327" target="_blank" rel="noopener">West Ashley Book Club (adults)</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join us for a special book club. Try a new recipe and bring a dish from a cookbook of your choice, then join us to taste, share and chat about the dishes…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Thu · 11 a.m.–11:30 a.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/15919376" target="_blank" rel="noopener">Family Storytime at John&#x27;s Island Library</a></h3>
       <p class="where">John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">John&#x27;s Island Library- Join us for stories, songs, rhymes, movement, and fun (all ages with adult). Space may be limited. Audience: Kids &amp; Families Category:…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 12 p.m.–1 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17573738" target="_blank" rel="noopener">USGS TopoView Overview</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Baxter-Patrick Library—Come get an overview of the USGS&#x27;s TopoView topographic map viewer. Topographic maps of James Island from 1919, 1948, and 1959 will be…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
@@ -2444,6 +2883,24 @@
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Children are invited to explore STEM (science, technology, engineering, and math) concepts through Art! Children use both their creativity and analytical…</p>
       <p class="src">via Lowcountry Little Ones</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 2 p.m.–3 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17923343" target="_blank" rel="noopener">Monthly Grief Support Group</a></h3>
+      <p class="where">John&#x27;s Island, John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Monthly Grief Support Group Have you experienced a loss and find it difficult to cope? Grief can make us feel isolated, but you are not alone. This monthly…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 2 p.m.–3 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17303922" target="_blank" rel="noopener">20 Tips for iPhone Storage</a></h3>
+      <p class="where">Bees Ferry West Ashley, Bees Ferry West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Say goodbye to the &#x27;Storage Almost Full&#x27; message! Learn 20 tips to clean up your iPhone and keep it running smoothly. Audience: Adults Category: Technology</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎉 Parade &amp; festival</span>
@@ -2471,6 +2928,15 @@
       <div class="badges"><span class="badge">From $15</span></div>
       <p class="desc">Let your little one dive into a joyful, messy morning of creative play! Toddlers can splat, swirl, smush, and explore paint in their own way while discovering…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 3 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/photos-with-santa-d59e4e55" target="_blank" rel="noopener">Photos with Santa</a></h3>
+      <p class="where">Mount Pleasant Towne Centre · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Mount Pleasant Towne Centre is preparing for the holiday season with a lineup of festive events, including its annual tree lighting celebration, Black Friday…</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
@@ -2501,11 +2967,29 @@
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 3:30 p.m.–5:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17426657" target="_blank" rel="noopener">Teen Thursday</a></h3>
+      <p class="where">John L. Dart - Community Room, John L. Dart Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Every Thursday from 3:30–5:30 PM, the library is your space to chill, create, game, and connect. Audience: Teens Category: After School, Arts/Crafts ,…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
         <span class="when">Thu · 3:30 p.m.–4:30 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/17931679" target="_blank" rel="noopener">STEAM Team: Static Electricity</a></h3>
       <p class="where">Wando Mount Pleasant, Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Ages 6+</span><span class="badge">Indoor</span></div>
       <p class="desc">WANDO LIBRARY - Learn about static electricity with stories, videos, and a hair-raising experiment! Ages 6 and up. Audience: Kids &amp; Families Category: STEAM</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 3:45 p.m.–4:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17838748" target="_blank" rel="noopener">Middle School Club: Oyster Shell ornaments</a></h3>
+      <p class="where">Village, Village Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Come to Middle School Club and make an oyster shell ornament with us and sip on some hot cocoa. Audience: Teens Category: Arts/Crafts</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
@@ -2515,6 +2999,60 @@
       <p class="where">McClellanville, McClellanville Library · <span class="drive">~30 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Ready to give the dreidel a spin? Join us for a Hanukkah story, learn about the Festival of Lights, and see if luck is on your side as we learn to play the…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/rookie-fb352334" target="_blank" rel="noopener">Rookie</a></h3>
+      <p class="where">D1 Training - East Cooper, Mount Pleasant, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge">From $35</span><span class="badge">Ages 7–11</span></div>
+      <p class="desc">D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/christmas-pop-up-at-stars-0426ccf4" target="_blank" rel="noopener">Christmas Pop-up at Stars</a></h3>
+      <p class="where">Stars + Satellite Rooftop Bar, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">IT’S OFFICIAL, CHARLESTON. CHRISTMAS AT STARS IS HERE. We’ve turned our downstairs bar into a Christmas pop-up, decked out in colored lights and big red bows.…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/annual-daniel-island-community-hanukkah-celebration-1c5e4575" target="_blank" rel="noopener">Annual Daniel Island Community Hanukkah Celebration</a></h3>
+      <p class="where">Daniel Island RecreationCenter, Charleston, SC · <span class="drive">~40 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Join us as we light up Daniel Island for our annual festive community celebration of Hanukkah, the Festival of Lights! Categories: Festivals</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Thu · 4 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/dog-friendly-mingle-bark-0e895df7" target="_blank" rel="noopener">Dog-Friendly Mingle + Bark</a></h3>
+      <p class="where">Broken Leash Dog Park &amp; Bar, North Charleston, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Weekly Spotlight Breed Meetup with drinks, casual mingling, and relaxed playtime for dogs. Categories: Community</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="1">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 4:15 p.m.–6:15 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17563619" target="_blank" rel="noopener">Murder Mystery</a></h3>
+      <p class="where">Baxter-Patrick James Island, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge warn">Register ahead</span><span class="badge">Indoor</span></div>
+      <p class="desc">Baxter-Patrick Library--Put your detective skills to the test in this thrilling murder mystery—follow the clues, uncover secrets, and solve the crime before…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 4:30 p.m.–6:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545706" target="_blank" rel="noopener">D&amp;D Club (ages 10-15)</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Ages 10–15</span><span class="badge">Indoor</span></div>
+      <p class="desc">D&amp;D Club is here! Join in and let&#x27;s explore together. Audience: Teens Category: Games/Activities</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
@@ -2535,6 +3073,33 @@
       <p class="desc">The Holiday Festival of Lights at James Island County Park features more than 750 illuminated displays, millions of twinkling lights, festive gift shops, a…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="0" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Thu · 5:30 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/aquarium-aglow-8b8028" target="_blank" rel="noopener">Aquarium Aglow</a></h3>
+      <p class="where">South Carolina Aquarium, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge">From $26</span><span class="badge">Indoor</span></div>
+      <p class="desc">Discover a Charleston holiday tradition at the South Carolina Aquarium. Aquarium Aglow immerses you in a whimsical world of holiday wonder with fun for the…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 5:30 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17303867" target="_blank" rel="noopener">American Mah Jongg</a></h3>
+      <p class="where">Bees Ferry West Ashley - Combined Community Rooms, Bees Ferry West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">American Mah Jongg open play sessions for all levels. No signup needed, just show up. Bring your 2026 Card and Mah Jongg Set (just in case). Audience: Adults…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 5:30 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/charitable-society-of-charleston-christmas-cocktail-uptown-social-34d96013" target="_blank" rel="noopener">Charitable Society of Charleston Christmas Cocktail @ Uptown Social</a></h3>
+      <p class="where">Uptown Social, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Second Thursdays are a relaxed way to meet new people, connect with CSC members, and learn more about how you can get involved in Charleston Categories:…</p>
+      <p class="src">via CHS Today</p>
+    </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Thu · 6 p.m.–9 p.m.</span></div>
@@ -2553,6 +3118,60 @@
       <p class="desc">Feel the holiday spirit with special performances through the month of December by The Charleston Caroling Company. Enjoy classic carols and embrace the season…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/dallas-bakers-7th-annual-ugly-christmas-sweater-party-a58eab6d" target="_blank" rel="noopener">Dallas Bakers 7th Annual Ugly Christmas Sweater Party</a></h3>
+      <p class="where">The Charleston Pour House, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Dallas Bakers 7th Annual Ugly Christmas Sweater Party!! Portion of proceeds donated to (TBA) Featuring The Pluff Daddy&#x27;s (Nick Radford, Jeff Nark, David…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Thu · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/fame-performing-arts-jr-troupe-presents-mean-girls-jr-97367d4e" target="_blank" rel="noopener">FAME Performing Arts Jr Troupe Presents Mean Girls JR</a></h3>
+      <p class="where">Encore Music Hall, Mount Pleasant, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge">From $12</span><span class="badge">Indoor</span></div>
+      <p class="desc">Disney Channel&#x27;s smash hit movie musical comes to life on your stage! Troy, Gabriella and the students of East High must deal with issues of first love,…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/blue-christmas-worship-and-gathering-9165194e" target="_blank" rel="noopener">Blue Christmas Worship &amp; Gathering</a></h3>
+      <p class="where">St. Matthew’s Chapel · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Also known as Longest Night Liturgy, a quiet and reflective worship service designed for worshippers who struggle with difficult emotions during Advent and…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/holy-city-christmas-2026-4dcefd09" target="_blank" rel="noopener">Holy City Christmas 2026</a></h3>
+      <p class="where">Holy City Brewing, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Create a new family tradition this holiday season at Holy City Christmas — presented by Southern Screams at Holy City Brewing. Categories: Kids &amp; Family</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Thu · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/jr-troupe-high-school-musical-jr-1-6f462083" target="_blank" rel="noopener">Jr Troupe High School Musical JR (1)</a></h3>
+      <p class="where">Encore Music Hall, Mount Pleasant, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge">From $12</span><span class="badge">Indoor</span></div>
+      <p class="desc">It’s the first day after winter break at East High. The Jocks, Brainiacs, Thespians and Skater Dudes all find their cliques. Categories: Community</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Thu · 6 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/bingo-monday-s-13c56d70" target="_blank" rel="noopener">BINGO Monday&#x27;s!</a></h3>
+      <p class="where">DIG In The Park, North Charleston, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Join us every Monday for BINGO! Categories: Nightlife</p>
+      <p class="src">via CHS Today</p>
+    </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Thu · 6:30 p.m.–8:30 p.m.</span></div>
@@ -2561,6 +3180,78 @@
       <div class="badges"><span class="badge">From $29</span><span class="badge">Indoor</span></div>
       <p class="desc">Everyone’s favorite holiday classic comes to life in the touring production A CHARLIE BROWN CHRISTMAS LIVE ON STAGE! Join Charlie Brown, Snoopy, Lucy, Linus,…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 6:30 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/cbr-s-rogue-christmas-lights-run-53a7029a" target="_blank" rel="noopener">CBR&#x27;s Rogue Christmas Lights Run!</a></h3>
+      <p class="where">Burns Alley Tavern, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">When: Thursday, December 10 · 6:30 p.m. Categories: Festivals</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 6:45 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/candlelight-christmas-classics-98244572" target="_blank" rel="noopener">Candlelight Christmas Classics</a></h3>
+      <p class="where">The Unitarian Church - Charleston, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Enjoy a selection of cherished holiday melodies, from traditional favourites to seasonal songs that capture the spirit of Christmas! Categories: Music</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/music-bingo-39e02089" target="_blank" rel="noopener">Music Bingo</a></h3>
+      <p class="where">Hanahan Library, Hanahan, SC · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Famulari’s Hanahan hosts Music Bingo on the second Thursday of every month from 7–9 PM. Players compete through four rounds with three chances to win each…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/holiday-light-show-e91773fb" target="_blank" rel="noopener">Holiday Light Show</a></h3>
+      <p class="where">Marion Square · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">The City of Charleston has released its 2026 Holy City Holiday schedule. The City’s annual Holiday Parade, Chanukah in the Square and Tree Lighting Ceremony…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Thu · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/basic-beginner-adult-ballet-f0188f8f" target="_blank" rel="noopener">Basic Beginner Adult Ballet</a></h3>
+      <p class="where">Ballet Academy of Charleston, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge">From $28</span></div>
+      <p class="desc">The basic beginner class in the Adult/Open Division is designed for adult and teen students who have never taken ballet before or enjoy moving at slower pace.…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/paint-and-sip-event-snowy-chickadee-no-experience-needed-85f8a2f2" target="_blank" rel="noopener">Paint &amp; Sip Event: Snowy Chickadee (No experience needed!)</a></h3>
+      <p class="where">Two Blokes Brewing · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span></div>
+      <p class="desc">Paint &amp; sip night at Two Blokes Brewing in Mount Pleasant! Join us for a relaxed, fun 2-hour guided painting experience—no experience needed. Categories:…</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="0" data-register="0">
+      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
+        <span class="when">Thu · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/trivia-wednesday-s-e3c84336" target="_blank" rel="noopener">Trivia Wednesday&#x27;s!</a></h3>
+      <p class="where">DIG In The Park, North Charleston, SC · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span></div>
+      <p class="desc">Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife</p>
+      <p class="src">via CHS Today</p>
+    </article>
+    <article class="card" data-free="0" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Thu · 7 p.m.</span></div>
+      <h3><a href="https://6amcity.com/sc/charleston/events/burke-band-fall-concert-38109609" target="_blank" rel="noopener">Burke Band Fall Concert</a></h3>
+      <p class="where">Burke High School Auditorium, Charleston, SC · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge muted">Price not listed</span><span class="badge">Indoor</span></div>
+      <p class="desc">When: Thursday, December 10 · 7–8 p.m. Categories: Music</p>
+      <p class="src">via CHS Today</p>
     </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2578,15 +3269,6 @@
       <p class="where"></p>
       <div class="badges"><span class="badge muted">Price not listed</span></div>
       <p class="desc">12/14/2026 to 12/14/2026 - Enjoy the Holiday Festival of Lights from a new perspective. Team up with a pal or forge new friendships when you try your hand at…</p>
-      <p class="src">via Charleston County Parks</p>
-    </article>
-    <article class="card" data-free="0" data-indoor="0" data-register="0">
-      <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
-        <span class="when">Mon · All day</span></div>
-      <h3><a href="https://www.ccprc.com/event/commission-meeting/270/" target="_blank" rel="noopener">Commission Meeting</a></h3>
-      <p class="where"></p>
-      <div class="badges"><span class="badge muted">Price not listed</span></div>
-      <p class="desc">12/14/2026 to 12/14/2026 - The Charleston County Park &amp; Recreation Commission is comprised of seven citizens appointed to serve two-year terms. At monthly…</p>
       <p class="src">via Charleston County Parks</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
@@ -2609,11 +3291,38 @@
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Mon · 10:30 a.m.–11:30 a.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545915" target="_blank" rel="noopener">Joy of Meditation</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Enjoy 30 minutes of group meditation in a quiet, supportive setting, followed by optional reflection and conversation. All experience levels are welcome.…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Mon · 11 a.m.–1 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/17862413" target="_blank" rel="noopener">American MahJongg at McClellanville</a></h3>
       <p class="where">McClellanville, McClellanville Library · <span class="drive">~25 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Play American Mahjongg in a fun, social setting. This popular variation features the Charleston tile exchange and uses the official yearly Mahjongg card.…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Mon · 3 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545721" target="_blank" rel="noopener">Manga &amp; Anime Club</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Do you love reading, watching and drawing anime? Then this club is for you! Stop by, watch and read and talk about all things anime with other teens! Audience:…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Mon · 5 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17272267" target="_blank" rel="noopener">Countdown to (Avengers) Doomsday</a></h3>
+      <p class="where">Keith Summey North Charleston, Keith Summey North Charleston Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join us as we count down to Avengers: Doomsday by introducing your favorite players in the next wave of Marvel’s Cinematic Universe! Popcorn and snacks will be…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
@@ -2624,6 +3333,15 @@
       <div class="badges"><span class="badge">From $25</span></div>
       <p class="desc">The Holiday Festival of Lights at James Island County Park features more than 750 illuminated displays, millions of twinkling lights, festive gift shops, a…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Mon · 5:30 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17413387" target="_blank" rel="noopener">Choosing a Computer or Tablet</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">In the market for a new computer or tablet? Come learn about specs, price points and software. You can even test drive a few popular models. Audience: Adults…</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2688,6 +3406,51 @@
       <p class="desc">St. Paul&#x27;s/Hollywood Library - Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs,…</p>
       <p class="src">via Charleston County Library</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="1">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Tue · 11 a.m.–12 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17573083" target="_blank" rel="noopener">Digital Detox: Mason Jar Craft</a></h3>
+      <p class="where">Baxter-Patrick James Island, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge warn">Register ahead</span><span class="badge">Indoor</span></div>
+      <p class="desc">Baxter-Patrick Library – Do you ever worry that you spend too much time staring at a screen? Join our technology librarian for a craft session that encourages…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 11 a.m.–12:15 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18032330" target="_blank" rel="noopener">Time for Tea at West Ashley (Seniors)</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Seniors, enjoy stimulating conversation and good company in a low-key gathering where you can connect and unwind. Audience: Adults Category: Discussions</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎭 Shows &amp; movies</span>
+        <span class="when">Tue · 11:30 a.m.–1 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545997" target="_blank" rel="noopener">The Movie Zone – Edward Scissorhands</a></h3>
+      <p class="where">Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Get in the Movie Zone! This month&#x27;s movie is: Tim Burton’s Edward Scissorhands . Rated: PG-13 Runtime: 100 minutes Audience: Adults Category: Films</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Tue · 2 p.m.–5 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17744674" target="_blank" rel="noopener">Open Hours: Pastel Painting</a></h3>
+      <p class="where">St. Paul&#x27;s Hollywood, St. Paul&#x27;s Hollywood Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Come learn how to create paintings using pastels. Walk away at the end with knowledge of how to use pastels to create unique artwork. Audience: Adults…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 3 p.m.–5 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17824011" target="_blank" rel="noopener">Inbetweeners&#x27; Club (Grades 4-6) at the West Ashley Library</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Ages 9–12</span><span class="badge">Indoor</span></div>
+      <p class="desc">All 4th-6th graders are invited to join the Inbetweeners’ Club! Each month we’ll have tons of fun making crafts, playing games, &amp; enjoying activities after…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Tue · 3 p.m.–4 p.m.</span></div>
@@ -2716,12 +3479,39 @@
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Tue · 3:30 p.m.–4:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18080821" target="_blank" rel="noopener">Art and Chill</a></h3>
+      <p class="where">Otranto Road, Otranto Road Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Decompress from the last week of school by dropping into our free-create program using all of our cool art supplies! Audience: Teens Category: Arts/Crafts</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Tue · 3:30 p.m.–4:30 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/18095627" target="_blank" rel="noopener">Games Galore!</a></h3>
       <p class="where">Keith Summey North Charleston, Keith Summey North Charleston Library · <span class="drive">~35 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Ages 6–11</span><span class="badge">Indoor</span></div>
       <p class="desc">Join us for an afternoon of playing your favorite games! Ages 6-11. Audience: Kids &amp; Families Category: Games/Activities</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 3:45 p.m.–4:45 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18025080" target="_blank" rel="noopener">College ready Drop-In Help Session</a></h3>
+      <p class="where">Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO LIBRARY- Need help with college applications? Stop by College Ready Drop-In Hours for one-on-one help with applications, essays, FAFSA, scholarships, and…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 3:45 p.m.–4:45 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18025003" target="_blank" rel="noopener">Pinecone Snowy Owl</a></h3>
+      <p class="where">Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO LIBRARY-Turn a pine cone into a fluffy, adorable snowy owl with cotton balls, felt, and googly eyes. Audience: Teens Category: After School</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
@@ -2735,11 +3525,38 @@
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 4 p.m.–6 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17955719" target="_blank" rel="noopener">Tech Team Help Lab</a></h3>
+      <p class="where">Keith Summey North Charleston Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Whether you&#x27;re struggling with using a device, software, or need some basic tech tips, our librarians are here to help. No appointment necessary, stop by…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Tue · 4:30 p.m.–5 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/15672884" target="_blank" rel="noopener">Family Storytime at John&#x27;s Island Library</a></h3>
       <p class="where">John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">John&#x27;s Island Library- Join us for stories, songs, rhymes, movement, and fun (all ages with adult). Space may be limited. Audience: Kids &amp; Families Category:…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 5 p.m.–6 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17939985" target="_blank" rel="noopener">Tech Team Help Lab</a></h3>
+      <p class="where">St. Paul&#x27;s Hollywood, St. Paul&#x27;s Hollywood Library · <span class="drive">~25 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Whether you&#x27;re struggling with using a device, software, or need some basic tech tips, our librarians are here to help. No appointment necessary; stop by…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="1">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 5:30 p.m.–7 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/14971974" target="_blank" rel="noopener">Cookbook Book Club Meets Potluck</a></h3>
+      <p class="where">Mt. Pleasant - Community Room, Mt. Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge warn">Register ahead</span><span class="badge">Indoor</span></div>
+      <p class="desc">Cookbook Book Club &amp; Potluck Mount Pleasant Library hosts a monthly cookbook book club-meets-potluck. Participants prepare dishes from the same cookbook and…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
@@ -2759,6 +3576,15 @@
       <div class="badges"><span class="badge">From $20</span></div>
       <p class="desc">Hop in the car with your family and friends and follow a picturesque path through thousands of brilliant, twinkling lights. Proceeds benefit local charities.…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Tue · 6 p.m.–7 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17828632" target="_blank" rel="noopener">Job Search Basics</a></h3>
+      <p class="where">Main at Morrison - Second Floor Programming Room, Main at Morrison Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Get tips and tricks for applying to jobs online Audience: Teens, Adults Category: Career Readiness</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2806,12 +3632,48 @@
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 11 a.m.–1 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17824039" target="_blank" rel="noopener">Homeschooler Hangout (grades 6th-12th) at the West Ashley Library</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Drop by, every month, for a couple hours to meet and hang out with other homeschoolers. Play a game, read a book, make a craft, or just chat. The Teen space is…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 1:30 p.m.–2:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545839" target="_blank" rel="noopener">Joy of Meditation</a></h3>
+      <p class="where">Baxter-Patrick James Island - Community Room A, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Enjoy 30 minutes of group meditation in a quiet, supportive setting, followed by optional reflection and conversation. All experience levels are welcome.…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
         <span class="when">Wed · 2:45 p.m.–3:45 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/18059283" target="_blank" rel="noopener">Hot Chocolate Slime</a></h3>
       <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">Chocolate during the winter holidays symbolizes joy, warmth, gratitude, love, and the sharing of sweetness. Join us for a fun afternoon making hot chocolate…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Wed · 3 p.m.–4 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17955712" target="_blank" rel="noopener">Mock &amp; Design: Holiday Edition</a></h3>
+      <p class="where">North Charleston - Community Room A, Keith Summey North Charleston Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Want to express your creativity? Join us for the Holiday edition of mock and design! We’ll be serving mocktails and cookies while you paint from a variety of…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 3 p.m.–5 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17739801" target="_blank" rel="noopener">Big Games Day</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Come to the Hurd/St. Andrews Library to play games that are larger than life! Knock down giant Jenga towers or play Connect Four with a board as tall as you…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
@@ -2859,6 +3721,33 @@
       <p class="desc">Prepare yourself for adventure! Register today for a standalone Dungeons and Dragons quest! No prior Dungeons and Dragons experience is needed! Grades 4th-8th.…</p>
       <p class="src">via Charleston County Library</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 4 p.m.–6 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18025045" target="_blank" rel="noopener">Teen Advisory Board</a></h3>
+      <p class="where">Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO LIBRARY- Make a difference in your community and help shape the books, programs and services provided for teens! Meet once a month and earn volunteer…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 4 p.m.–6 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18025036" target="_blank" rel="noopener">Tween D&amp;D One Shot</a></h3>
+      <p class="where">Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Ages 9–14</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO LIBRARY- Self-contained Dungeons and Dragons mission with no prior experience needed! Grades 4-8 Audience: Teens Category: After School</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 4 p.m.–5 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/16466783" target="_blank" rel="noopener">Edisto Island Book Club</a></h3>
+      <p class="where">Edisto Island, Edisto Island Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">The Edisto Island Branch Book Club meets every month on the third Wednesday of the month at 4:00 p.m Audience: Adults Category: Book Club</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🧺 Markets</span>
         <span class="when">Wed · 5 p.m.–8 p.m.</span></div>
@@ -2894,6 +3783,15 @@
       <div class="badges"><span class="badge muted">Price not listed</span></div>
       <p class="desc">Feel the holiday spirit with special performances throughout December by The Charleston Caroling Company. Enjoy classic carols and embrace the season with…</p>
       <p class="src">via Charleston Moms</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Wed · 6:30 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17545854" target="_blank" rel="noopener">Qigong</a></h3>
+      <p class="where">Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Gentle movement, breath, and mindfulness practice. No experience necessary. Audience: Adults Category: Health/Wellness</p>
+      <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="0" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
@@ -2960,6 +3858,15 @@
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 10 a.m.–11 a.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17303953" target="_blank" rel="noopener">Bees Ferry Book Club</a></h3>
+      <p class="where">Bees Ferry West Ashley, Bees Ferry West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join us for this month&#x27;s discussion of The Wood at Midwinter by Susanna Clarke. Copies available upon request at the branch. Call the branch at 843-805-6892…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Thu · 10 a.m.–10:30 a.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/15919278" target="_blank" rel="noopener">Family Storytime at John&#x27;s Island Library</a></h3>
       <p class="where">John&#x27;s Island, John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
@@ -2976,6 +3883,15 @@
       <p class="desc">Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids &amp; Families Category:…</p>
       <p class="src">via Charleston County Library</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="1">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 10:30 a.m.–11:30 a.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17562410" target="_blank" rel="noopener">Find Your Next Read</a></h3>
+      <p class="where">Baxter-Patrick James Island, Baxter-Patrick James Island Library · <span class="drive">~15 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge warn">Register ahead</span><span class="badge">Indoor</span></div>
+      <p class="desc">Baxter-Patrick Library – Want to find your next read but don&#x27;t know where to start? Come to the Library! We will explore different websites and apps that allow…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Thu · 11 a.m.–11:30 a.m.</span></div>
@@ -2983,6 +3899,15 @@
       <p class="where">John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">John&#x27;s Island Library- Join us for stories, songs, rhymes, movement, and fun (all ages with adult). Space may be limited. Audience: Kids &amp; Families Category:…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 1 p.m.–3 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/16111312" target="_blank" rel="noopener">American Mah Jongg</a></h3>
+      <p class="where">John&#x27;s Island, John&#x27;s Island Library · <span class="drive">~5 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Come play American Mah Jongg! All skill levels welcome. If you have an American Mah Jongg set and/or a card table, you are welcome to bring them. Audience:…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
@@ -3022,6 +3947,24 @@
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 3:30 p.m.–5:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17426658" target="_blank" rel="noopener">Teen Thursday</a></h3>
+      <p class="where">John L. Dart - Community Room, John L. Dart Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Every Thursday from 3:30–5:30 PM, the library is your space to chill, create, game, and connect. Audience: Teens Category: After School, Arts/Crafts ,…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 3:30 p.m.–5 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17824274" target="_blank" rel="noopener">Flick &amp; Pop! (Teen) at the West Ashley Library</a></h3>
+      <p class="where">West Ashley, West Ashley Library · <span class="drive">~20 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Join us in the Teen area for popcorn and a movie! Hangout in a beanbag chair and enjoy the featured film: Soul. Rated PG Audience: Teens Category: After…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">🐢 Animals &amp; nature</span>
         <span class="when">Thu · 3:30 p.m.–4:30 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/17615261" target="_blank" rel="noopener">Wild Kratts Animal Adventure! (Ages 5-11)</a></h3>
@@ -3031,12 +3974,30 @@
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 3:45 p.m.–4:45 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/18025056" target="_blank" rel="noopener">Ginger &quot;board&quot; House Building</a></h3>
+      <p class="where">Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">WANDO LIBRARY- Build your own ginger “board” house! Use cardboard, craft supplies, and your imagination to create a festive little house. Audience: Teens</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
       <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
         <span class="when">Thu · 4 p.m.–5 p.m.</span></div>
       <h3><a href="https://ccplsc.libcal.com/event/17931775" target="_blank" rel="noopener">MPPD Reading Patrol</a></h3>
       <p class="where">Wando Mount Pleasant, Wando Mount Pleasant Library · <span class="drive">~35 min drive</span></p>
       <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
       <p class="desc">WANDO LIBRARY- Listen to a story and visit with a Mt. Pleasant police officer. All ages. Under 6 with an adult. Audience: Kids &amp; Families Category: After…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
+        <span class="when">Thu · 5 p.m.–7:30 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17544686" target="_blank" rel="noopener">Burn Down the Goat: Holiday One-Shot</a></h3>
+      <p class="where">Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">A beloved Christmas tradition in the Swedish town of Gävle is the construction of a giant straw Yule Goat. Another (unofficial) Christmas tradition is that…</p>
       <p class="src">via Charleston County Library</p>
     </article>
     <article class="card" data-free="1" data-indoor="0" data-register="0">
@@ -3066,6 +4027,24 @@
       <p class="desc">The Holiday Festival of Lights at James Island County Park features more than 750 illuminated displays, millions of twinkling lights, festive gift shops, a…</p>
       <p class="src">via Charleston Moms</p>
     </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">📚 Library &amp; storytime</span>
+        <span class="when">Thu · 6 p.m.–7 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17793052" target="_blank" rel="noopener">Not a Book Club</a></h3>
+      <p class="where">Hurd/St. Andrews, Hurd/St. Andrews Library · <span class="drive">~30 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">Do you like book clubs but hate assigned readings? This is the club for you! Not a Book Club allows readers to choose the books they want to read each month,…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
+    <article class="card" data-free="1" data-indoor="1" data-register="0">
+      <div class="meta"><span class="cat">🎨 STEAM &amp; crafts</span>
+        <span class="when">Thu · 6 p.m.–7 p.m.</span></div>
+      <h3><a href="https://ccplsc.libcal.com/event/17262887" target="_blank" rel="noopener">Fiber Arts Social Club</a></h3>
+      <p class="where">Mt. Pleasant - Community Room, Mt. Pleasant Library · <span class="drive">~35 min drive</span></p>
+      <div class="badges"><span class="badge free">Free</span><span class="badge">Indoor</span></div>
+      <p class="desc">You’re invited! Bring your current work-in-progress and join the Fiber Arts Social Club for an evening of crocheting, knitting, and needlework. All skill…</p>
+      <p class="src">via Charleston County Library</p>
+    </article>
     <article class="card" data-free="0" data-indoor="0" data-register="0">
       <div class="meta"><span class="cat">🎄 Santa &amp; holiday</span>
         <span class="when">Thu · 6 p.m.–9 p.m.</span></div>
@@ -3086,7 +4065,7 @@
     </article></div></section><p class="none-match" hidden>No events match that filter.</p></div>
   <footer>
     Always confirm times, prices and registration with the organizer before you go.<br>
-    Sources checked this run: Manual picks (0) · Charleston Moms (250) · Charleston Moms Network (0) · Kidding Around Charleston (50) · Charleston with Kids (0) · Littles in the Lowcountry (0) · Lowcountry Little Ones (40) · CHS for Less (0) · CHS Today (0) · Charleston City Paper (0) · City Paper Tickets (1) · Charleston Magazine (0) · Explore Charleston (0) · Experience Mount Pleasant (1) · Mount Pleasant Made (0) · Freshfields Village (75) · Visit Folly Beach (3) · City of Folly Beach (0) · Town of James Island (0) · Daniel Island POA (0) · Charleston County Parks (30) · The Refinery CHS (1) · Charleston County Library (129) · Charleston Museum (0) · SC Aquarium (0) · Kiawah Island Resort (250) · Christmas in Charleston (0) · The Charleston Santa (0) · Brookgreen Gardens (0) · Eventbrite — Charleston (67) · Eventbrite — West Ashley (20) · Eventbrite — Johns Island (20) · Eventbrite — James Island (20) · Eventbrite — Folly Beach (20) · Eventbrite — Wadmalaw (20) · Conservancy of the Sea Islands (0) · CHS Today Volunteer Guide (0) · Tattooed Moose (0)
+    Sources checked this run: Manual picks (0) · Charleston Moms (250) · Kidding Around Charleston (50) · Lowcountry Little Ones (40) · CHS Today (454) · Charleston City Paper (0) · City Paper Tickets (1) · Charleston Magazine (0) · Experience Mount Pleasant (1) · Mount Pleasant Made (0) · Freshfields Village (75) · Visit Folly Beach (3) · Daniel Island POA (0) · Charleston County Parks (30) · The Refinery CHS (1) · Eventbrite — Charleston (67) · Eventbrite — West Ashley (20) · Eventbrite — Johns Island (20) · Eventbrite — James Island (20) · Eventbrite — Folly Beach (20) · Eventbrite — Wadmalaw (20) · Holy City Sinner (0) · Explore Charleston (0) · Charleston Moms Network (0) · Christmas in Charleston (0) · Conservancy of the Sea Islands (0) · Charleston Museum (0) · Town of Mount Pleasant (0) · City of Charleston (0) · Charleston County Library (252) · SC Aquarium (0) · Kiawah Island Resort (250) · The Charleston Santa (0) · Brookgreen Gardens (0) · CHS Today Volunteer Guide (0) · Tattooed Moose (0)
   </footer>
 </main>
 <script>
