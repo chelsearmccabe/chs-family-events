@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:46:49.714336-05:00",
+  "generated": "2026-12-16T16:08:00.009229-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -218,7 +218,7 @@
     },
     {
       "source": "Pour House",
-      "count": 86,
+      "count": 90,
       "note": "ok via tribe_api"
     },
     {
@@ -243,7 +243,7 @@
     },
     {
       "source": "Charleston Library Society",
-      "count": 30,
+      "count": 38,
       "note": "ok via tribe_api"
     },
     {
@@ -333,12 +333,12 @@
     },
     {
       "source": "RunSignup races",
-      "count": 33,
+      "count": 37,
       "note": "ok"
     },
     {
       "source": "Charleston County Library",
-      "count": 265,
+      "count": 260,
       "note": "ok"
     },
     {
@@ -363,8 +363,8 @@
     },
     {
       "source": "CHS Today Volunteer Guide",
-      "count": 30,
-      "note": "ok via discover"
+      "count": 0,
+      "note": "tribe_api: HTTP 404; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Tattooed Moose",
@@ -1631,16 +1631,16 @@
       "url": "https://holycitysinner.com/entertainment/charleston-symphony-announces-2026-2027-season/",
       "venue": "Gaillard Center, 95 Calhoun St, Charleston, SC",
       "address": "",
-      "description": "The Charleston Symphony Orchestra\u2019s (CSO) 2026-2027 season invites audiences to experience a year defined by storytelling, artistic ambition, and the commanding sound of the orchestra in full force. The main series lineup features more than thirty performances across the Masterworks, Pops, Chamber, and Messiah programs, forming the foundation of a dynamic and expansive season. Additional community events and educational initiatives will be announced at a later date. Michael Smith, CSO Executive Director, said, \u201cThe Charleston Symphony has built extraordinary momentum over the past several year",
+      "description": "Charleston Symphony Orchestra Pop Series Four unique programs curated to entertain and uplift through a variety of musical genres, conducted by Yuriy Bekker. POPS No. 2: Holiday Pops! Thursday, December 17 and Friday, December 18, 2026 | 7:30 p.m. Saturday, December 19, 2026 | 1:00 p.m. & 7:30 p.m. | Gaillard Center Cheyenne Jackson, Vocals CSO Chorus & Palmetto Collective Broadway star Cheyenne Jackson, also known for his recurring roles on NBC\u2019s 30 Rock and Fox's Glee, will headline this year\u2019s holiday spectacular. POPS No. 3: ICONS - The Voices That Changed Music Thursday, January 21, 2027 ",
       "price_text": "",
       "source": "Holy City Sinner",
-      "category": "Library & storytime",
+      "category": "Shows & movies",
       "ages": null,
       "price": null,
       "drive_minutes": 25,
       "indoor": true,
       "register": false,
-      "score": 0.62,
+      "score": 0.59,
       "badge": null
     },
     {
@@ -1891,16 +1891,16 @@
       "url": "https://holycitysinner.com/entertainment/charleston-symphony-announces-2026-2027-season/",
       "venue": "Gaillard Center, 95 Calhoun St, Charleston, SC",
       "address": "",
-      "description": "The Charleston Symphony Orchestra\u2019s (CSO) 2026-2027 season invites audiences to experience a year defined by storytelling, artistic ambition, and the commanding sound of the orchestra in full force. The main series lineup features more than thirty performances across the Masterworks, Pops, Chamber, and Messiah programs, forming the foundation of a dynamic and expansive season. Additional community events and educational initiatives will be announced at a later date. Michael Smith, CSO Executive Director, said, \u201cThe Charleston Symphony has built extraordinary momentum over the past several year",
+      "description": "Charleston Symphony Orchestra Pop Series Four unique programs curated to entertain and uplift through a variety of musical genres, conducted by Yuriy Bekker. POPS No. 2: Holiday Pops! Thursday, December 17 and Friday, December 18, 2026 | 7:30 p.m. Saturday, December 19, 2026 | 1:00 p.m. & 7:30 p.m. | Gaillard Center Cheyenne Jackson, Vocals CSO Chorus & Palmetto Collective Broadway star Cheyenne Jackson, also known for his recurring roles on NBC\u2019s 30 Rock and Fox's Glee, will headline this year\u2019s holiday spectacular. POPS No. 3: ICONS - The Voices That Changed Music Thursday, January 21, 2027 ",
       "price_text": "",
       "source": "Holy City Sinner",
-      "category": "Library & storytime",
+      "category": "Shows & movies",
       "ages": null,
       "price": null,
       "drive_minutes": 25,
       "indoor": true,
       "register": false,
-      "score": 0.62,
+      "score": 0.59,
       "badge": null
     },
     {
@@ -2704,6 +2704,26 @@
       "badge": null
     },
     {
+      "title": "Story Time In The Rabbit Hole \u2013 Opposites",
+      "start": "2027-01-19T15:30:00-05:00",
+      "end": "2027-01-19T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonlibrarysociety.org/event/story-time-in-the-rabbit-hole-opposites/",
+      "venue": "Charleston Library Society",
+      "address": "164 King Street, Charleston, 29401",
+      "description": "Due to the high enthusiasm surrounding Story Time, we will be offering this to members only. To join the Library Society, please Join us for our beloved Story Time in the Rabbit Hole! During this hour-long, kid-friendly program, children and their parents/caregivers will join Justine, our Children\u2019s Programming Coordinator, to read in the Rabbit Hole and make an on-theme craft to bring home. For this Story Time, Justine will read Hello Hello by Brendan Wenzel, and the craft will be day and night wheels! Story Time will repeat every Tuesday and Thursday at 3:30 pm\u2013we hope to see you there! Rese",
+      "price_text": "",
+      "source": "Charleston Library Society",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.5,
+      "badge": null
+    },
+    {
       "title": "279th Annual Meeting",
       "start": "2027-01-19T17:00:00-05:00",
       "end": "2027-01-19T19:00:00-05:00",
@@ -2712,6 +2732,26 @@
       "venue": "Charleston Library Society",
       "address": "164 King Street, Charleston, 29401",
       "description": "Offered at no cost, but with RSVP, only our members are invited to join for this one evening each year, exclusively dedicated to the work of the CLS. As we bookend the year of the 250th, this 279th Annual Meeting of the Charleston Library Society will be nothing short of special. Following the business meeting, it is our honor to host Iris de Rode, renowned Dutch historian and award-winning author based in Washington, DC. Having recently participated in Ken Burns\u2019 PBS series The American Revolution and its debut across the US in addition to so many other interesting appearances throughout the ",
+      "price_text": "",
+      "source": "Charleston Library Society",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.5,
+      "badge": null
+    },
+    {
+      "title": "Story Time In The Rabbit Hole \u2013 Opposites",
+      "start": "2027-01-21T15:30:00-05:00",
+      "end": "2027-01-21T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonlibrarysociety.org/event/story-time-in-the-rabbit-hole-opposites-2/",
+      "venue": "Charleston Library Society",
+      "address": "164 King Street, Charleston, 29401",
+      "description": "Due to the high enthusiasm surrounding Story Time, we will be offering this to members only. To join the Library Society, please Join us for our beloved Story Time in the Rabbit Hole! During this hour-long, kid-friendly program, children and their parents/caregivers will join Justine, our Children\u2019s Programming Coordinator, to read in the Rabbit Hole and make an on-theme craft to bring home. For this Story Time, Justine will read Hello Hello by Brendan Wenzel, and the craft will be day and night wheels! Story Time will repeat every Tuesday and Thursday at 3:30 pm\u2013we hope to see you there! Rese",
       "price_text": "",
       "source": "Charleston Library Society",
       "category": "Library & storytime",
@@ -2764,6 +2804,26 @@
       "badge": null
     },
     {
+      "title": "Saturday Story Time In The Rabbit Hole \u2013 Opposites",
+      "start": "2027-01-23T10:00:00-05:00",
+      "end": "2027-01-23T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonlibrarysociety.org/event/saturday-story-time-in-the-rabbit-hole-opposites/",
+      "venue": "Charleston Library Society",
+      "address": "164 King Street, Charleston, 29401",
+      "description": "Due to the high enthusiasm surrounding Story Time, we will be offering this to members only. To join the Library Society, please Join us for our beloved Story Time in the Rabbit Hole! During this hour-long, kid-friendly program, children and their parents/caregivers will join Justine, our Children\u2019s Programming Coordinator, to read in the Rabbit Hole and make an on-theme craft to bring home. For this Story Time, Shannon will read Hello Hello by Brendan Wenzel, and the craft will be day and night wheels! Saturday Story Time will repeat every Saturday from 10:00-11:00 am. We hope you can join us",
+      "price_text": "",
+      "source": "Charleston Library Society",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.62,
+      "badge": null
+    },
+    {
       "title": "Saturday Renaissance",
       "start": "2027-01-23T10:30:00-05:00",
       "end": "2027-01-23T12:00:00-05:00",
@@ -2784,6 +2844,26 @@
       "badge": null
     },
     {
+      "title": "Story Time In The Rabbit Hole \u2013 New Boot Goofin\u2019!",
+      "start": "2027-01-26T15:30:00-05:00",
+      "end": "2027-01-26T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonlibrarysociety.org/event/story-time-in-the-rabbit-hole-new-boot-goofin/",
+      "venue": "Charleston Library Society",
+      "address": "164 King Street, Charleston, 29401",
+      "description": "Due to the high enthusiasm surrounding Story Time, we will be offering this to members only. To join the Library Society, please Join us for our beloved Story Time in the Rabbit Hole! During this hour-long, kid-friendly program, children and their parents/caregivers will join Justine, our Children\u2019s Programming Coordinator, to read in the Rabbit Hole and make an on-theme craft to bring home. For this Story Time, Justine will read Holly\u2019s Red Boots by Francesca Chessa, and the craft will be watercolor boots! Story Time will repeat every Tuesday and Thursday at 3:30 pm\u2013we hope to see you there! ",
+      "price_text": "",
+      "source": "Charleston Library Society",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.5,
+      "badge": null
+    },
+    {
       "title": "The World\u2019s Whisky",
       "start": "2027-01-26T18:00:00-05:00",
       "end": "2027-01-26T19:00:00-05:00",
@@ -2801,6 +2881,26 @@
       "indoor": true,
       "register": false,
       "score": 0.5,
+      "badge": null
+    },
+    {
+      "title": "Saturday Story Time In The Rabbit Hole \u2013 New Boot Goofin\u2019!",
+      "start": "2027-01-30T10:00:00-05:00",
+      "end": "2027-01-30T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonlibrarysociety.org/event/saturday-story-time-in-the-rabbit-hole-new-boot-goofin/",
+      "venue": "Charleston Library Society",
+      "address": "164 King Street, Charleston, 29401",
+      "description": "Due to the high enthusiasm surrounding Story Time, we will be offering this to members only. To join the Library Society, please Join us for our beloved Story Time in the Rabbit Hole! During this hour-long, kid-friendly program, children and their parents/caregivers will join Justine, our Children\u2019s Programming Coordinator, to read in the Rabbit Hole and make an on-theme craft to bring home. For this Story Time, Shannon will read Holly\u2019s Red Boots by Francesca Chessa, and the craft will be watercolor boots! Saturday Story Time will repeat every Saturday from 10:00-11:00 am. We hope you can joi",
+      "price_text": "",
+      "source": "Charleston Library Society",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.62,
       "badge": null
     },
     {
@@ -3124,6 +3224,26 @@
       "badge": null
     },
     {
+      "title": "Cooper's Coastal 5K",
+      "start": "2027-02-27T08:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://runsignup.com/Race/SC/MountPleasant/EastCooperMontessori5K",
+      "venue": "444 Needlerush Pkwy, Mount Pleasant, 29464",
+      "address": "444 Needlerush Pkwy, Mount Pleasant, 29464",
+      "description": "Get ready to Soar Strong and Run Proud with your ECMCS school community! You won't want to miss the opportunity to be a part of Cooper's inaugural flight. Lace up (or dust off) your running shoes and come out to enjoy the family fun along this beautiful trail at Palmetto Islands County Park. There will be a 5K course, 1 mile out and back course, and tons of fun activities for everyone in the family. Whether you're chasing a personal best or just want to have a fun run with friends while supporting a great cause, Cooper hopes to see you there! Bring your friends and neighbors because there's so",
+      "price_text": "$30.00",
+      "source": "RunSignup races",
+      "category": "Parade & festival",
+      "ages": null,
+      "price": 30.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.57,
+      "badge": null
+    },
+    {
       "title": "Puppy Love 5K Run/Walk",
       "start": "2027-02-06T09:00:00-05:00",
       "end": "2027-02-06T12:00:00-05:00",
@@ -3327,29 +3447,6 @@
       "indoor": true,
       "register": false,
       "score": 0.45,
-      "badge": "Resort guests \u2014 check access"
-    },
-    {
-      "title": "Camp Kiawah",
-      "start": "2027-01-15T08:30:00-05:00",
-      "end": "2027-01-15T12:30:00-05:00",
-      "all_day": false,
-      "url": "https://kiawahresort.com/event/camp-kiawah-6/2027-01-15/",
-      "venue": "Night Heron Park Pavilion",
-      "address": "4000 Sea Forest Park, Kiawah Island",
-      "description": "Camp Kiawah is our themed day camp dedicated to making every day memorable for your child! Each session is themed with games, crafts, and snacks- guaranteed to be tons of fun! For ages 3-10. Schedule subject to change. Camp Themes: Friday- Tiny Green Thumbs: Dig, plant and play! Campers will enjoy nature fun, and a special fairy garden adventure. Saturday- Red, White, and Rodeo: Yeehaw! Time to lasso up the campers for an American Western good time. Join us at camp as we hunt for bandits, racehorses and more rodeo traditions with red, white and blue flair. Sunday- Candyland: Imagine a world wh",
-      "price_text": "",
-      "source": "Kiawah Island Resort",
-      "category": "STEAM & crafts",
-      "ages": [
-        3,
-        10
-      ],
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
       "badge": "Resort guests \u2014 check access"
     },
     {
@@ -3979,26 +4076,6 @@
       "badge": null
     },
     {
-      "title": "Holiday Caroling \u201cSleigh\u201d Ride in Downtown Charleston!",
-      "start": "2026-12-19T16:00:00-05:00",
-      "end": "2026-12-19T21:00:00-05:00",
-      "all_day": false,
-      "url": "https://oldsouthcarriage.com/carriage-tours/christmas-carriage-ride/",
-      "venue": "Old South Carriage Company, 14 Anson Street, Charleston, SC",
-      "address": "",
-      "description": "Discover a magical evening as a few of Santa\u2019s helpers drive your group in a specially decorated, one-horse open \u201csleigh.\u201d Delight in a festive thirty-minute holiday experience that includes a twenty-minute caroling ride through downtown Charleston. Then return to Santa's Stable to savor hot chocolate and cookies and to get your photos taken with Santa. This unique activity will bring joy to the whole family, especially kids! Book your seats at: oldsouthcarriage.com/carriage-tours/christmas-carriage-ride",
-      "price_text": "",
-      "source": "Holy City Sinner",
-      "category": "Shows & movies",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.59,
-      "badge": null
-    },
-    {
       "title": "Pok\u00e9mon Club",
       "start": "2026-12-17T15:30:00-05:00",
       "end": "2026-12-17T16:30:00-05:00",
@@ -4022,6 +4099,26 @@
       "indoor": true,
       "register": false,
       "score": 0.55,
+      "badge": null
+    },
+    {
+      "title": "Homo for the Holidays",
+      "start": "2026-12-18T20:00:00-05:00",
+      "end": "2026-12-18T20:00:00-05:00",
+      "all_day": false,
+      "url": "https://www.witsendcharleston.com/shows/398254?e=105751",
+      "venue": "Wit's End Comedy Club and Lounge, 3320 Rivers Avenue, North Charleston, SC",
+      "address": "",
+      "description": "Make the Yuletide gay. Like, really gay. Clip it, queens and kings (short and tall)! Wit\u2019s End is decking the halls, jingling the balls, and serving up a fabulously festive night of stand-up comedy. Join MK Kern, Shawna Jarrett, Ryan Poole, and Georgia Warder for an evening of holiday hilarity, queer cheer, and enough sass to put Santa on the naughty list. Whether you\u2019re naughty, nice, or still in the closet with the Christmas decorations, everyone is welcome at this unapologetically merry celebration.",
+      "price_text": "",
+      "source": "Holy City Sinner",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.6,
       "badge": null
     },
     {
@@ -5981,29 +6078,6 @@
       "badge": null
     },
     {
-      "title": "Hot Chocolate Slime",
-      "start": "2026-12-16T14:45:00-05:00",
-      "end": "2026-12-16T15:45:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18059283",
-      "venue": "West Ashley, West Ashley Library",
-      "address": "",
-      "description": "Chocolate during the winter holidays symbolizes joy, warmth, gratitude, love, and the sharing of sweetness. Join us for a fun afternoon making hot chocolate slime, and take home a small container while supplies last. Audience: Kids & Families Category: After School, Holiday/Tradition/Celebration, STEAM",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": true,
-      "register": false,
-      "score": 0.48,
-      "badge": null
-    },
-    {
       "title": "LEGO Club (Ages 5-11)",
       "start": "2027-01-06T15:15:00-05:00",
       "end": "2027-01-06T16:00:00-05:00",
@@ -6878,6 +6952,29 @@
       "badge": null
     },
     {
+      "title": "Art Room Surprise",
+      "start": "2026-12-27T13:00:00-05:00",
+      "end": "2026-12-27T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/art-room-surprise-14",
+      "venue": "Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC, 29403, United States",
+      "address": "",
+      "description": "A new art project every week! Get creative with different materials and techniques for ages 3 and up. Free with museum admission. Cost: Free with museum admission. Location: Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC 29403",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "STEAM & crafts",
+      "ages": [
+        3,
+        99
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.9,
+      "badge": null
+    },
+    {
       "title": "Charleston Christmas Special",
       "start": "2026-12-17T19:00:00-05:00",
       "end": "2026-12-17T19:00:00-05:00",
@@ -7451,29 +7548,6 @@
       "badge": null
     },
     {
-      "title": "Johns Island Youth Wrestling Ages 5-12",
-      "start": "2026-12-16T00:00:00-05:00",
-      "end": null,
-      "all_day": true,
-      "url": "https://www.ccprc.com/event/johns-island-youth-wrestling-ages-5-12/583/",
-      "venue": "",
-      "address": "",
-      "description": "This program is an ideal introduction to the sport of wrestling, focusing on the development of motor skills, techniques, rules, safety, and having fun. Participants will learn proper body position of Categories: Youth Sports",
-      "price_text": "",
-      "source": "Charleston County Parks",
-      "category": "Family fun",
-      "ages": [
-        5,
-        12
-      ],
-      "price": null,
-      "drive_minutes": 5,
-      "indoor": false,
-      "register": false,
-      "score": 0.49,
-      "badge": null
-    },
-    {
       "title": "Stories in the Park: Tails & Tales",
       "start": "2026-12-16T16:30:00-05:00",
       "end": null,
@@ -7742,6 +7816,26 @@
       "badge": null
     },
     {
+      "title": "Daniel Conato's Cosmic Country - \"Down On Horse\" Winter Tour",
+      "start": "2026-12-17T19:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/daniel-conato-s-cosmic-country-down-on-horse-winter-tour-13274650",
+      "venue": "Pour House, Charleston, SC",
+      "address": "",
+      "description": "Daniel Donato's Cosmic Country \"Down One Horse\" Winter Tour 3 Nights December, 17,18,19, 2026 Charleston Pour House | Main Stage 12.17 - wsg Larry Keel 12.18 - wsg Kanika Moore 12.19 - wsg Jon\u2026 Categories: Music",
+      "price_text": "$35 \u2013 $40",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 35.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
       "title": "American MahJongg at McClellanville",
       "start": "2026-12-21T11:00:00-05:00",
       "end": "2026-12-21T13:00:00-05:00",
@@ -7876,6 +7970,29 @@
       "indoor": true,
       "register": true,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Savannah Takeover",
+      "start": "2026-12-17T20:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/savannah-takeover-08fbf359",
+      "venue": "Music Farm, Charleston, SC",
+      "address": "",
+      "description": "Doors at 7:30 pm | Show at 8:00 pm AGE POLICY: Minors 17 & under are required to be accompanied by an adult, age 18 or older. The venue is not responsible for minors on the premises. Categories: Music",
+      "price_text": "Tickets",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": [
+        0,
+        17
+      ],
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.58,
       "badge": null
     },
     {
@@ -8111,6 +8228,29 @@
       "indoor": true,
       "register": false,
       "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Star Therapy Dogs",
+      "start": "2027-01-09T10:30:00-05:00",
+      "end": "2027-01-09T11:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18034864",
+      "venue": "John L. Dart - Community Room, John L. Dart Library",
+      "address": "",
+      "description": "Build some confidence in reading by practicing with the Star Therapy dogs! Call 843-722-7550 for more information. Audience: Kids & Families Category: Early Literacy, Family Literacy",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.7,
       "badge": null
     },
     {
@@ -8351,6 +8491,53 @@
       "badge": null
     },
     {
+      "title": "Movie Play Date: Rise of the Guardians",
+      "start": "2027-01-09T10:00:00-05:00",
+      "end": "2027-01-09T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18180806",
+      "venue": "Bees Ferry West Ashley, Bees Ferry West Ashley Library",
+      "address": "",
+      "description": "Enjoy a morning of free play with educational and fun toys while watching the movie, Rise of the Guardians, Rated PG. Audience: Kids & Families Category: Films",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Shows & movies",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 20,
+      "indoor": true,
+      "register": false,
+      "score": 0.72,
+      "badge": null
+    },
+    {
+      "title": "Pok\u00e9mon Trading Day",
+      "start": "2027-01-09T13:00:00-05:00",
+      "end": "2027-01-09T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18196153",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Meet other Pok\u00e9mon Trainers, show off your favorites, compare/trade cards, and maybe even battle! Audience: Kids & Families, Teens Category: Games/Activities",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families",
+        "Teens"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.85,
+      "badge": null
+    },
+    {
       "title": "Flip Flop Drop",
       "start": "2026-12-31T21:00:00-05:00",
       "end": "2026-12-31T23:55:00-05:00",
@@ -8475,29 +8662,6 @@
       "badge": null
     },
     {
-      "title": "Family Storytime",
-      "start": "2027-01-05T10:00:00-05:00",
-      "end": "2027-01-05T10:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17982552",
-      "venue": "West Ashley, West Ashley Library",
-      "address": "",
-      "description": "All ages are invited to join us for stories, songs, rhymes, movement, and more! Audience: Kids & Families Category: Family Literacy, Storytimes",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": true,
-      "register": false,
-      "score": 0.46,
-      "badge": null
-    },
-    {
       "title": "Kidmmunity Hour",
       "start": "2026-12-22T15:00:00-05:00",
       "end": "2026-12-22T16:00:00-05:00",
@@ -8538,6 +8702,26 @@
       "indoor": false,
       "register": false,
       "score": 0.48,
+      "badge": null
+    },
+    {
+      "title": "Christmas at Drayton Hall",
+      "start": "2026-12-18T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/christmas-at-drayton-hall-993fa1e5",
+      "venue": "Drayton Hall, Charleston, SC",
+      "address": "",
+      "description": "4 to 18 December 2026 Checked 2026-11-11 Listed by Endure. The organizer is the authority; confirm before traveling. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.55,
       "badge": null
     },
     {
@@ -8600,6 +8784,26 @@
       "indoor": true,
       "register": false,
       "score": 0.62,
+      "badge": null
+    },
+    {
+      "title": "North Charleston Social Club | Foodies + New Friends",
+      "start": "2026-12-17T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/north-charleston-social-club-foodies-new-friends-da492740",
+      "venue": "Restaurant of the Month, North Charleston, SC",
+      "address": "",
+      "description": "Join us for dinner at a different restaurant. Build your community while supporting local businesses each month Categories: Community",
+      "price_text": "$23.18",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 23.18,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
       "badge": null
     },
     {
@@ -8683,28 +8887,6 @@
       "indoor": false,
       "register": false,
       "score": 0.47,
-      "badge": null
-    },
-    {
-      "title": "Annual Book Sale",
-      "start": "2026-12-13T12:00:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/annual-book-sale-53bc0242",
-      "venue": "Charleston Library Society, Charleston, SC",
-      "address": "",
-      "description": "Back by popular demand, we are pleased to announce the return of our beloved and now expanded Book Sale! Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Wednesday, December 16 \u00b7 12\u20131 p.m.",
-      "category": "Library & storytime",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.56,
       "badge": null
     },
     {
@@ -9152,6 +9334,26 @@
       "badge": null
     },
     {
+      "title": "Trivia Wednesday's!",
+      "start": "2026-12-17T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/trivia-wednesday-s-117fdbe5",
+      "venue": "DIG In The Park, North Charleston, SC",
+      "address": "",
+      "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
       "title": "Catch Santa, Beat the Grinch Run",
       "start": "2026-12-16T18:30:00-05:00",
       "end": null,
@@ -9456,26 +9658,6 @@
       "indoor": false,
       "register": false,
       "score": 0.5,
-      "badge": null
-    },
-    {
-      "title": "Holiday Concert by Ethos \u2014 Magnolia Plantation & Gardens",
-      "start": "2026-12-17T19:00:00-05:00",
-      "end": "2026-12-17T20:15:00-05:00",
-      "all_day": false,
-      "url": "https://www.magnoliaplantation.com/events/holiday-concert",
-      "venue": "Magnolia Plantation and Gardens",
-      "address": "3550 Ashley River Road Charleston, SC, 29414 United States",
-      "description": "",
-      "price_text": "",
-      "source": "Magnolia Plantation",
-      "category": "Shows & movies",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
       "badge": null
     },
     {
