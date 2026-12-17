@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T16:08:00.009229-05:00",
+  "generated": "2026-12-16T20:48:24.116465-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -58,8 +58,8 @@
     },
     {
       "source": "Visit Folly Beach",
-      "count": 3,
-      "note": "ok via ical"
+      "count": 1,
+      "note": "ok via jsonld"
     },
     {
       "source": "Daniel Island POA",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 260,
+      "count": 248,
       "note": "ok"
     },
     {
@@ -5715,55 +5715,6 @@
       "badge": null
     },
     {
-      "title": "Coding Club: Play",
-      "start": "2026-12-16T15:30:00-05:00",
-      "end": "2026-12-16T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17931699",
-      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
-      "address": "",
-      "description": "WANDO LIBRARY - Come play games on Scratch with others. This session WON'T include formal whole-group coding instruction. Limit 1 class per month per person. Ages 7+. Registration is required. *Please email WMTP-ChildrensServices@ccpl.org, calling 843-805-6888 or dropping by the Children's Desk to register.* Audience: Kids & Families Category: Technology",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": [
-        7,
-        99
-      ],
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": true,
-      "score": 0.53,
-      "badge": null
-    },
-    {
-      "title": "The Charleston Christmas Special \u2013 Kids Free Night",
-      "start": "2026-12-16T19:00:00-05:00",
-      "end": "2026-12-16T19:00:00-05:00",
-      "all_day": false,
-      "url": "https://kiddingaroundcharleston.com/events/the-charleston-christmas-special-kids-free-night",
-      "venue": "Charleston Music Hall, 37 John St, Charleston, SC, 29403, United States",
-      "address": "",
-      "description": "A holiday musical show from Moranz Entertainment featuring some of the country's most talented singers, dancers and musicians \u2014 now in its 31st year! Show time: 7:00 pm. Tonight is KIDS FREE NIGHT! Discounted rates are available for kids 12 & under. Cost: Ticketed \u2013 see website for prices Location: Charleston Music Hall, 37 John St, Charleston, SC 29403",
-      "price_text": "",
-      "source": "Kidding Around Charleston",
-      "category": "Santa & holiday",
-      "ages": [
-        0,
-        12
-      ],
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.76,
-      "badge": null
-    },
-    {
       "title": "Family Storytime (birth - 5 years) at Main Library",
       "start": "2026-12-16T10:30:00-05:00",
       "end": "2026-12-16T11:00:00-05:00",
@@ -7418,29 +7369,6 @@
     },
     {
       "title": "Rookie",
-      "start": "2026-12-16T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/rookie-092fb73c",
-      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
-      "address": "",
-      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
-      "price_text": "$35",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": [
-        7,
-        11
-      ],
-      "price": 35.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "Rookie",
       "start": "2026-12-17T16:00:00-05:00",
       "end": null,
       "all_day": false,
@@ -7460,6 +7388,29 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
+      "badge": null
+    },
+    {
+      "title": "Rookie",
+      "start": "2026-12-18T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/rookie-7065eb41",
+      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
+      "address": "",
+      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
+      "price_text": "$35",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": [
+        7,
+        11
+      ],
+      "price": 35.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
       "badge": null
     },
     {
@@ -7548,26 +7499,6 @@
       "badge": null
     },
     {
-      "title": "Stories in the Park: Tails & Tales",
-      "start": "2026-12-16T16:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/stories-in-the-park-tails-and-tales-5aa22081",
-      "venue": "Kiawah Island Golf Resort, Kiawah Island, SC",
-      "address": "",
-      "description": "Join a Naturalist for a storybook reading as part of our Tails & Tales reading series. Children will gather to enjoy a fun and educational, animal-themed story read by one of our staff Naturalists\u2026 Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.52,
-      "badge": null
-    },
-    {
       "title": "\ud83d\udc3e Paint Your Pet \ud83c\udfa8",
       "start": "2026-12-17T19:00:00-05:00",
       "end": null,
@@ -7585,6 +7516,26 @@
       "indoor": false,
       "register": false,
       "score": 0.46,
+      "badge": null
+    },
+    {
+      "title": "Sacred Spaces: Behind the Scenes Tour",
+      "start": "2026-12-18T14:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/sacred-spaces-behind-the-scenes-tour-af260416",
+      "venue": "May Forest State Park, Charleston, SC",
+      "address": "",
+      "description": "Join us on a special behind the scenes tour around May Forest State Park. May Forest was previously owned by the Sisters of Charity of Our Lady of Mercy, but now it is South Carolina's newest state\u2026 Categories: Attractions",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
       "badge": null
     },
     {
@@ -7734,6 +7685,26 @@
       "badge": null
     },
     {
+      "title": "Chris Boone",
+      "start": "2026-12-18T15:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/chris-boone-b34d84fe",
+      "venue": "Firefly Distillery, Charleston, SC",
+      "address": "",
+      "description": "Blending a songwriting influence from a lifetime of worldwide travel and musical influences, Chris Boone creates a musical expression driven to inspire and intrigue with an eclectic blend of unique\u2026 Categories: Music",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Shows & movies",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.59,
+      "badge": null
+    },
+    {
       "title": "Full Time | Demetrius Bing",
       "start": "2026-11-19T10:00:00-05:00",
       "end": "2027-01-16T23:59:00-05:00",
@@ -7753,6 +7724,46 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "Full Time | Demetrius Bing",
+      "start": "2026-12-18T10:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/full-time-demetrius-bing-490bc002",
+      "venue": "Public Works Art Center | East Gallery, Summerville, SC",
+      "address": "",
+      "description": "East Gallery | November 19th \u2014 January 16th | Opening Reception: November 19th from 5:30pm \u2014 8:30pm Artist Statement: Demetrius Bing | Art of Bing For me, art is more than just putting paint on a\u2026 Categories: Arts",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 50,
+      "indoor": true,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Give a Child More Than a Chance. Give Them Opportunity.",
+      "start": "2026-12-18T15:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/give-a-child-more-than-a-chance-give-them-opportunity-28942bdb",
+      "venue": "Baxter-Patrick James Island Library, Charleston, SC",
+      "address": "",
+      "description": "Give a Child More Than a Chance. Give Them Opportunity. Every child deserves the opportunity to learn, grow, discover their strengths, build confidence,and build a life filled with possibilities. Categories: Tech",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 15,
+      "indoor": true,
+      "register": false,
+      "score": 0.73,
       "badge": null
     },
     {
@@ -7950,6 +7961,26 @@
       "indoor": false,
       "register": false,
       "score": 0.74,
+      "badge": null
+    },
+    {
+      "title": "Lowcountry Stroll",
+      "start": "2026-12-18T10:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/lowcountry-stroll-0335a8a7",
+      "venue": "May Forest State Park, Charleston, SC",
+      "address": "",
+      "description": "May Forest is still in its planning and development stage, but the grounds are open for exploration. 6 mile loop, perfect for an easy hike that encourages discovery at every turn. Categories: Attractions",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
       "badge": null
     },
     {
@@ -8406,26 +8437,6 @@
       "badge": null
     },
     {
-      "title": "(Live) DJ Xmas Rave Ride @ Share House",
-      "start": "2026-12-16T19:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/live-dj-xmas-rave-ride-share-house-aa8877a3",
-      "venue": "Hot Girl Cycle Club, Charleston, SC",
-      "address": "",
-      "description": "7:00 PM CHRISTMAS RAVE Spin Class at SHARE HOUSE with LIVE DJ @DEZ HGCC Members get 50% off event ride tickets! DM/EMAIL for discount code! Categories: Attractions",
-      "price_text": "$35.55",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 35.55,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.49,
-      "badge": null
-    },
-    {
       "title": "Book Club in the Park",
       "start": "2026-12-17T18:00:00-05:00",
       "end": null,
@@ -8642,26 +8653,6 @@
       "badge": null
     },
     {
-      "title": "Free Santa Pictures with Santa at Tweedle Beedle Summerville",
-      "start": "2026-12-16T15:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/free-santa-pictures-with-santa-at-tweedle-beedle-summerville-4148f82c",
-      "venue": "Tweedle Beedle, Summerville, SC",
-      "address": "",
-      "description": "FREE Santa Visits at Tweedle Beedle! One of our favorite Christmas traditions is back! Since opening Tweedle Beedle in 2020 Categories: Community",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 50,
-      "indoor": false,
-      "register": false,
-      "score": 0.49,
-      "badge": null
-    },
-    {
       "title": "Kidmmunity Hour",
       "start": "2026-12-22T15:00:00-05:00",
       "end": "2026-12-22T16:00:00-05:00",
@@ -8682,26 +8673,6 @@
       "indoor": true,
       "register": false,
       "score": 0.72,
-      "badge": null
-    },
-    {
-      "title": "Business and Brotherhood",
-      "start": "2026-12-16T17:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/business-and-brotherhood-9fc3551c",
-      "venue": "Henry's On The Market Bar and Restaurant, Charleston, SC",
-      "address": "",
-      "description": "Building relationships, growing businesses, and serving our community. Join us every 3rd Wednesday, 5-7 PM at Henry\u2019s. Categories: Business",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Markets",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
       "badge": null
     },
     {
@@ -8762,6 +8733,26 @@
       "indoor": false,
       "register": false,
       "score": 0.59,
+      "badge": null
+    },
+    {
+      "title": "Rudolph the Red-Nosed Reindeer, Jr.",
+      "start": "2026-12-18T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/rudolph-the-red-nosed-reindeer-jr-a26c11ac",
+      "venue": "547 Long Point Rd, Mount Pleasant, SC",
+      "address": "",
+      "description": "Rudolph the Red- Nosed Reindeer, Jr. A Holiday Tradition for the Whole Family! It's not the holidays without Rudolph! Categories: Arts",
+      "price_text": "Tickets",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
       "badge": null
     },
     {
@@ -8867,26 +8858,6 @@
       "indoor": true,
       "register": false,
       "score": 0.9,
-      "badge": null
-    },
-    {
-      "title": "Adult Ballet",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/adult-ballet-48de3e0e",
-      "venue": "Get Move Breathe, Charleston, SC",
-      "address": "",
-      "description": "This isn\u2019t your childhood ballet class \u2014its a playful, feel-good ballet class for every body and any background. Categories: Arts",
-      "price_text": "$28",
-      "source": "CHS Today",
-      "category": "Shows & movies",
-      "ages": null,
-      "price": 28.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
       "badge": null
     },
     {
@@ -9270,6 +9241,49 @@
       "badge": null
     },
     {
+      "title": "Dog-Friendly Mingle + Bark",
+      "start": "2026-12-18T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/dog-friendly-mingle-bark-a3a69692",
+      "venue": "Broken Leash Dog Park & Bar, North Charleston, SC",
+      "address": "",
+      "description": "Weekly Spotlight Breed Meetup with drinks, casual mingling, and relaxed playtime for dogs. Categories: Community",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.7,
+      "badge": null
+    },
+    {
+      "title": "Youth: Foundations",
+      "start": "2026-12-18T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/youth-foundations-e74ccd37",
+      "venue": "Ethos Sports Performance, Charleston, SC",
+      "address": "",
+      "description": "Ages 8-12 Learn the foundations of movement, coordination, balance, and acceleration Categories: Kids & Family",
+      "price_text": "Tickets",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": [
+        8,
+        12
+      ],
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.49,
+      "badge": null
+    },
+    {
       "title": "Christmas on the Square",
       "start": "2026-12-05T00:00:00-05:00",
       "end": "2026-12-18T23:59:00-05:00",
@@ -9354,23 +9368,23 @@
       "badge": null
     },
     {
-      "title": "Catch Santa, Beat the Grinch Run",
-      "start": "2026-12-16T18:30:00-05:00",
+      "title": "Elf Ride Feat. Buddy & Jovie",
+      "start": "2026-12-18T06:00:00-05:00",
       "end": null,
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/catch-santa-beat-the-grinch-run-a52e9f07",
-      "venue": "Fleet Feet Mount Pleasant, Mount Pleasant, SC",
+      "url": "https://6amcity.com/sc/charleston/events/elf-ride-feat-buddy-and-jovie-92596768",
+      "venue": "Ride & Roll Cycling Studio, Charleston, SC",
       "address": "",
-      "description": "When: Wednesday, December 16 \u00b7 6:30\u20138 p.m. Categories: Community",
-      "price_text": "See details",
+      "description": "When: Friday, December 18 \u00b7 6\u20136:45 a.m. Categories: Attractions",
+      "price_text": "$12 \u2013 $24",
       "source": "CHS Today",
       "category": "Santa & holiday",
       "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
+      "price": 12.0,
+      "drive_minutes": 25,
+      "indoor": true,
       "register": false,
-      "score": 0.48,
+      "score": 0.62,
       "badge": null
     },
     {
@@ -9414,26 +9428,6 @@
       "indoor": false,
       "register": false,
       "score": 0.63,
-      "badge": null
-    },
-    {
-      "title": "BINGO Monday's!",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/bingo-monday-s-67f7db90",
-      "venue": "DIG In The Park, North Charleston, SC",
-      "address": "",
-      "description": "Join us every Monday for BINGO! Categories: Nightlife",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.56,
       "badge": null
     },
     {
