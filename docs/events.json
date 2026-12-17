@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:57:36.187810-05:00",
+  "generated": "2026-12-17T17:09:19.463847-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -168,7 +168,7 @@
     },
     {
       "source": "Town of Summerville",
-      "count": 92,
+      "count": 104,
       "note": "ok"
     },
     {
@@ -199,7 +199,7 @@
     {
       "source": "North Charleston Coliseum & PAC",
       "count": 0,
-      "note": "no events"
+      "note": "error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.northcharlestoncoliseumpac.com/events/calendar/2026/12?v=2&detail_"
     },
     {
       "source": "Charleston Gaillard Center",
@@ -289,7 +289,7 @@
     {
       "source": "Charleston Tea Garden",
       "count": 0,
-      "note": "tribe_api: HTTP 404; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
+      "note": "tribe_api: HTTP 400; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
     },
     {
       "source": "Full Circle Farm",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 250,
+      "count": 246,
       "note": "ok"
     },
     {
@@ -4419,32 +4419,6 @@
       "badge": null
     },
     {
-      "title": "Pok\u00e9mon Club",
-      "start": "2026-12-17T15:30:00-05:00",
-      "end": "2026-12-17T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17687694",
-      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
-      "address": "",
-      "description": "Gotta catch \u2018em all! Come join us once a month and learn how to play the Trading Card Game, enjoy themed activities, and battle your friends! This program is sponsored by The Pok\u00e9mon Company International, ALA, and ALSC. No experience required. All materials provided! Ages 6-11. *Programs are first come, first served. Please check in with a Children's Department staff member 30 minutes before the program to see if a ticket is required. Audience: Kids & Families Category: Crafts/Hobbies, Games/Activities",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": [
-        6,
-        11
-      ],
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.55,
-      "badge": null
-    },
-    {
       "title": "Homo for the Holidays",
       "start": "2026-12-18T20:00:00-05:00",
       "end": "2026-12-18T20:00:00-05:00",
@@ -6329,32 +6303,6 @@
       "badge": null
     },
     {
-      "title": "Maker Muses",
-      "start": "2026-12-17T15:30:00-05:00",
-      "end": "2026-12-17T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17297250",
-      "venue": "Dorchester - Community Room, Dorchester Road Library",
-      "address": "",
-      "description": "At Maker Muses, we\u2019re all about dreaming, building, and having fun! Kids in grades 3\u20135 get to explore cool stuff like science, art, robots, and inventions. Our club is a place to be curious, creative, and totally awesome\u2014because every kid is a maker at heart! Audience: Kids & Families Category: STEAM",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "STEAM & crafts",
-      "ages": [
-        8,
-        11
-      ],
-      "price": 0.0,
-      "drive_minutes": 30,
-      "indoor": true,
-      "register": false,
-      "score": 0.53,
-      "badge": null
-    },
-    {
       "title": "New Year\u2019s Day 5K",
       "start": "2027-01-01T11:00:00-05:00",
       "end": "2027-01-01T12:00:00-05:00",
@@ -6862,29 +6810,6 @@
       "indoor": true,
       "register": false,
       "score": 0.55,
-      "badge": null
-    },
-    {
-      "title": "Afternoon Block Party",
-      "start": "2026-12-17T14:45:00-05:00",
-      "end": "2026-12-17T16:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17213592",
-      "venue": "West Ashley, West Ashley Library",
-      "address": "",
-      "description": "Join us each Thursday afternoon in the Children\u2019s area to play with Legos. Try a new challenge or free-play and make your own creation. Audience: Kids & Families Category: After School, Community Engagement, Crafts/Hobbies, Games/Activities, STEAM",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Parade & festival",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": true,
-      "register": false,
-      "score": 0.48,
       "badge": null
     },
     {
@@ -7510,6 +7435,26 @@
       "badge": null
     },
     {
+      "title": "Afternoon Block Party",
+      "start": "2026-12-17T14:45:00-05:00",
+      "end": "2026-12-17T16:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17213592",
+      "venue": "West Ashley",
+      "address": "West Ashley",
+      "description": "Date: Thursday, December 17, 2026 Time: 2:45pm - 4:00pm Location: West Ashley Branch: West Ashley Join us each Thursday afternoon in the Children's area to play with Legos. Try a new challenge or free-play and make your own creation.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Parade & festival",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 20,
+      "indoor": false,
+      "register": false,
+      "score": 0.48,
+      "badge": null
+    },
+    {
       "title": "Petco West Ashley Adoptions",
       "start": "2026-12-19T11:00:00-05:00",
       "end": "2026-12-19T15:00:00-05:00",
@@ -7916,6 +7861,26 @@
       "badge": null
     },
     {
+      "title": "The Charleston Santa",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/the-charleston-santa-34da255c",
+      "venue": "The Best Friend Train Museum, Charleston, SC",
+      "address": "",
+      "description": "Event Details Beginning Friday, November 27, The Best Friend Train Museum, conveniently situated between the downtown visitor center and the Children's Museum, will host The Charleston Santa. Categories: Attractions",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.85,
+      "badge": null
+    },
+    {
       "title": "Full Time | Demetrius Bing",
       "start": "2026-11-19T10:00:00-05:00",
       "end": "2027-01-16T23:59:00-05:00",
@@ -8215,6 +8180,26 @@
       "badge": null
     },
     {
+      "title": "Breakfast with Santa",
+      "start": "2026-12-19T08:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/breakfast-with-santa-a969ea8e",
+      "venue": "512 St James Ave, Goose Creek, SC",
+      "address": "",
+      "description": "Celebrate the magic of Christmas with St. James United Methodist Church! Join us for a festive morning of breakfast, holiday cheer, and special memories with Santa and Mrs. Claus. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 50,
+      "indoor": false,
+      "register": false,
+      "score": 0.5,
+      "badge": null
+    },
+    {
       "title": "Lowcountry Stroll",
       "start": "2026-12-18T10:00:00-05:00",
       "end": null,
@@ -8252,6 +8237,26 @@
       "indoor": true,
       "register": true,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Impact Christmas party: Axe Throwing Night",
+      "start": "2026-12-18T18:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/impact-christmas-party-axe-throwing-night-2eece62b",
+      "venue": "Throw Lumber Jill\u2019s",
+      "address": "",
+      "description": "Celebrate Christmas with IMPACT Players at Lumber Jill\u2019s Axe Throwing on December 18! Join us for two hours of axe throwing, dinner, and fellowship with great friends and brothers. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.6,
       "badge": null
     },
     {
@@ -8327,26 +8332,23 @@
       "badge": null
     },
     {
-      "title": "MPPD Reading Patrol",
-      "start": "2026-12-17T16:00:00-05:00",
-      "end": "2026-12-17T17:00:00-05:00",
+      "title": "Park Circle Cares - Free Produce",
+      "start": "2026-12-19T08:15:00-05:00",
+      "end": null,
       "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17931775",
-      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
+      "url": "https://6amcity.com/sc/charleston/events/park-circle-cares-free-produce-717adb9b",
+      "venue": "North Charleston High school gym, North Charleston, SC",
       "address": "",
-      "description": "WANDO LIBRARY- Listen to a story and visit with a Mt. Pleasant police officer. All ages. Under 6 with an adult. Audience: Kids & Families Category: After School, Early Literacy, Family Literacy",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
+      "description": "WEBSITE: Every 3rd Saturday of the Month FREE FOOD for anyone! Want to volunteer? You might get a little dirty, but you'll learn about our neighbors and have some fun too. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
       "ages": null,
       "price": 0.0,
       "drive_minutes": 35,
-      "indoor": true,
+      "indoor": false,
       "register": false,
-      "score": 0.53,
+      "score": 0.7,
       "badge": null
     },
     {
@@ -8438,6 +8440,32 @@
       "badge": null
     },
     {
+      "title": "Building Bonanza",
+      "start": "2027-01-11T15:30:00-05:00",
+      "end": "2027-01-11T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17518274",
+      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
+      "address": "",
+      "description": "Do you like to build? Join us as we have an open play with various building toys and challenges! For ages 2+ with a caregiver. Audience: Kids & Families Category: Games/Activities, STEAM",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": [
+        2,
+        99
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.62,
+      "badge": null
+    },
+    {
       "title": "Drop In Winter Party",
       "start": "2026-12-18T15:30:00-05:00",
       "end": "2026-12-18T17:30:00-05:00",
@@ -8481,6 +8509,26 @@
       "indoor": true,
       "register": false,
       "score": 0.51,
+      "badge": null
+    },
+    {
+      "title": "Reforged Gaming Lounge Annual Christmas Party",
+      "start": "2026-12-18T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/reforged-gaming-lounge-annual-christmas-party-d1b44453",
+      "venue": "Reforged Gaming Lounge, North Charleston, SC",
+      "address": "",
+      "description": "Tis the season to game and celebrate with the community! Reforged Gaming Lounge is hosting its annual Christmas Party, filled with food, drinks, games and prizes. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.6,
       "badge": null
     },
     {
@@ -8550,6 +8598,26 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
+      "badge": null
+    },
+    {
+      "title": "Of Good Cheer: Historic Holiday Beverages",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/of-good-cheer-historic-holiday-beverages-e5880b8f",
+      "venue": "Drayton Hall, Charleston, SC",
+      "address": "",
+      "description": "The holidays at Drayton Hall were a season of abundance: dinners, entertainments, and tables set for company that lingered well into the twelve days of Christmas. Categories: Arts",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.69,
       "badge": null
     },
     {
@@ -8742,28 +8810,6 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "Yard Debris",
-      "start": "2026-12-15T06:00:00-05:00",
-      "end": "2027-12-10T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/yard-debris-01f605b8",
-      "venue": "City of Folly Beach",
-      "address": "",
-      "description": "Tuesday and Wednesday: Yard debris and manmade items, e.g.: furniture, beach chairs, small appliances, etc Friday: metal, white goods, etc. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Friday, December 10 \u00b7 6 a.m.\u201312 p.m.",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.59,
       "badge": null
     },
     {
@@ -9021,6 +9067,26 @@
       "badge": null
     },
     {
+      "title": "Flick & Pop! (Teen) at the West Ashley Library",
+      "start": "2026-12-17T15:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/flick-and-pop-teen-at-the-west-ashley-library-0658f263",
+      "venue": "West Ashley, Charleston, SC",
+      "address": "",
+      "description": "Join us in the Teen area for popcorn and a movie! Hangout in a beanbag chair and enjoy the featured film: Soul. Rated PG Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 20,
+      "indoor": true,
+      "register": false,
+      "score": 0.5,
+      "badge": null
+    },
+    {
       "title": "One Christmas Carol",
       "start": "2026-12-18T19:30:00-05:00",
       "end": null,
@@ -9038,6 +9104,26 @@
       "indoor": false,
       "register": false,
       "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "Food Distribution with Park Circle Cares",
+      "start": "2026-12-19T08:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/food-distribution-with-park-circle-cares-c4e911f5",
+      "venue": "North Charleston High School, North Charleston, SC",
+      "address": "",
+      "description": "Volunteer to distribute food with Park Circle Cares. SHL will be supporting Park Circle Cares \u2019 monthly food distribution. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.57,
       "badge": null
     },
     {
@@ -9289,6 +9375,26 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Live Music by Ctrl Room",
+      "start": "2026-12-19T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/live-music-by-ctrl-room-9906ec87",
+      "venue": "The Commodore, Charleston, SC",
+      "address": "",
+      "description": "Live music by CTRL ROOM at The Commodore in Charleston, providing a weekend soundtrack in a downtown venue. Categories: Music",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Music & outdoor fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
       "badge": null
     },
     {
@@ -9561,26 +9667,6 @@
       "badge": null
     },
     {
-      "title": "Live Music by Tbd",
-      "start": "2026-12-19T00:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/live-music-by-tbd-a71b587f",
-      "venue": "The Commodore, Charleston, SC",
-      "address": "",
-      "description": "Live music on multiple dates at The Commodore in Charleston. The performer is still to be determined. Categories: Music",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Music & outdoor fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
-      "badge": null
-    },
-    {
       "title": "Carolina Kingsnakes",
       "start": "2026-12-19T20:00:00-05:00",
       "end": "2026-12-19T23:00:00-05:00",
@@ -9810,6 +9896,26 @@
       "badge": null
     },
     {
+      "title": "Christmas Eve at East Cooper",
+      "start": "2026-12-24T15:00:00-05:00",
+      "end": "2026-12-24T18:30:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/christmas-eve-at-east-cooper",
+      "venue": "Palmetto Christian Academy, 361 Egypt Road, Mount Pleasant, SC, 29464, United States",
+      "address": "",
+      "description": "Family-friendly Christmas Eve services at 3 and 5 PM with familiar carols.",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.48,
+      "badge": null
+    },
+    {
       "title": "Friday Night DJ Set!",
       "start": "2026-12-18T22:00:00-05:00",
       "end": null,
@@ -9827,6 +9933,26 @@
       "indoor": false,
       "register": false,
       "score": 0.7,
+      "badge": null
+    },
+    {
+      "title": "North Charleston",
+      "start": "2026-12-19T08:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/north-charleston-d630dad9",
+      "venue": "Park Circle Cares, Inc., North Charleston, SC",
+      "address": "",
+      "description": "When: Saturday, December 19 \u00b7 8:30\u201310:30 a.m. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.57,
       "badge": null
     },
     {
@@ -10070,28 +10196,6 @@
       "indoor": false,
       "register": false,
       "score": 0.7,
-      "badge": null
-    },
-    {
-      "title": "Homeschool Kids",
-      "start": "2026-12-16T11:00:00-05:00",
-      "end": "2027-12-08T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/homeschool-kids-8d2d7613",
-      "venue": "Gracie Barra West Ashley, Charleston, SC",
-      "address": "",
-      "description": "Kids classes for all ages Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Wednesday, December 8 \u00b7 11\u201311:50 a.m.",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.46,
       "badge": null
     },
     {
