@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T07:26:13.287521-05:00",
+  "generated": "2026-12-20T14:23:02.309209-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -204,7 +204,7 @@
     {
       "source": "Charleston Gaillard Center",
       "count": 0,
-      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
+      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
     },
     {
       "source": "Charleston Music Hall",
@@ -229,7 +229,7 @@
     {
       "source": "Palmetto City Ballet",
       "count": 0,
-      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
+      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
     },
     {
       "source": "Woolfe Street Playhouse",
@@ -259,7 +259,7 @@
     {
       "source": "Charleston Parks Conservancy",
       "count": 0,
-      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
+      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
     },
     {
       "source": "Patriots Point",
@@ -289,7 +289,7 @@
     {
       "source": "Charleston Tea Garden",
       "count": 0,
-      "note": "tribe_api: HTTP 400; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
+      "note": "tribe_api: HTTP 404; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
     },
     {
       "source": "Full Circle Farm",
@@ -309,7 +309,7 @@
     {
       "source": "Firefly Distillery",
       "count": 0,
-      "note": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "note": "error: HTTPError: 520 Server Error: <none> for url: https://fireflydistillery.com/wp-json/wp/v2/event?per_page=100&page=1"
     },
     {
       "source": "Holy City Brewing",
@@ -324,7 +324,7 @@
     {
       "source": "Low Tide Brewing",
       "count": 0,
-      "note": "tribe_api: HTTP 404; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
+      "note": "tribe_api: ReadTimeout; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
     },
     {
       "source": "Charleston Sports Pub",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 293,
+      "count": 304,
       "note": "ok"
     },
     {
@@ -3400,6 +3400,26 @@
       "badge": null
     },
     {
+      "title": "CML SuperStars",
+      "start": "2026-12-27T10:00:00-05:00",
+      "end": "2026-12-27T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://explorecml.org/events/cml-superstars-124/",
+      "venue": "Children's Museum of the Lowcountry",
+      "address": "Downtown",
+      "description": "The Children\u00e2\u0080\u0099s Museum is open before hours for children with special needs and their families to visit the Museum for FREE. Children are able to explore and play in the Museum without the crowds and over-stimulation. This program is FREE, but registration is required. At the Children\u00e2\u0080\u0099s Museum of the Lowcountry, play is learning and learning is play. CML believes that play is essential to the educational development of ALL children, regardless of challenges such as autism, developmental delays or",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Family fun",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": true,
+      "score": 0.64,
+      "badge": null
+    },
+    {
       "title": "Holiday Festival of Lights",
       "start": "2026-12-25T17:30:00-05:00",
       "end": "2026-12-25T22:00:00-05:00",
@@ -4543,6 +4563,29 @@
       "badge": null
     },
     {
+      "title": "Full STEAM Ahead (ages 5-8)",
+      "start": "2027-01-03T13:00:00-05:00",
+      "end": "2027-01-03T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/full-steam-ahead-ages-5-8",
+      "venue": "Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC, 29403, United States",
+      "address": "",
+      "description": "Children explore STEM concepts through art! Kids use creativity and analytical skills on STEAM projects, from painting with robots to building bugs that dance to creating art through chemical reactions. No pre-registration required. Cost: Free with CML membership or museum admission. Location: Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC 29403",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "STEAM & crafts",
+      "ages": [
+        5,
+        8
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.8,
+      "badge": null
+    },
+    {
       "title": "Baby Storytime at St. Paul's/Hollywood Library",
       "start": "2026-12-29T10:30:00-05:00",
       "end": "2026-12-29T11:00:00-05:00",
@@ -5033,26 +5076,6 @@
       "badge": null
     },
     {
-      "title": "The Nutcracker by Palmetto City Ballet",
-      "start": "2026-12-20T13:00:00-05:00",
-      "end": "2026-12-20T13:00:00-05:00",
-      "all_day": false,
-      "url": "https://kiddingaroundcharleston.com/events/the-nutcracker-by-palmetto-city-ballet-3",
-      "venue": "Sottile Theatre, 44 George Street, Charleston, SC, 29424, United States",
-      "address": "",
-      "description": "Palmetto City Ballet brings the sparkling holiday magic of The Nutcracker to the Sottile Theatre. Performances: Fri. Dec. 18 at 7 p.m.; Sat. Dec. 19 at 1 p.m. and 6 p.m.; Sun. Dec. 20 at 1 p.m. and 6 p.m. Location: Sottile Theatre, 44 George Street, Charleston, SC 29424",
-      "price_text": "",
-      "source": "Kidding Around Charleston",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.69,
-      "badge": null
-    },
-    {
       "title": "Polar Express Pajama Party",
       "start": "2026-12-21T10:00:00-05:00",
       "end": "2026-12-21T11:00:00-05:00",
@@ -5213,6 +5236,26 @@
       "indoor": true,
       "register": false,
       "score": 0.81,
+      "badge": null
+    },
+    {
+      "title": "Art Room Surprise (3+)",
+      "start": "2026-12-28T13:00:00-05:00",
+      "end": "2026-12-28T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://explorecml.org/events/art-room-surprise-534/",
+      "venue": "Children's Museum of the Lowcountry",
+      "address": "Downtown",
+      "description": "Join CML staff for a guided exploration of a new artistic media or process each week. We\u00e2\u0080\u0099ll try our hands at different kinds of painting, drawing, mixed media, and more! This class is FREE with CML Membership or Admission. No pre-registration is required.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.48,
       "badge": null
     },
     {
@@ -5953,28 +5996,6 @@
       "badge": null
     },
     {
-      "title": "S50 3 - White Christmas: December 4 - 20, 2026",
-      "start": "2026-12-19T19:30:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/s50-3-white-christmas-december-4-20-2026-6d727f69",
-      "venue": "James F. Dean Theatre, Summerville, SC",
-      "address": "",
-      "description": "Veterans Bob Wallace and Phil Davis have a successful song-and-dance act after World War II. With romance in mind, the two follow a duo of beautiful singing sisters en route to their Christmas show\u2026 Categories: Community",
-      "price_text": "$14 \u2013 $36",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Sunday, December 20 \u00b7 7:30\u20135:30 p.m.",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 14.0,
-      "drive_minutes": 50,
-      "indoor": true,
-      "register": false,
-      "score": 0.5,
-      "badge": null
-    },
-    {
       "title": "Holiday Horse-Drawn Carriage Rides",
       "start": "2026-12-20T12:00:00-05:00",
       "end": null,
@@ -5992,6 +6013,26 @@
       "indoor": false,
       "register": false,
       "score": 0.57,
+      "badge": null
+    },
+    {
+      "title": "S50 3 - White Christmas: December 4 - 20, 2026",
+      "start": "2026-12-20T15:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/s50-3-white-christmas-december-4-20-2026-6d727f69",
+      "venue": "James F. Dean Theatre, Summerville, SC",
+      "address": "",
+      "description": "Veterans Bob Wallace and Phil Davis have a successful song-and-dance act after World War II. With romance in mind, the two follow a duo of beautiful singing sisters en route to their Christmas show\u2026 Categories: Community",
+      "price_text": "$14 \u2013 $36",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": 14.0,
+      "drive_minutes": 50,
+      "indoor": true,
+      "register": false,
+      "score": 0.56,
       "badge": null
     },
     {
@@ -6214,26 +6255,6 @@
       "indoor": false,
       "register": false,
       "score": 0.58,
-      "badge": null
-    },
-    {
-      "title": "Ghosts of Charleston Night-Time Walking Tour with Unitarian Church Graveyard",
-      "start": "2026-12-20T00:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/ghosts-of-charleston-night-time-walking-tour-with-unitarian-church-graveyard-a2b9e49d",
-      "venue": "Buxton Books, Charleston, SC",
-      "address": "",
-      "description": "\ud83d\udcf1 Smartphone tickets \u26a1 Instant access to your tickets \u23f3 Duration: 1h 30m Experience available in English Step into the shadows with us on a spine-tingling journey through Charleston's eerie\u2026 Categories: Attractions",
-      "price_text": "$35.50",
-      "source": "CHS Today",
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 35.5,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.55,
       "badge": null
     },
     {
@@ -6675,26 +6696,6 @@
       "badge": null
     },
     {
-      "title": "Birthday Party for Jesus & Children\u2019s Pageant",
-      "start": "2026-12-20T09:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/birthday-party-for-jesus-and-children-s-pageant-08f81aba",
-      "venue": "St. Matthew\u2019s Parish Hall",
-      "address": "",
-      "description": "Annual birthday party for Jesus, complete with birthday cake. King Street Kids and Joyful Noise will present a Christmas pageant, a telling of Luke\u2019s Nativity. Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.69,
-      "badge": null
-    },
-    {
       "title": "Sensory Storytime",
       "start": "2027-01-06T11:00:00-05:00",
       "end": "2027-01-06T12:00:00-05:00",
@@ -6787,45 +6788,29 @@
       "badge": null
     },
     {
-      "title": "Santa Brunch Cruise aboard the Charleston Princess",
-      "start": "2026-11-28T10:30:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
+      "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/santa-brunch-cruise-aboard-the-charleston-princess-4cee45",
-      "venue": "Charleston Princess, Charleston, SC",
+      "url": "https://ccplsc.libcal.com/event/17727289",
+      "venue": "Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library",
       "address": "",
-      "description": "Bring the family for Brunch with Santa on Charleston Harbor. Enjoy a casual brunch buffet, Professional photos with Santa, and take in waterfront views! Categories: Kids & Family",
-      "price_text": "$28.95 \u2013 $68.95",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Sunday, December 20 \u00b7 10:30 a.m.\u201312:30 p.m.",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 28.95,
-      "drive_minutes": 25,
-      "indoor": false,
+      "description": "Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids & Families Category: Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        5
+      ],
+      "price": 0.0,
+      "drive_minutes": 15,
+      "indoor": true,
       "register": false,
-      "score": 0.62,
-      "badge": null
-    },
-    {
-      "title": "Tandem Kayaking",
-      "start": "2026-12-20T10:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/tandem-kayaking-af92bb44",
-      "venue": "Kiawah Island Golf Resort, Kiawah Island, SC",
-      "address": "",
-      "description": "This tour offers a chance to view wildlife and enjoy Kiawah\u2019s pristine salt marshes. Bring the whole family and experience this unique coastal habitat. Categories: Attractions",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.65,
+      "score": 0.47,
       "badge": null
     },
     {
@@ -7027,26 +7012,6 @@
       "badge": null
     },
     {
-      "title": "Haunted Evening Horse and Carriage Tour of Charleston",
-      "start": "2026-12-20T00:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/haunted-evening-horse-and-carriage-tour-of-charleston-da83299d",
-      "venue": "14 Anson St, Charleston, SC",
-      "address": "",
-      "description": "\ud83d\udcf1 Smartphone tickets \u26a1 Instant access to your tickets Dive into the eerie side of Charleston on a horse and carriage ride as the sun sets. Categories: Community",
-      "price_text": "$50",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 50.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.58,
-      "badge": null
-    },
-    {
       "title": "The Taco Holiday Market",
       "start": "2026-12-22T17:00:00-05:00",
       "end": null,
@@ -7206,15 +7171,15 @@
       "venue": "The Venue MTP, Mount Pleasant, SC",
       "address": "",
       "description": "With one actor and over 35 distinct characters, this one-man tour de force is an intimate and spirited evening of theatre! Categories: Community",
-      "price_text": "$35 \u2013 $45",
+      "price_text": "$37.55 \u2013 $47.85",
       "source": "CHS Today",
       "category": "Santa & holiday",
       "ages": null,
-      "price": 35.0,
+      "price": 37.55,
       "drive_minutes": 35,
       "indoor": false,
       "register": false,
-      "score": 0.6,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -7326,29 +7291,6 @@
       "indoor": true,
       "register": false,
       "score": 0.74,
-      "badge": null
-    },
-    {
-      "title": "Art Room Surprise",
-      "start": "2026-12-20T13:00:00-05:00",
-      "end": "2026-12-20T14:00:00-05:00",
-      "all_day": false,
-      "url": "https://kiddingaroundcharleston.com/events/art-room-surprise-12",
-      "venue": "Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC, 29403, United States",
-      "address": "",
-      "description": "A new art project every week! Get creative with different materials and techniques for ages 3 and up. Free with museum admission.",
-      "price_text": "",
-      "source": "Kidding Around Charleston",
-      "category": "STEAM & crafts",
-      "ages": [
-        3,
-        99
-      ],
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.9,
       "badge": null
     },
     {
@@ -7524,6 +7466,52 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198478",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime",
+      "start": "2027-01-14T11:00:00-05:00",
+      "end": "2027-01-14T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198597",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
       "badge": null
     },
     {
@@ -7710,46 +7698,6 @@
       "indoor": true,
       "register": false,
       "score": 0.63,
-      "badge": null
-    },
-    {
-      "title": "Farm Ornament Painting",
-      "start": "2026-12-20T12:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/farm-ornament-painting-95cd4ac1",
-      "venue": "Flowertown Charm, Summerville, SC",
-      "address": "",
-      "description": "Come hand paint a wood farm ornament for the holidays with fluffy highland cows & silly goats! Categories: Community",
-      "price_text": "$29.58 \u2013 $40.25",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 29.58,
-      "drive_minutes": 50,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
-      "badge": null
-    },
-    {
-      "title": "Holiday Coloring Event",
-      "start": "2026-12-20T12:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/holiday-coloring-event-75f4b3cf",
-      "venue": "Wild Birds Unlimited Summerville, Summerville, SC",
-      "address": "",
-      "description": "Get ready to unleash your inner artist and add some festive flair with colorful holiday fun! Categories: Community",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 50,
-      "indoor": false,
-      "register": false,
-      "score": 0.58,
       "badge": null
     },
     {
@@ -8047,6 +7995,26 @@
       "badge": null
     },
     {
+      "title": "Trivia Wednesday's!",
+      "start": "2026-12-22T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/trivia-wednesday-s-1bed0019",
+      "venue": "DIG In The Park, North Charleston, SC",
+      "address": "",
+      "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
       "title": "Christmas Eve at East Cooper",
       "start": "2026-12-24T15:00:00-05:00",
       "end": "2026-12-24T18:30:00-05:00",
@@ -8084,66 +8052,6 @@
       "indoor": false,
       "register": false,
       "score": 0.47,
-      "badge": null
-    },
-    {
-      "title": "Holiday Candle Making Workshop With Instructor Hannah - Candle Making Class in Charleston | Classpop!\u2122",
-      "start": "2026-12-20T11:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/holiday-candle-making-workshop-with-instructor-hannah-candle-making-class-in-cha-a98ae78a",
-      "venue": "Commonhouse Aleworks, North Charleston, SC",
-      "address": "",
-      "description": "When: Sunday, December 20 \u00b7 11 a.m.\u20131 p.m. Categories: Classes & Courses",
-      "price_text": "Tickets",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.57,
-      "badge": null
-    },
-    {
-      "title": "Toddler Time: 0-4 Years",
-      "start": "2026-12-20T11:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/toddler-time-0-4-years-cf6734f7",
-      "venue": "Bizzy Bee Indoor Play Center, North Charleston, SC",
-      "address": "",
-      "description": "When: Sunday, December 20 \u00b7 11 a.m.\u20131 p.m. Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "HydroJug Walk: Last Steps of 2026",
-      "start": "2026-12-20T09:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/hydrojug-walk-last-steps-of-2026-33ad9553",
-      "venue": "Hampton Park, Charleston, SC",
-      "address": "",
-      "description": "HYDROJUG WALK: Last Steps of 2026 Categories: Sports & Leisure",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.81,
       "badge": null
     },
     {
@@ -8185,46 +8093,6 @@
       "indoor": false,
       "register": false,
       "score": 0.48,
-      "badge": null
-    },
-    {
-      "title": "Reese's Book Club Reading Hours at Hidden House",
-      "start": "2026-12-20T11:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/reese-s-book-club-reading-hours-at-hidden-house-ededd2e7",
-      "venue": "The Hidden House - Charleston, Charleston, SC",
-      "address": "",
-      "description": "When: Sunday, December 20 \u00b7 11 a.m.\u20131 p.m. Categories: Arts",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.77,
-      "badge": null
-    },
-    {
-      "title": "Christmas Pageant",
-      "start": "2026-12-20T12:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-pageant-6f30193c",
-      "venue": "",
-      "address": "",
-      "description": "When: Sunday, December 20 \u00b7 12\u20131 p.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.6,
       "badge": null
     },
     {
@@ -8351,26 +8219,6 @@
       "indoor": false,
       "register": false,
       "score": 0.56,
-      "badge": null
-    },
-    {
-      "title": "Palmetto City Ballet - The Nutcracker",
-      "start": "2026-12-20T13:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/palmetto-city-ballet-the-nutcracker-369703f7",
-      "venue": "Sottile Theatre, Charleston, SC",
-      "address": "",
-      "description": "When: Sunday, December 20 \u00b7 1 p.m. Categories: Arts",
-      "price_text": "Tickets",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.69,
       "badge": null
     },
     {
