@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T00:08:46.643897-05:00",
+  "generated": "2026-12-20T07:26:13.287521-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -204,7 +204,7 @@
     {
       "source": "Charleston Gaillard Center",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Charleston Music Hall",
@@ -229,7 +229,7 @@
     {
       "source": "Palmetto City Ballet",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Woolfe Street Playhouse",
@@ -259,7 +259,7 @@
     {
       "source": "Charleston Parks Conservancy",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Patriots Point",
@@ -309,7 +309,7 @@
     {
       "source": "Firefly Distillery",
       "count": 0,
-      "note": "error: HTTPError: 520 Server Error: <none> for url: https://fireflydistillery.com/wp-json/wp/v2/event?per_page=100&page=1"
+      "note": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "Holy City Brewing",
@@ -8917,26 +8917,6 @@
       "badge": null
     },
     {
-      "title": "Early Morning Bird Walk at Caw Caw",
-      "start": "2027-01-09T00:00:00-05:00",
-      "end": null,
-      "all_day": true,
-      "url": "https://www.ccprc.com/event/early-morning-bird-walk-at-caw-caw/845/",
-      "venue": "",
-      "address": "",
-      "description": "Join us on one or more of our regular bird walks. Our trek through many distinct habitats will allow us to view and discuss a variety of birds, butterflies, and other organisms. Spanning 1,046 acres, Categories: Nature",
-      "price_text": "",
-      "source": "Charleston County Parks",
-      "category": "Outdoors & fitness",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.81,
-      "badge": null
-    },
-    {
       "title": "Seafood Tower Hour",
       "start": "2026-12-21T17:00:00-05:00",
       "end": "2026-12-21T18:00:00-05:00",
@@ -9179,28 +9159,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Vibes: Artist Takeover!",
-      "start": "2026-12-19T21:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-vibes-artist-takeover-74de37d6",
-      "venue": "Egoo Lounge, North Charleston, SC",
-      "address": "",
-      "description": "**CHRISTMAS VIBES: ARTIST TAKEOVER!** HoodMixxEnt & Pack A Punch Records Presents a night of music, entertainment, and holiday vibes at **Egoo Lounge!** **December 19th** **9 PM** **Egoo Lounge**\u2026 Categories: Music",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Sunday, December 20 \u00b7 9 p.m.\u20131 a.m.",
-      "category": "Festivals & holidays",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.62,
-      "badge": null
-    },
-    {
       "title": "Ghosts of Charleston Night-Time Walking Tour with Unitarian Church Graveyard",
       "start": "2026-12-20T00:00:00-05:00",
       "end": null,
@@ -9322,6 +9280,26 @@
       "indoor": true,
       "register": false,
       "score": 0.73,
+      "badge": null
+    },
+    {
+      "title": "Hot Chocolate Express - North Charleston",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/hot-chocolate-express-north-charleston-3b1d17fe",
+      "venue": "North Charleston Branch - 8620 Patriot Blvd, North Charleston, SC",
+      "address": "",
+      "description": "Listen for the bell! Watch The Polar Express with us & enjoy a cup of hot chocolate! Pajamas encouraged. Registration is not required. All Ages (Families) Tuesday, December 22nd at 6PM Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Food & drink",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": true,
+      "score": 0.69,
       "badge": null
     },
     {
@@ -10026,6 +10004,26 @@
       "badge": null
     },
     {
+      "title": "Golf at Crowfield Golf Club",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/golf-at-crowfield-golf-club-c5094d99",
+      "venue": "Crowfield Golf Club, Goose Creek, SC",
+      "address": "",
+      "description": "Golf- please email to pre-register!! Description: In partnership with Crowfield Golf, enjoy 3-weeks of skills and the final week playing a quick round of golf. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Outdoors & fitness",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 50,
+      "indoor": false,
+      "register": true,
+      "score": 0.65,
+      "badge": null
+    },
+    {
       "title": "Beginner Lapidary Class",
       "start": "2026-12-20T11:00:00-05:00",
       "end": null,
@@ -10438,6 +10436,26 @@
       "badge": null
     },
     {
+      "title": "Adult Open Gym",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/adult-open-gym-9737b923",
+      "venue": "Ethos Sports Performance, Charleston, SC",
+      "address": "",
+      "description": "OPEN GYM SIGN-UP POLICY All members are required to sign up for Open Gym through the Ethos Sports Performance app prior to attending. Categories: Sports & Leisure",
+      "price_text": "$35",
+      "source": "CHS Today",
+      "category": "Music & shows",
+      "ages": null,
+      "price": 35.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": true,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "Yard Debris",
       "start": "2026-12-18T06:00:00-05:00",
       "end": "2027-12-17T23:59:00-05:00",
@@ -10517,6 +10535,26 @@
       "indoor": false,
       "register": false,
       "score": 0.89,
+      "badge": null
+    },
+    {
+      "title": "Tinsel Tuesday: Holiday Paint & Sip",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/tinsel-tuesday-holiday-paint-and-sip-810d1f15",
+      "venue": "1919 Savannah Hwy, Charleston, SC",
+      "address": "",
+      "description": "Tinsel Tuesday Double Feature: Rudolph AND Polar Express! Hot Cocoa bar, crafts, and PJs strongly encouraged. Come craft with us! Categories: Classes & Courses",
+      "price_text": "$17.85",
+      "source": "CHS Today",
+      "category": "Festivals & holidays",
+      "ages": null,
+      "price": 17.85,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.61,
       "badge": null
     },
     {
@@ -10760,28 +10798,6 @@
       "badge": null
     },
     {
-      "title": "Live Music - TBD",
-      "start": "2026-12-19T20:45:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/live-music-tbd-1baa90cb",
-      "venue": "Tommy Condon's Irish Pub & Restaurant, Charleston, SC",
-      "address": "",
-      "description": "A recurring live music night at an Irish pub, with performers announced closer to each date and a relaxed, pub-friendly atmosphere. Categories: Music",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Sunday, December 20 \u00b7 8:45 p.m.\u201312:15 a.m.",
-      "category": "Music & shows",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.54,
-      "badge": null
-    },
-    {
       "title": "Movie Mondays on the Rooftop",
       "start": "2026-12-21T19:00:00-05:00",
       "end": null,
@@ -10799,6 +10815,26 @@
       "indoor": false,
       "register": false,
       "score": 0.89,
+      "badge": null
+    },
+    {
+      "title": "Run Club",
+      "start": "2026-12-22T18:15:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/run-club-f2cc8d4c",
+      "venue": "Ethos Athletic Club, Charleston, SC",
+      "address": "",
+      "description": "Join the club within the Club. From beginners to competitive runners, this tribe accomplishes powerful things, together. Categories: Sports & Leisure",
+      "price_text": "$10",
+      "source": "CHS Today",
+      "category": "Outdoors & fitness",
+      "ages": null,
+      "price": 10.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.81,
       "badge": null
     },
     {

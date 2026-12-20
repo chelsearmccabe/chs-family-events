@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T00:08:46.643897-05:00",
+  "generated": "2026-12-20T07:26:13.287521-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -204,7 +204,7 @@
     {
       "source": "Charleston Gaillard Center",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Charleston Music Hall",
@@ -229,7 +229,7 @@
     {
       "source": "Palmetto City Ballet",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Woolfe Street Playhouse",
@@ -259,7 +259,7 @@
     {
       "source": "Charleston Parks Conservancy",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: JSONDecodeError; ical: none; jsonld: none; discover: none"
     },
     {
       "source": "Patriots Point",
@@ -309,7 +309,7 @@
     {
       "source": "Firefly Distillery",
       "count": 0,
-      "note": "error: HTTPError: 520 Server Error: <none> for url: https://fireflydistillery.com/wp-json/wp/v2/event?per_page=100&page=1"
+      "note": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     {
       "source": "Holy City Brewing",
@@ -6117,26 +6117,6 @@
       "badge": null
     },
     {
-      "title": "Early Morning Bird Walk at Caw Caw",
-      "start": "2027-01-09T00:00:00-05:00",
-      "end": null,
-      "all_day": true,
-      "url": "https://www.ccprc.com/event/early-morning-bird-walk-at-caw-caw/845/",
-      "venue": "",
-      "address": "",
-      "description": "Join us on one or more of our regular bird walks. Our trek through many distinct habitats will allow us to view and discuss a variety of birds, butterflies, and other organisms. Spanning 1,046 acres, Categories: Nature",
-      "price_text": "",
-      "source": "Charleston County Parks",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.57,
-      "badge": null
-    },
-    {
       "title": "Explorers Camp at James Island: Winter Break",
       "start": "2026-12-21T00:00:00-05:00",
       "end": null,
@@ -6234,28 +6214,6 @@
       "indoor": false,
       "register": false,
       "score": 0.58,
-      "badge": null
-    },
-    {
-      "title": "Christmas Vibes: Artist Takeover!",
-      "start": "2026-12-19T21:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-vibes-artist-takeover-74de37d6",
-      "venue": "Egoo Lounge, North Charleston, SC",
-      "address": "",
-      "description": "**CHRISTMAS VIBES: ARTIST TAKEOVER!** HoodMixxEnt & Pack A Punch Records Presents a night of music, entertainment, and holiday vibes at **Egoo Lounge!** **December 19th** **9 PM** **Egoo Lounge**\u2026 Categories: Music",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Sunday, December 20 \u00b7 9 p.m.\u20131 a.m.",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.54,
       "badge": null
     },
     {
@@ -8146,28 +8104,6 @@
       "indoor": false,
       "register": false,
       "score": 0.57,
-      "badge": null
-    },
-    {
-      "title": "DJ Saturdays!",
-      "start": "2026-12-19T22:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/dj-saturdays-bf60b9de",
-      "venue": "DIG In The Park, North Charleston, SC",
-      "address": "",
-      "description": "Join us every Saturday for our DJ set on the patio! Categories: Music",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Sunday, December 20 \u00b7 10 p.m.\u20131 a.m.",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.63,
       "badge": null
     },
     {
