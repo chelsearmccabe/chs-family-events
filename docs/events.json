@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:41:46.906323-05:00",
+  "generated": "2026-12-21T16:07:06.739779-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -8,7 +8,7 @@
     },
     {
       "source": "Charleston Moms",
-      "count": 165,
+      "count": 174,
       "note": "ok via tribe_api"
     },
     {
@@ -148,7 +148,7 @@
     },
     {
       "source": "Town of James Island",
-      "count": 57,
+      "count": 60,
       "note": "ok"
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "source": "Pour House",
-      "count": 87,
+      "count": 90,
       "note": "ok via tribe_api"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 293,
+      "count": 307,
       "note": "ok"
     },
     {
@@ -411,6 +411,26 @@
       "indoor": false,
       "register": false,
       "score": 0.55,
+      "badge": null
+    },
+    {
+      "title": "Hear Santa Say Their Name and One True Thing From Their Year \u2014 Free Virtual Preview",
+      "start": "2026-12-23T19:00:00-05:00",
+      "end": "2026-12-23T20:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonmoms.com/event/hear-santa-say-their-name-and-one-true-thing-from-their-year-free-virtual-preview/",
+      "venue": "Virtual",
+      "address": "Online, Online, 28712",
+      "description": "Santa says your child\u2019s name and one true thing from their year \u2014 hear exactly how their name sounds in the complete free preview before paying, wrong? We re-record free. Add one secret only you know (a few words) and Santa will mention it. Each sibling gets their own film and their own true thing. Film their reaction when Santa says their name, and send the free preview to grandparents first \u2014 grandparents anywhere can order it and play it on a Christmas Eve video call. Play it at bedtime tonight. No subscription, no photo, no account. $8.99, code SANTA10 for 10% off ($8.09). Delivered within",
+      "price_text": "$8.99",
+      "source": "Charleston Moms",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": 8.99,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -1332,6 +1352,26 @@
       "indoor": false,
       "register": false,
       "score": 0.73,
+      "badge": null
+    },
+    {
+      "title": "Electro Lust",
+      "start": "2027-01-23T21:00:00-05:00",
+      "end": "2027-01-23T23:59:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonpourhouse.com/event/electro-lust/",
+      "venue": "Charleston Pour House \u2013 Main Stage",
+      "address": "1977 Maybank Hwy., Charleston Pour House, 29412",
+      "description": "Electro Lust (ft. Members of Yo Mamas Big Fat Booty Band, Empire Strikes Brass & The Fritz) w/ Illa Zilla Saturday, January 23, 2027 Charleston Pour House | Main Stage 8pm Doors / 9pm Show $15 Advanced / $20 Day of Show Electro Lust Electro Lust is Electro-Funk built for global dance floors. Blurring the line between a live band and a DJ set, the group fuses electronic beats, funk, hip-hop, Afrobeat, Latin rhythms, and global dance grooves into a sophisticated, sweat-soaked mixtape aesthetic designed for packed rooms, festival fields, and late-night adventures. Featuring Grammy-winning heavy h",
+      "price_text": "$15 \u2013 $20",
+      "source": "Pour House",
+      "category": "Parade & festival",
+      "ages": null,
+      "price": 15.0,
+      "drive_minutes": 15,
+      "indoor": false,
+      "register": false,
+      "score": 0.81,
       "badge": null
     },
     {
@@ -3885,6 +3925,29 @@
       "badge": null
     },
     {
+      "title": "Baby Storytime at St. Paul's/Hollywood Library",
+      "start": "2026-12-29T10:30:00-05:00",
+      "end": "2026-12-29T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17841484",
+      "venue": "St. Paul's Hollywood",
+      "address": "Hollywood",
+      "description": "Date: Tuesday, December 29, 2026 Time: 10:30am - 11:00am Location: St. Paul's Hollywood Branch: St. Paul's Hollywood St. Paul's/Hollywood Library - Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs, rhymes, a book, and plenty of movement that's developmentally appropriate. Recommended for children ages 0- 24 months and their caregivers.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Library & storytime",
+      "ages": [
+        0,
+        24
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "Outdoor Barre Workout at Andell Inn",
       "start": "2026-12-26T11:30:00-05:00",
       "end": "2026-12-26T11:30:00-05:00",
@@ -3936,6 +3999,29 @@
       "venue": "John L. Dart - Community Room",
       "address": "Downtown",
       "description": "Date: Tuesday, December 22, 2026 Time: 10:00am - 11:00am Location: John L. Dart - Community Room Branch: John L. Dart Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs, rhymes, a book and plenty of movement that's developmentally appropriate. Recommended for children ages 0- 24 months and their caregivers.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Library & storytime",
+      "ages": [
+        0,
+        24
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
+      "title": "Baby Storytime at Dart Library (ages 0-24 months)",
+      "start": "2026-12-29T10:00:00-05:00",
+      "end": "2026-12-29T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18035473",
+      "venue": "John L. Dart - Community Room",
+      "address": "Downtown",
+      "description": "Date: Tuesday, December 29, 2026 Time: 10:00am - 11:00am Location: John L. Dart - Community Room Branch: John L. Dart Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs, rhymes, a book and plenty of movement that's developmentally appropriate. Recommended for children ages 0- 24 months and their caregivers.",
       "price_text": "$0",
       "source": "Lowcountry Little Ones",
       "category": "Library & storytime",
@@ -4324,32 +4410,6 @@
     },
     {
       "title": "Baby Storytime at St. Paul's/Hollywood Library",
-      "start": "2026-12-29T10:30:00-05:00",
-      "end": "2026-12-29T11:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17841484",
-      "venue": "St. Paul's Hollywood, St. Paul's Hollywood Library",
-      "address": "",
-      "description": "St. Paul's/Hollywood Library - Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs, rhymes, a book, and plenty of movement that\u2019s developmentally appropriate. Recommended for children ages 0- 24 months and their caregivers. Audience: Kids & Families Category: Early Literacy, Storytimes",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": [
-        0,
-        24
-      ],
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.51,
-      "badge": null
-    },
-    {
-      "title": "Baby Storytime at St. Paul's/Hollywood Library",
       "start": "2027-01-05T10:30:00-05:00",
       "end": "2027-01-05T11:00:00-05:00",
       "all_day": false,
@@ -4441,6 +4501,26 @@
       "badge": null
     },
     {
+      "title": "TIMELESS NIGHTS CANDLELIGHT \u2014 The Romance of the Saxophone",
+      "start": "2027-02-20T19:30:00-05:00",
+      "end": "2027-02-20T22:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonmoms.com/event/timeless-nights-candlelight-the-romance-of-the-saxophone/",
+      "venue": "West Ashley Theater",
+      "address": "4060 W. Wildcat Blvd, Charleston, 29414",
+      "description": "TIMELESS NIGHTS CANDLELIGHT \u2014 The Romance of the Saxophone, featuring Jazz Hamilton. Romantic concert experience with alto saxophone, vocals, cinematic visuals, and timeless favorites transformed by candlelight. Venue: West Ashley Theater, Charleston, South Carolina. Saturday, February 20, 2027 at 7:30 PM. General admission $50; VIP $100.",
+      "price_text": "$50 \u2013 $100",
+      "source": "Charleston Moms",
+      "category": "Shows & movies",
+      "ages": null,
+      "price": 50.0,
+      "drive_minutes": 20,
+      "indoor": true,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
       "title": "Family Game Night",
       "start": "2026-12-28T16:00:00-05:00",
       "end": "2026-12-28T17:00:00-05:00",
@@ -4523,6 +4603,32 @@
       "indoor": true,
       "register": false,
       "score": 0.48,
+      "badge": null
+    },
+    {
+      "title": "Paper Squishies",
+      "start": "2027-01-13T15:30:00-05:00",
+      "end": "2027-01-13T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310450",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Learn how to make DIY paper squishies and take a sensory creation of your own home! Ages 6-11. *Programs are first come, first served. Please check in with a Children's Department staff member 30 minutes before the program to see if a ticket is required. Audience: Kids & Families Category: Arts/Crafts , Crafts/Hobbies",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": [
+        6,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.58,
       "badge": null
     },
     {
@@ -4675,32 +4781,6 @@
       "indoor": true,
       "register": false,
       "score": 0.81,
-      "badge": null
-    },
-    {
-      "title": "Reindeer Games",
-      "start": "2026-12-29T15:30:00-05:00",
-      "end": "2026-12-29T16:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18095849",
-      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
-      "address": "",
-      "description": "Let loose and get silly with some festive minute-to-win-it games! Ages 6-11. *Programs are first come, first served. Please check in with a Children's Department staff member 30 minutes before the program to see if a ticket is required. Audience: Kids & Families Category: Games/Activities",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": [
-        6,
-        11
-      ],
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.55,
       "badge": null
     },
     {
@@ -5650,6 +5730,29 @@
       "badge": null
     },
     {
+      "title": "Johns Island Youth Wrestling Ages 5-12",
+      "start": "2026-12-21T00:00:00-05:00",
+      "end": null,
+      "all_day": true,
+      "url": "https://www.ccprc.com/event/johns-island-youth-wrestling-ages-5-12/583/",
+      "venue": "",
+      "address": "",
+      "description": "This program is an ideal introduction to the sport of wrestling, focusing on the development of motor skills, techniques, rules, safety, and having fun. Participants will learn proper body position of Categories: Youth Sports",
+      "price_text": "",
+      "source": "Charleston County Parks",
+      "category": "Family fun",
+      "ages": [
+        5,
+        12
+      ],
+      "price": null,
+      "drive_minutes": 5,
+      "indoor": false,
+      "register": false,
+      "score": 0.49,
+      "badge": null
+    },
+    {
       "title": "Dungeons and Dragons One-Shot! (Ages 10-13)",
       "start": "2026-12-28T16:00:00-05:00",
       "end": "2026-12-28T18:00:00-05:00",
@@ -5673,6 +5776,26 @@
       "indoor": true,
       "register": false,
       "score": 0.46,
+      "badge": null
+    },
+    {
+      "title": "Team Trivia",
+      "start": "2026-12-23T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/team-trivia-81750049",
+      "venue": "Fam's Brewing Co., Charleston, SC",
+      "address": "",
+      "description": "Wednesday night is for the teams who \u201cjust came for one beer\u201d and somehow end up debating over a 1998 movie soundtrack, state capitals, and which friend is absolutely not allowed to hold the answer\u2026 Categories: Nightlife",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Shows & movies",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.58,
       "badge": null
     },
     {
@@ -5896,6 +6019,26 @@
       "badge": null
     },
     {
+      "title": "Macelyn Batten",
+      "start": "2026-12-23T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/macelyn-batten-b1bab1e2",
+      "venue": "The Bounty Bar, Folly Beach, SC",
+      "address": "",
+      "description": "Macelyn Batten is a country artist rooted in storytelling, soul, and blues. Music has been a constant companion throughout her life\u2014a source of energy, purpose, and connection well before she ever\u2026 Categories: Music",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
       "title": "Full Time | Demetrius Bing",
       "start": "2026-11-19T10:00:00-05:00",
       "end": "2027-01-16T23:59:00-05:00",
@@ -5979,30 +6122,6 @@
     },
     {
       "title": "American MahJongg at McClellanville",
-      "start": "2026-12-21T11:00:00-05:00",
-      "end": "2026-12-21T13:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17862414",
-      "venue": "McClellanville, McClellanville Library",
-      "address": "",
-      "description": "Play American Mahjongg in a fun, social setting. This popular variation features the Charleston tile exchange and uses the official yearly Mahjongg card. Audience: *All Ages, Adults Category: Games/Activities",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "*All Ages",
-        "Adults"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.46,
-      "badge": null
-    },
-    {
-      "title": "American MahJongg at McClellanville",
       "start": "2026-12-28T11:00:00-05:00",
       "end": "2026-12-28T13:00:00-05:00",
       "all_day": false,
@@ -6066,6 +6185,55 @@
       "indoor": true,
       "register": false,
       "score": 0.72,
+      "badge": null
+    },
+    {
+      "title": "BRRR-I-N-G-O",
+      "start": "2027-01-09T10:30:00-05:00",
+      "end": "2027-01-09T11:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18214418",
+      "venue": "Dorchester - Community Room, Dorchester Road Library",
+      "address": "",
+      "description": "Escape the winter chill and join us for some \u201ccool\u201d rounds of BRR-I-N-G-O! Enjoy family-friendly fun and a chance to win small prizes! Audience: Kids & Families Category: Family Literacy, Games/Activities",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.66,
+      "badge": null
+    },
+    {
+      "title": "Fun Friday!",
+      "start": "2027-01-08T10:00:00-05:00",
+      "end": "2027-01-08T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310383",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Join us for a hands-on art experience especially for our youngest patrons. Dress for mess and come ready to create! Ages 5 and under. Audience: Kids & Families Category: Arts/Crafts , Early Literacy",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": [
+        0,
+        5
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
       "badge": null
     },
     {
@@ -6298,6 +6466,78 @@
       "badge": null
     },
     {
+      "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17727289",
+      "venue": "Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library",
+      "address": "",
+      "description": "Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids & Families Category: Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        5
+      ],
+      "price": 0.0,
+      "drive_minutes": 15,
+      "indoor": true,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime at Keith Summey North Charleston",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310327",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Read, talk, sing, write, and play your way to early literacy excellence at our interactive Storytime! Ages birth-5 with a caregiver. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.66,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime at Keith Summey North Charleston",
+      "start": "2027-01-09T11:00:00-05:00",
+      "end": "2027-01-09T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310328",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Read, talk, sing, write, and play your way to early literacy excellence at our interactive Storytime! Ages birth-5 with a caregiver. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.66,
+      "badge": null
+    },
+    {
       "title": "Baby Storytime at Village",
       "start": "2027-01-08T11:00:00-05:00",
       "end": "2027-01-08T11:30:00-05:00",
@@ -6341,6 +6581,32 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "Crafternoon",
+      "start": "2027-01-12T15:30:00-05:00",
+      "end": "2027-01-12T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310388",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Join us for an afternoon of creativity and hands-on fun. Bring your imagination, and we'll provide the supplies! Ages 6-11. Audience: Kids & Families Category: Arts/Crafts",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": [
+        6,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.58,
       "badge": null
     },
     {
@@ -6389,6 +6655,30 @@
       "end": "2026-12-21T16:30:00-05:00",
       "all_day": false,
       "url": "https://ccplsc.libcal.com/event/17537653",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Are you in 4th through 8th grade? Come join us for a monthly fun, chill space just for you! Audience: Kids & Families, Teens Category: Arts/Crafts , Games/Activities",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families",
+        "Teens"
+      ],
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
+      "title": "Inbetweeners",
+      "start": "2027-01-04T15:30:00-05:00",
+      "end": "2027-01-04T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310337",
       "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
       "address": "",
       "description": "Are you in 4th through 8th grade? Come join us for a monthly fun, chill space just for you! Audience: Kids & Families, Teens Category: Arts/Crafts , Games/Activities",
@@ -6608,6 +6898,26 @@
       "badge": null
     },
     {
+      "title": "Business and Brotherhood",
+      "start": "2026-12-23T17:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/business-and-brotherhood-62da57b1",
+      "venue": "Henry's On The Market Bar and Restaurant, Charleston, SC",
+      "address": "",
+      "description": "Building relationships, growing businesses, and serving our community. Join us every 3rd Wednesday, 5-7 PM at Henry\u2019s. Categories: Community",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Markets",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.48,
+      "badge": null
+    },
+    {
       "title": "Charleston Christmas Special",
       "start": "2026-12-11T19:00:00-05:00",
       "end": "2026-12-22T23:59:00-05:00",
@@ -6676,6 +6986,26 @@
       "badge": null
     },
     {
+      "title": "Adult Ballet",
+      "start": "2026-12-23T17:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/adult-ballet-4c67e97c",
+      "venue": "Get Move Breathe, Charleston, SC",
+      "address": "",
+      "description": "This isn\u2019t your childhood ballet class \u2014its a playful, feel-good ballet class for every body and any background. Categories: Arts",
+      "price_text": "$28",
+      "source": "CHS Today",
+      "category": "Shows & movies",
+      "ages": null,
+      "price": 28.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
       "title": "Detective Day",
       "start": "2027-01-06T15:30:00-05:00",
       "end": "2027-01-06T16:30:00-05:00",
@@ -6724,6 +7054,26 @@
       "end": null,
       "all_day": false,
       "url": "https://6amcity.com/sc/charleston/events/holiday-merry-movie-nights-5161eaa0",
+      "venue": "Commonhouse Aleworks, North Charleston, SC",
+      "address": "",
+      "description": "Join us on Commonground at Commonhouse Aleworks for five nights of holiday double features under the stars. Categories: Arts",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Shows & movies",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.5,
+      "badge": null
+    },
+    {
+      "title": "Holiday Merry Movie Nights",
+      "start": "2026-12-23T18:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/holiday-merry-movie-nights-5c1867c2",
       "venue": "Commonhouse Aleworks, North Charleston, SC",
       "address": "",
       "description": "Join us on Commonground at Commonhouse Aleworks for five nights of holiday double features under the stars. Categories: Arts",
@@ -6828,6 +7178,52 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198478",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime",
+      "start": "2027-01-14T11:00:00-05:00",
+      "end": "2027-01-14T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198597",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
       "badge": null
     },
     {
@@ -6951,6 +7347,32 @@
       "badge": null
     },
     {
+      "title": "Games Galore!",
+      "start": "2027-01-06T15:30:00-05:00",
+      "end": "2027-01-06T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310359",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Join us for an afternoon of playing your favorite games! Ages 6-11. Audience: Kids & Families Category: Games/Activities",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        6,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.55,
+      "badge": null
+    },
+    {
       "title": "BINGO Trivia - Try It Tuesday @ St. Paul's Hollywood Library",
       "start": "2027-01-12T16:00:00-05:00",
       "end": "2027-01-12T17:00:00-05:00",
@@ -7004,6 +7426,26 @@
       "end": null,
       "all_day": false,
       "url": "https://6amcity.com/sc/charleston/events/dog-friendly-mingle-bark-45e319a8",
+      "venue": "Broken Leash Dog Park & Bar, North Charleston, SC",
+      "address": "",
+      "description": "Weekly Spotlight Breed Meetup with drinks, casual mingling, and relaxed playtime for dogs. Categories: Community",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
+      "title": "Dog-Friendly Mingle + Bark",
+      "start": "2026-12-23T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/dog-friendly-mingle-bark-875d8a65",
       "venue": "Broken Leash Dog Park & Bar, North Charleston, SC",
       "address": "",
       "description": "Weekly Spotlight Breed Meetup with drinks, casual mingling, and relaxed playtime for dogs. Categories: Community",
@@ -7159,6 +7601,26 @@
       "venue": "DIG In The Park, North Charleston, SC",
       "address": "",
       "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
+      "title": "Trivia Wednesday's!",
+      "start": "2026-12-23T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/trivia-wednesday-s-6f2d344a",
+      "venue": "DIG In The Park, North Charleston, SC",
+      "address": "",
+      "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Community",
       "price_text": "Free",
       "source": "CHS Today",
       "category": "Animals & nature",
@@ -7460,6 +7922,46 @@
       "badge": null
     },
     {
+      "title": "Folly Beach Democrats",
+      "start": "2027-01-25T18:00:00-05:00",
+      "end": "2027-01-25T20:00:00-05:00",
+      "all_day": false,
+      "url": "https://www.jamesislandsc.us/event/folly-beach-democrats-4",
+      "venue": "Town of James Island, 1122 Dills Bluff Rd, James Island 29412",
+      "address": "",
+      "description": "",
+      "price_text": "",
+      "source": "Town of James Island",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 15,
+      "indoor": false,
+      "register": false,
+      "score": 0.58,
+      "badge": null
+    },
+    {
+      "title": "Folly Beach Democrats",
+      "start": "2027-02-22T18:00:00-05:00",
+      "end": "2027-02-22T20:00:00-05:00",
+      "all_day": false,
+      "url": "https://www.jamesislandsc.us/event/folly-beach-democrats-5",
+      "venue": "Town of James Island, 1122 Dills Bluff Rd, James Island 29412",
+      "address": "",
+      "description": "",
+      "price_text": "",
+      "source": "Town of James Island",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 15,
+      "indoor": false,
+      "register": false,
+      "score": 0.58,
+      "badge": null
+    },
+    {
       "title": "Front Beach Fest",
       "start": "2027-03-06T12:00:00-05:00",
       "end": "2027-03-06T16:00:00-05:00",
@@ -7633,6 +8135,66 @@
       "category": "Animals & nature",
       "ages": null,
       "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": "Resort guests \u2014 check access"
+    },
+    {
+      "title": "Laser Tag",
+      "start": "2026-12-28T17:00:00-05:00",
+      "end": "2026-12-28T20:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiawahresort.com/event/laser-tag-2/",
+      "venue": "Night Heron Park",
+      "address": "",
+      "description": "",
+      "price_text": "Complimentary",
+      "source": "Kiawah Island Resort",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": "Resort guests \u2014 check access"
+    },
+    {
+      "title": "Mini Golf",
+      "start": "2026-12-30T17:00:00-05:00",
+      "end": "2026-12-30T20:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiawahresort.com/event/mini-golf-3/2026-12-30/",
+      "venue": "Night Heron Park",
+      "address": "",
+      "description": "",
+      "price_text": "Complimentary",
+      "source": "Kiawah Island Resort",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": "Resort guests \u2014 check access"
+    },
+    {
+      "title": "Mini Golf",
+      "start": "2027-01-01T12:00:00-05:00",
+      "end": "2027-01-01T15:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiawahresort.com/event/mini-golf-3/2027-01-01/",
+      "venue": "Night Heron Park",
+      "address": "",
+      "description": "",
+      "price_text": "Complimentary",
+      "source": "Kiawah Island Resort",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
       "drive_minutes": 30,
       "indoor": false,
       "register": false,
