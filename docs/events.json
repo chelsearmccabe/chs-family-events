@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T14:23:02.309209-05:00",
+  "generated": "2026-12-20T19:25:44.121927-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -289,7 +289,7 @@
     {
       "source": "Charleston Tea Garden",
       "count": 0,
-      "note": "tribe_api: HTTP 404; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
+      "note": "tribe_api: HTTP 400; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
     },
     {
       "source": "Full Circle Farm",
@@ -324,7 +324,7 @@
     {
       "source": "Low Tide Brewing",
       "count": 0,
-      "note": "tribe_api: ReadTimeout; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: HTTP 404; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
     },
     {
       "source": "Charleston Sports Pub",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 304,
+      "count": 316,
       "note": "ok"
     },
     {
@@ -775,23 +775,26 @@
       "badge": null
     },
     {
-      "title": "Holiday Horse Drawn Carriage Rides",
-      "start": "2026-12-20T07:00:00-05:00",
+      "title": "Oysters On The Point",
+      "start": "2027-01-09T09:00:00-05:00",
       "end": null,
       "all_day": false,
-      "url": "https://experiencemountpleasant.com/event/holiday-horse-drawn-carriage-rides-4/",
+      "url": "https://experiencemountpleasant.com/event/oysters-on-the-point-2/",
       "venue": "[]",
       "address": "",
-      "description": "Experience a little holiday magic in Mount Pleasant with complimentary horse-drawn carriage rides at Mount Pleasant Towne Centre! Take in the twinkling holiday lights, enjoy the charm of an open-air shopping destination, and make lasting Christmas memories with family and friends. Check off your holiday shopping list and enjoy a horse-drawn carriage ride to experience Christmas in Mount Pleasant. This free, family-friendly holiday activity is available every Saturday and Sunday through December 20, 2026, from noon to 6 p.m., with carriage rides departing from Belk and Regal Palmetto Grande. Qu",
+      "description": "Oyster season is a big deal here in the Lowcountry, and Oysters On The Point is one of the best ways to celebrate! Held at the Charleston Harbor Resort & Marina in Mount Pleasant, this popular oyster season event brings together freshly steamed local oysters, live music, and some pretty incredible views of Charleston Harbor. Grab your friends, enjoy some delicious Lowcountry seafood, and kick back with your toes in the sand while local bands keep the good vibes going! Live Music By: The Reckoning Tickets Info: $15 online | $18 at the door | Kids 12 & under are free.Tickets are live at CityPape",
       "price_text": "",
       "source": "Experience Mount Pleasant",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
+      "category": "Music & outdoor fun",
+      "ages": [
+        0,
+        12
+      ],
+      "price": 15.0,
       "drive_minutes": 35,
       "indoor": false,
       "register": false,
-      "score": 0.7,
+      "score": 0.48,
       "badge": null
     },
     {
@@ -4151,6 +4154,32 @@
       "badge": null
     },
     {
+      "title": "Amazing Animal Stories",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17533908",
+      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
+      "address": "",
+      "description": "Each month, meet a new creature through the pages of a book! Hear an amazing tale about an animal's unique adaptations, an incredible wildlife rescue, or inspiring conservation efforts. Then enjoy an activity to help you about the species. This month: Where there's a Whale, There's a Way. Designed for ages 5-11. Audience: Kids & Families Category: Gardening/Outdoors/Nature",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Animals & nature",
+      "ages": [
+        5,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.6,
+      "badge": null
+    },
+    {
       "title": "Tea with Santa",
       "start": "2026-12-20T11:00:00-05:00",
       "end": "2026-12-20T13:00:00-05:00",
@@ -5950,26 +5979,6 @@
       "badge": null
     },
     {
-      "title": "Family Matin\u00e9e - North Charleston",
-      "start": "2026-12-20T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/family-matinee-north-charleston-4af9cb1d",
-      "venue": "North Charleston Branch - 8620 Patriot Blvd, North Charleston, SC",
-      "address": "",
-      "description": "Enjoy an afternoon movie chosen for family viewing. Registration is not required. All Ages Sundays at 2PM December Dec 6th: The Nightmare before Christmas Dec 13th: Roudolph the Red Nosed Reindeer\u2026 Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": true,
-      "score": 0.6,
-      "badge": null
-    },
-    {
       "title": "Dungeons and Dragons One-Shot! (Ages 10-13)",
       "start": "2026-12-28T16:00:00-05:00",
       "end": "2026-12-28T18:00:00-05:00",
@@ -5993,46 +6002,6 @@
       "indoor": true,
       "register": false,
       "score": 0.46,
-      "badge": null
-    },
-    {
-      "title": "Holiday Horse-Drawn Carriage Rides",
-      "start": "2026-12-20T12:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/holiday-horse-drawn-carriage-rides-d8ed4d1e",
-      "venue": "Mt. Pleasant Towne Centre, Mount Pleasant, SC",
-      "address": "",
-      "description": "Get into the holiday spirit with a magical horse-drawn carriage ride! Whether you're here shopping, enjoying the festive lights, or simply want to add a little extra holiday cheer to your day, join\u2026 Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.57,
-      "badge": null
-    },
-    {
-      "title": "S50 3 - White Christmas: December 4 - 20, 2026",
-      "start": "2026-12-20T15:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/s50-3-white-christmas-december-4-20-2026-6d727f69",
-      "venue": "James F. Dean Theatre, Summerville, SC",
-      "address": "",
-      "description": "Veterans Bob Wallace and Phil Davis have a successful song-and-dance act after World War II. With romance in mind, the two follow a duo of beautiful singing sisters en route to their Christmas show\u2026 Categories: Community",
-      "price_text": "$14 \u2013 $36",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 14.0,
-      "drive_minutes": 50,
-      "indoor": true,
-      "register": false,
-      "score": 0.56,
       "badge": null
     },
     {
@@ -6238,26 +6207,6 @@
       "badge": null
     },
     {
-      "title": "In-person Free Robotics Workshop For Kids at Summerville, SC(7-14 yrs)",
-      "start": "2026-12-20T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/in-person-free-robotics-workshop-for-kids-at-summerville-sc-7-14-yrs-4094d45c",
-      "venue": "Comfort Suites, 1005 Jockey Ct, Summerville, SC",
-      "address": "",
-      "description": "Parents, Moonpreneur extends a warm invitation to you and your child to our upcoming free in-person robotics workshop on 20th December at 01:00 PM EST Comfort Suites, 1005 Jockey Ct, Summerville, SC\u2026 Categories: Tech",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 50,
-      "indoor": false,
-      "register": false,
-      "score": 0.58,
-      "badge": null
-    },
-    {
       "title": "Full Time | Demetrius Bing",
       "start": "2026-11-19T10:00:00-05:00",
       "end": "2027-01-16T23:59:00-05:00",
@@ -6431,26 +6380,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Carols Service",
-      "start": "2026-12-20T16:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-carols-service-4b22c631",
-      "venue": "Daniel Island Waterfront Park, SC, SC",
-      "address": "",
-      "description": "Celebrate the Christmas season with us at Waterfront Park! Join friends, neighbors, and the Daniel Island community for an afternoon of singing favorite Christmas carols together. Categories: Community",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 40,
-      "indoor": false,
-      "register": false,
-      "score": 0.61,
-      "badge": null
-    },
-    {
       "title": "Snow Much Fun!",
       "start": "2027-01-05T15:30:00-05:00",
       "end": "2027-01-05T16:30:00-05:00",
@@ -6474,46 +6403,6 @@
       "indoor": true,
       "register": false,
       "score": 0.6,
-      "badge": null
-    },
-    {
-      "title": "Scrabble Sundays - North Charleston",
-      "start": "2026-12-20T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/scrabble-sundays-north-charleston-839a5325",
-      "venue": "North Charleston Branch - 8620 Patriot Blvd, North Charleston, SC",
-      "address": "",
-      "description": "Come to the library enjoy an afternoon of friendly competition! First time players, seasoned wordsmiths and every skill level in between are welcome. Registration is required. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Library & storytime",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": true,
-      "score": 0.54,
-      "badge": null
-    },
-    {
-      "title": "Christmas Vacation Themed Trivia @ Indigo Reef Brewing",
-      "start": "2026-12-20T18:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-vacation-themed-trivia-indigo-reef-brewing-348527",
-      "venue": "Indigo Reef Brewing, Charleston, SC",
-      "address": "",
-      "description": "Test your knowledge of \"Christmas Vacation\" at Indigo Reef Brewing Company with themed trivia. Compete for prizes while enjoying great beer and food from Cachita's Kitchen. Categories: Nightlife",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.85,
       "badge": null
     },
     {
@@ -6719,26 +6608,6 @@
       "badge": null
     },
     {
-      "title": "Show & Tell for All Ages - Ashley River",
-      "start": "2026-12-20T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/show-and-tell-for-all-ages-ashley-river-c4da01bb",
-      "venue": "Ashley River Branch - 2824 Bacons Bridge Rd, Summerville, SC",
-      "address": "",
-      "description": "Have cool stuff you want to talk about? Bring it to our show & tell for all ages! Spectators are welcome to just come and view. Registration is not required. Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": true,
-      "score": 0.52,
-      "badge": null
-    },
-    {
       "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
       "start": "2027-01-07T10:00:00-05:00",
       "end": "2027-01-07T11:00:00-05:00",
@@ -6814,26 +6683,6 @@
       "badge": null
     },
     {
-      "title": "Old Village Christmas Caroling",
-      "start": "2026-12-20T16:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/old-village-christmas-caroling-470744ba",
-      "venue": "Mount Pleasant Presbyterian Church, Mount Pleasant, SC",
-      "address": "",
-      "description": "Help us make joyful noise and join us for Christmas Caroling on Sunday, December 20! m. and sing carols around the Old Village. This is open to all ages. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.6,
-      "badge": null
-    },
-    {
       "title": "Baby Storytime at Village",
       "start": "2027-01-08T11:00:00-05:00",
       "end": "2027-01-08T11:30:00-05:00",
@@ -6877,26 +6726,6 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
-      "badge": null
-    },
-    {
-      "title": "WONDERSTAGE PRESENTS Junie B in Jingle Bells, Batman Smells!",
-      "start": "2026-12-20T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/wonderstage-presents-junie-b-in-jingle-bells-batman-smells-1c998601",
-      "venue": "FAME Performing Arts' Encore Music Hall, Mount Pleasant, SC",
-      "address": "",
-      "description": "Junie B. Jones, First-Grader, is super-excited about the upcoming Holiday Sing-Along and Secret Santa gift exchange at her school. \u2019s fun. So when Junie B. Categories: Arts",
-      "price_text": "$12.30 \u2013 $22.55",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 12.3,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.67,
       "badge": null
     },
     {
@@ -7140,66 +6969,6 @@
       "indoor": false,
       "register": false,
       "score": 0.58,
-      "badge": null
-    },
-    {
-      "title": "Christmas Pageant",
-      "start": "2026-12-20T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-pageant-0a306f5c",
-      "venue": "1101 Camp Rd., Charleston, SC",
-      "address": "",
-      "description": "Live Nativity with animals, carols, and a meal to follow directly after in the Parish Hall. All are welcome to attend! org. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.69,
-      "badge": null
-    },
-    {
-      "title": "One Christmas Carol",
-      "start": "2026-12-20T17:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/one-christmas-carol-f1faf799",
-      "venue": "The Venue MTP, Mount Pleasant, SC",
-      "address": "",
-      "description": "With one actor and over 35 distinct characters, this one-man tour de force is an intimate and spirited evening of theatre! Categories: Community",
-      "price_text": "$37.55 \u2013 $47.85",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 37.55,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.53,
-      "badge": null
-    },
-    {
-      "title": "Christmas Caroling to Homebound Members",
-      "start": "2026-12-20T17:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-caroling-to-homebound-members-e01074a8",
-      "venue": "First Baptist Church - Mount Pleasant, Mount Pleasant, SC",
-      "address": "",
-      "description": "Meet at the church at 5:00 PM. We will break up into groups and take Christmas cheer and singing to our homebound members! Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.6,
       "badge": null
     },
     {
@@ -7763,6 +7532,29 @@
       "badge": null
     },
     {
+      "title": "After-School Art for Kids: Winter Trees",
+      "start": "2027-01-14T15:15:00-05:00",
+      "end": "2027-01-14T16:15:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18039520",
+      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
+      "address": "",
+      "description": "Use a variety of materials and artistic techniques to create a stunning work of art! Audience: Kids & Families",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
+      "badge": null
+    },
+    {
       "title": "The Sunday Sessions",
       "start": "2026-12-20T21:00:00-05:00",
       "end": null,
@@ -7824,26 +7616,6 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
-      "badge": null
-    },
-    {
-      "title": "Sufferin' Moses",
-      "start": "2026-12-20T15:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/sufferin-moses-b6bbf884",
-      "venue": "The Tattooed Moose, Charleston, SC",
-      "address": "",
-      "description": "Sufferin' Moses SOLO @ Tattooed Moose Park CIrcle 3-6pm Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.65,
       "badge": null
     },
     {
@@ -8242,23 +8014,23 @@
       "badge": null
     },
     {
-      "title": "Family Sunday Funday!",
-      "start": "2026-12-20T12:00:00-05:00",
-      "end": null,
+      "title": "Oyster Roast & Doggie Adoption Event",
+      "start": "2026-12-20T16:00:00-05:00",
+      "end": "2026-12-20T19:00:00-05:00",
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/family-sunday-funday-546b2eb3",
-      "venue": "1734 Signal Point Rd, Charleston, SC",
+      "url": "https://www.facebook.com/lowlifebarfolly",
+      "venue": "Lowlife Bar, 106 E Hudson Ave, Folly Beach, SC",
       "address": "",
-      "description": "Free bounce house & popcorn! Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Family fun",
+      "description": "See image for more info",
+      "price_text": "",
+      "source": "Holy City Sinner",
+      "category": "Animals & nature",
       "ages": null,
-      "price": 0.0,
+      "price": null,
       "drive_minutes": 25,
       "indoor": false,
       "register": false,
-      "score": 0.64,
+      "score": 0.65,
       "badge": null
     },
     {
