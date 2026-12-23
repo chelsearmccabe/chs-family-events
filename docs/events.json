@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T14:23:38.642264-05:00",
+  "generated": "2026-12-22T20:27:09.986052-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -148,7 +148,7 @@
     },
     {
       "source": "Town of James Island",
-      "count": 62,
+      "count": 55,
       "note": "ok"
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "source": "Town of Summerville",
-      "count": 95,
+      "count": 103,
       "note": "ok"
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "source": "Pour House",
-      "count": 90,
+      "count": 84,
       "note": "ok via tribe_api"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 294,
+      "count": 304,
       "note": "ok"
     },
     {
@@ -3569,6 +3569,26 @@
       "badge": null
     },
     {
+      "title": "Fossil Friday with Curator Matthew Gibson",
+      "start": "2027-01-08T15:30:00-05:00",
+      "end": "2027-01-08T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/fossil-friday-with-curator-matthew-gibson",
+      "venue": "The Charleston Museum, 360 Meeting Street, Charleston, SC, 29403, United States",
+      "address": "",
+      "description": "Join Curator of Natural History Matthew Gibson in the Bunting Natural History Gallery lab for Fossil Friday. He'll share projects he's working on and help identify your fossil finds. This program is for children of all ages, especially those young at heart. [\u26a0 VERIFY cost \u2014 not stated on the event page; museum admission may apply] Cost: See the Charleston Museum for admission. Location: The Charleston Museum, 360 Meeting St, Charleston, SC 29403 \ud83e\uddd2 Ages: All ages",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.65,
+      "badge": null
+    },
+    {
       "title": "Reindeer Scavenger Hunt",
       "start": "2026-12-22T10:00:00-05:00",
       "end": "2026-12-22T22:00:00-05:00",
@@ -3789,6 +3809,26 @@
       "indoor": true,
       "register": false,
       "score": 0.81,
+      "badge": null
+    },
+    {
+      "title": "Annual After Christmas Sale at Celadon",
+      "start": "2026-12-26T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/annual-after-christmas-sale-at-celadon-ff3d17",
+      "venue": "Celadon Home, Charleston, SC",
+      "address": "",
+      "description": "Shop Celadon\u2019s After Christmas Sale and enjoy 25\u201350% off EVERYTHING at our Mount Pleasant store and up to 75% off at our Warehouse Outlet. From statement furniture and one-of-a-kind treasures to everyday accessories, there\u2019s no better time to give your home a little refresh for the new year. Celadon Home: 1015 Johnnie Dodds Blvd, Mount Pleasant Warehouse Outlet: 2221 Noisette Blvd, North Charleston Categories: Business",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.85,
       "badge": null
     },
     {
@@ -4033,6 +4073,32 @@
       "badge": null
     },
     {
+      "title": "Amazing Animal Stories",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17533908",
+      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
+      "address": "",
+      "description": "Each month, meet a new creature through the pages of a book! Hear an amazing tale about an animal's unique adaptations, an incredible wildlife rescue, or inspiring conservation efforts. Then enjoy an activity to help you about the species. This month: Where there's a Whale, There's a Way. Designed for ages 5-11. Audience: Kids & Families Category: Gardening/Outdoors/Nature",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Animals & nature",
+      "ages": [
+        5,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.6,
+      "badge": null
+    },
+    {
       "title": "Polar Plunge",
       "start": "2027-01-01T11:45:00-05:00",
       "end": "2027-01-01T12:45:00-05:00",
@@ -4078,26 +4144,6 @@
       "end": "2027-01-01T16:30:00-05:00",
       "all_day": false,
       "url": "https://charlestonmoms.com/event/fossil-friday/2027-01-01/",
-      "venue": "The Charleston Museum",
-      "address": "360 Meeting Street, Charleston, 29403",
-      "description": "Join Curator of Natural History Matthew Gibson on Fridays from 3:30 \u2013 4:30 PM in the Bunting Natural History Gallery lab. He will be on hand to share projects currently being worked on and to help identify your fossil finds. This program is for children of all ages, especially those young at heart. FREE for Members and FREE with admission to The Charleston Museum.",
-      "price_text": "",
-      "source": "Charleston Moms",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.81,
-      "badge": null
-    },
-    {
-      "title": "Fossil Friday",
-      "start": "2027-01-08T15:30:00-05:00",
-      "end": "2027-01-08T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://charlestonmoms.com/event/fossil-friday/2027-01-08/",
       "venue": "The Charleston Museum",
       "address": "360 Meeting Street, Charleston, 29403",
       "description": "Join Curator of Natural History Matthew Gibson on Fridays from 3:30 \u2013 4:30 PM in the Bunting Natural History Gallery lab. He will be on hand to share projects currently being worked on and to help identify your fossil finds. This program is for children of all ages, especially those young at heart. FREE for Members and FREE with admission to The Charleston Museum.",
@@ -4359,6 +4405,26 @@
       "badge": null
     },
     {
+      "title": "Fossil Friday with Curator of Natural History Matthew Gibson",
+      "start": "2027-01-08T15:30:00-05:00",
+      "end": "2027-01-09T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonmoms.com/event/fossil-friday-with-curator-of-natural-history-matthew-gibson-3/2027-01-08/",
+      "venue": "The Charleston Museum",
+      "address": "360 Meeting Street, Charleston, 29403",
+      "description": "Join Curator of Natural History Matthew Gibson on Fridays from 3:30 \u2013 4:30 PM in the Bunting Natural History Gallery lab. He will be on hand to share projects currently being worked on and to help identify yourfossil finds. This program is for children of all ages, especially thoseyoung at heart. FREE for Members and FREE with admission to The Charleston Museum.",
+      "price_text": "",
+      "source": "Charleston Moms",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.81,
+      "badge": null
+    },
+    {
       "title": "Full STEAM Ahead (ages 5-8)",
       "start": "2027-01-03T13:00:00-05:00",
       "end": "2027-01-03T14:00:00-05:00",
@@ -4494,6 +4560,29 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Yoga for Kids",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310470",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Yoga for Kids blends playful activities, storytelling, and yoga poses to nurture physical fitness, mindfulness, and creativity in a supportive environment. These sessions are tailored for kids and families with a selection of yoga mats available for use on a first come, first serve basis. Audience: Kids & Families Category: Health/Wellness",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -5221,6 +5310,26 @@
       "badge": null
     },
     {
+      "title": "The BIG Christmas Party",
+      "start": "2026-12-26T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/the-big-christmas-party-76d177",
+      "venue": "Red's Ice House, Mt Pleasant, SC",
+      "address": "",
+      "description": "Celebrate the holiday season at Red's Ice House with festive decorations, photo opportunities, college football games + live music by The Midnight City Band. Perfect for those looking to enjoy a lively night out on Shem Creek. Categories: Music",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.74,
+      "badge": null
+    },
+    {
       "title": "Art Room Surprise",
       "start": "2026-12-27T13:00:00-05:00",
       "end": "2026-12-27T14:00:00-05:00",
@@ -5621,29 +5730,6 @@
       "badge": null
     },
     {
-      "title": "Rookie",
-      "start": "2026-12-22T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/rookie-e9a6ac5a",
-      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
-      "address": "",
-      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
-      "price_text": "$35",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": [
-        7,
-        11
-      ],
-      "price": 35.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
-      "badge": null
-    },
-    {
       "title": "Leeward: Christmas Brunch",
       "start": "2026-12-25T07:00:00-05:00",
       "end": null,
@@ -5661,6 +5747,29 @@
       "indoor": false,
       "register": false,
       "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Rookie",
+      "start": "2026-12-26T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/rookie-dd798454",
+      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
+      "address": "",
+      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
+      "price_text": "$35",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": [
+        7,
+        11
+      ],
+      "price": 35.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
       "badge": null
     },
     {
@@ -5729,26 +5838,6 @@
       "indoor": false,
       "register": false,
       "score": 0.6,
-      "badge": null
-    },
-    {
-      "title": "The Farm Snuggle Sanctuary at Flowertown Charm",
-      "start": "2026-12-23T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/the-farm-snuggle-sanctuary-at-flowertown-charm-9e043208",
-      "venue": "Flowertown Charm, Summerville, SC",
-      "address": "",
-      "description": "The Farm Snuggle Sanctuary at Flowertown Charm offers an engaging Goat & Highland Cow Experience. Visitors can interact with and enjoy the delightful company of these gentle animals in a charming\u2026 Categories: Attractions",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 50,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
       "badge": null
     },
     {
@@ -6207,6 +6296,46 @@
       "badge": null
     },
     {
+      "title": "Lost Stories of Black Charleston Walking Tour",
+      "start": "2026-12-26T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/lost-stories-of-black-charleston-walking-tour-e03b9632",
+      "venue": "Buxton Books, Charleston, SC",
+      "address": "",
+      "description": "\ud83d\udcf1 Smartphone tickets \u26a1 Instant access to your tickets Embark on a captivating 2-hour journey through Charleston, diving into the untold tales and folklore of its black community. Categories: Attractions",
+      "price_text": "$39.50",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 39.5,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.55,
+      "badge": null
+    },
+    {
+      "title": "The Feathered Hour",
+      "start": "2026-12-26T10:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/the-feathered-hour-e6b6675b",
+      "venue": "May Forest State Park, Charleston, SC",
+      "address": "",
+      "description": "Come walk the park grounds as we explore and listen for our feathered friends. From raptors to songbirds, come see who calls this park home and who is migrating through. Wing it! Categories: Attractions",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.65,
+      "badge": null
+    },
+    {
       "title": "Christmas Eve: Candlelight & Communion Services",
       "start": "2026-12-24T18:30:00-05:00",
       "end": null,
@@ -6591,29 +6720,6 @@
       "badge": null
     },
     {
-      "title": "Stuffy Hospital",
-      "start": "2026-12-22T15:30:00-05:00",
-      "end": "2026-12-22T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18095846",
-      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
-      "address": "",
-      "description": "Our library stuffies are feeling under the weather. Come to our stuffy hospital to help us get them all better! All ages. Audience: Kids & Families Category: Health/Wellness",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.53,
-      "badge": null
-    },
-    {
       "title": "Revolution Saturdays at Middleton Place",
       "start": "2026-12-26T00:00:00-05:00",
       "end": null,
@@ -6744,6 +6850,26 @@
       "badge": null
     },
     {
+      "title": "Adoption Event at Dorchester Petsmart",
+      "start": "2026-12-26T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/adoption-event-at-dorchester-petsmart-87503e12",
+      "venue": "PetSmart \u2013 Dorchester Road, North Charleston, SC",
+      "address": "",
+      "description": "Join us at Dorchester PetSmart for an adoption event! We\u2019ll have adorable, adoptable dogs onsite who are ready to meet their forever families. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "How-To Tuesday at St. Paul's/Hollywood Library",
       "start": "2027-01-12T16:00:00-05:00",
       "end": "2027-01-12T17:00:00-05:00",
@@ -6853,6 +6979,29 @@
       "badge": null
     },
     {
+      "title": "Saturday Drop-in: Winter Bookmarks",
+      "start": "2027-01-09T09:00:00-05:00",
+      "end": "2027-01-09T17:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18325102",
+      "venue": "Otranto Road, Otranto Road Library",
+      "address": "",
+      "description": "Color a bookmark with a wintery theme or draw your own design! Available all day in the children\u2019s department! Audience: Kids & Families Category: Arts/Crafts",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.7,
+      "badge": null
+    },
+    {
       "title": "Pok\u00e9mon Trading Day",
       "start": "2027-01-09T13:00:00-05:00",
       "end": "2027-01-09T14:00:00-05:00",
@@ -6917,29 +7066,6 @@
       "badge": null
     },
     {
-      "title": "Kidmmunity Hour",
-      "start": "2026-12-22T15:00:00-05:00",
-      "end": "2026-12-22T16:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17545287",
-      "venue": "Baxter-Patrick James Island, Baxter-Patrick James Island Library",
-      "address": "",
-      "description": "A program specifically for grades 3rd through 6th! Different games and activities each month! Audience: Kids & Families Category: Arts/Crafts",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 15,
-      "indoor": true,
-      "register": false,
-      "score": 0.72,
-      "badge": null
-    },
-    {
       "title": "Business and Brotherhood",
       "start": "2026-12-23T17:00:00-05:00",
       "end": null,
@@ -6960,25 +7086,43 @@
       "badge": null
     },
     {
-      "title": "Charleston Christmas Special",
-      "start": "2026-12-11T19:00:00-05:00",
-      "end": "2026-12-22T23:59:00-05:00",
+      "title": "SpokeWorks Road Ride",
+      "start": "2026-12-26T09:00:00-05:00",
+      "end": null,
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/charleston-christmas-special-0455848c",
-      "venue": "The Charleston Music Hall, Charleston, SC",
+      "url": "https://6amcity.com/sc/charleston/events/spokeworks-road-ride-a354c30c",
+      "venue": "SpokeWorks Bicycle Workshop Daniel Island, Daniel Island, SC",
       "address": "",
-      "description": "Charleston\u2019s longest-running holiday show returns to the Charleston Music Hall in December for its 31st season. Categories: Community",
-      "price_text": "$23 \u2013 $46",
+      "description": "Leaves from SpokeWorks Bicycle Workshop Daniel Island, 162 Seven Farms Drive, Unit 215, every Saturday at 9:00 AM. Categories: Community",
+      "price_text": "Free",
       "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Tuesday, December 22 \u00b7 7 p.m.",
-      "category": "Santa & holiday",
+      "category": "STEAM & crafts",
       "ages": null,
-      "price": 23.0,
-      "drive_minutes": 25,
-      "indoor": true,
+      "price": 0.0,
+      "drive_minutes": 40,
+      "indoor": false,
       "register": false,
-      "score": 0.62,
+      "score": 0.58,
+      "badge": null
+    },
+    {
+      "title": "PokeKon Fest - All Pokemon Show - Charleston, South Carolina",
+      "start": "2026-12-26T10:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/pokekon-fest-all-pokemon-show-charleston-south-carolina-cb13778a",
+      "venue": "Embassy Suites by Hilton Charleston Airport Hotel & Convention Center, North Charleston, SC",
+      "address": "",
+      "description": "Get ready for the ultimate Pokemon extravaganza at PokeKon Fest - All Pokemon Show in Charleston, SC - catch 'em all! Categories: Arts",
+      "price_text": "$12.97 \u2013 $116.47",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 12.97,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.6,
       "badge": null
     },
     {
@@ -7048,6 +7192,26 @@
       "badge": null
     },
     {
+      "title": "NUTCRACKER! Magical Christmas Ballet",
+      "start": "2026-12-26T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/nutcracker-magical-christmas-ballet-a1157355",
+      "venue": "Charleston Performing Arts Center, Charleston, SC",
+      "address": "",
+      "description": "Event Details 3:00 PM Make this the Christmas they'll never forget with the NUTCRACKER! Magical Christmas Ballet. Categories: Arts",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.69,
+      "badge": null
+    },
+    {
       "title": "Adult Ballet",
       "start": "2026-12-23T17:30:00-05:00",
       "end": null,
@@ -7108,6 +7272,26 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
+      "badge": null
+    },
+    {
+      "title": "Concurrent Solo Exhibits - Carrie Wooden and Theresa Zingg",
+      "start": "2026-12-26T10:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/concurrent-solo-exhibits-carrie-wooden-and-theresa-zingg-9b0114d0",
+      "venue": "Park Circle Gallery, North Charleston, SC",
+      "address": "",
+      "description": "In 2020, Carrie Wooden began creating analog collages to help deal with the stress of the Covid-19 pandemic. Categories: Arts",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.7,
       "badge": null
     },
     {
@@ -7535,6 +7719,75 @@
       "badge": null
     },
     {
+      "title": "Youth: Foundations",
+      "start": "2026-12-26T09:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/youth-foundations-6f96f728",
+      "venue": "Ethos Sports Performance, Charleston, SC",
+      "address": "",
+      "description": "Ages 8-12 Learn the foundations of movement, coordination, balance, and acceleration Categories: Kids & Family",
+      "price_text": "Tickets",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": [
+        8,
+        12
+      ],
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.49,
+      "badge": null
+    },
+    {
+      "title": "Youth: Foundations",
+      "start": "2026-12-26T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/youth-foundations-f3e3e87b",
+      "venue": "Ethos Sports Performance, Charleston, SC",
+      "address": "",
+      "description": "Ages 8-12 Learn the foundations of movement, coordination, balance, and acceleration Categories: Kids & Family",
+      "price_text": "Tickets",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": [
+        8,
+        12
+      ],
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.49,
+      "badge": null
+    },
+    {
+      "title": "After-School Art for Kids: Winter Trees",
+      "start": "2027-01-14T15:15:00-05:00",
+      "end": "2027-01-14T16:15:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18039520",
+      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
+      "address": "",
+      "description": "Use a variety of materials and artistic techniques to create a stunning work of art! Audience: Kids & Families",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
+      "badge": null
+    },
+    {
       "title": "Christmas Eve Service",
       "start": "2026-12-24T15:30:00-05:00",
       "end": null,
@@ -7576,6 +7829,26 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Bible reading",
+      "start": "2026-12-26T10:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/bible-reading-3ac87e50",
+      "venue": "Panera Bread, North Charleston, SC",
+      "address": "",
+      "description": "Come and study the Bible with us as we read through the four gospels. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.54,
       "badge": null
     },
     {
@@ -7739,6 +8012,26 @@
       "badge": null
     },
     {
+      "title": "LC II + Juniors (7-15)",
+      "start": "2026-12-26T10:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/lc-ii-juniors-7-15-c1c8e4b4",
+      "venue": "Gracie Barra West Ashley Jiu-Jitsu & Self Defense, Charleston, SC",
+      "address": "",
+      "description": "When: Saturday, December 26 \u00b7 10\u201310:50 a.m. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 20,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
       "title": "Christmas Eve Worship",
       "start": "2026-12-24T23:00:00-05:00",
       "end": null,
@@ -7813,6 +8106,26 @@
       "ages": null,
       "price": null,
       "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
+      "title": "Little Leapers",
+      "start": "2026-12-26T09:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/little-leapers-c12d57a9",
+      "venue": "Sky Zone - Charleston, SC, Mount Pleasant, SC",
+      "address": "",
+      "description": "When: Saturday, December 26 \u00b7 9\u201310 a.m. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
       "indoor": false,
       "register": false,
       "score": 0.45,
@@ -7977,6 +8290,26 @@
       "indoor": false,
       "register": false,
       "score": 0.48,
+      "badge": null
+    },
+    {
+      "title": "Holiday Festival of Lights",
+      "start": "2026-12-26T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/holiday-festival-of-lights-7d06dac7",
+      "venue": "James Island County Park, Charleston, SC",
+      "address": "",
+      "description": "When: Saturday, December 26 \u00b7 All day Categories: Festivals",
+      "price_text": "Tickets",
+      "source": "CHS Today",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 15,
+      "indoor": false,
+      "register": false,
+      "score": 0.77,
       "badge": null
     },
     {
