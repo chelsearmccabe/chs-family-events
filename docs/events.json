@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T05:28:45.518029-05:00",
+  "generated": "2026-12-24T13:48:05.099773-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -138,7 +138,7 @@
     },
     {
       "source": "City of Folly Beach",
-      "count": 46,
+      "count": 45,
       "note": "ok"
     },
     {
@@ -299,7 +299,7 @@
     {
       "source": "Sea Island Farmers Market",
       "count": 0,
-      "note": "tribe_api: HTTP 404; ical: none; jsonld: none; discover: none"
+      "note": "tribe_api: HTTP 403; ical: HTTP 403; jsonld: HTTP 403; discover: HTTP 403"
     },
     {
       "source": "Lowcountry Local First",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 277,
+      "count": 289,
       "note": "ok"
     },
     {
@@ -612,6 +612,26 @@
       "indoor": false,
       "register": false,
       "score": 0.63,
+      "badge": null
+    },
+    {
+      "title": "Sayla is My Name with Walter Bennett",
+      "start": "2027-03-08T18:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://www.citypapertickets.com/events/189805224/sayla-is-my-name-with-walter-bennett",
+      "venue": "Buxton Books",
+      "address": "160 King St, Charleston, 29401",
+      "description": "Join us for a conversation with author Walter Bennett to discuss his new release, Sayla is My Name. About the Book Aramenta Burgwyn, born the privileged daughter of a Southern planter before the Civil War, has long harbored a quiet suspicion: her mother is not white. She believes her mother might be Henrietta, a striking, mixed-race slave. When her father dies, her aunt seizes the estate and Aramenta is sold into slavery. Renamed Sayla, she must navigate the horrors of bondage and the fractured landscape of the Civil War. Through brutality, betrayal, and unimaginable hardship, Sayla fights for",
+      "price_text": "$32.49",
+      "source": "City Paper Tickets",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 32.49,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.5,
       "badge": null
     },
     {
@@ -3283,6 +3303,26 @@
       "badge": null
     },
     {
+      "title": "Early Connections (birth-3)",
+      "start": "2027-01-01T10:00:00-05:00",
+      "end": "2027-01-01T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://explorecml.org/events/early-connections-3-680/",
+      "venue": "Children's Museum of the Lowcountry",
+      "address": "Downtown",
+      "description": "Our youngest visitors (ages birth \u00e2\u0080\u0093 3 years) and their grown-ups are invited to join us for special programming each week designed to strengthen connections between the child and grown-up by developing rituals, modeling attunement, and promoting self-regulation skills. Still not sure what Early Connections is? Check out the video below! This program is FREE with CML Membership or admission. No pre-registration is required. Please let the Front Desk know you are here for Early Connections when yo",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Family fun",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "KSNC Kids Cinema Club",
       "start": "2026-12-30T15:30:00-05:00",
       "end": "2026-12-30T16:45:00-05:00",
@@ -4379,6 +4419,46 @@
       "indoor": true,
       "register": false,
       "score": 0.57,
+      "badge": null
+    },
+    {
+      "title": "Morris Island Lighthouse will be lit up for the Holidays",
+      "start": "2026-12-24T18:00:00-05:00",
+      "end": "2026-12-24T22:00:00-05:00",
+      "all_day": false,
+      "url": "https://holycitysinner.com/news/morris-island-lighthouse-to-be-illuminated-for-the-holidays/",
+      "venue": "Morris Island Lighthouse",
+      "address": "",
+      "description": "Save The Light, the preservation group for the Morris Island Lighthouse, announced that the iconic structure will be illuminated in celebration of Christmas and the new year. According to a Facebook post from the organization, the lighthouse will be lit from 6 to 10 p.m. on Christmas Eve, Christmas Day and New Year\u2019s Eve.",
+      "price_text": "",
+      "source": "Holy City Sinner",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.48,
+      "badge": null
+    },
+    {
+      "title": "Morris Island Lighthouse will be lit up for the Holidays",
+      "start": "2026-12-25T18:00:00-05:00",
+      "end": "2026-12-25T22:00:00-05:00",
+      "all_day": false,
+      "url": "https://holycitysinner.com/news/morris-island-lighthouse-to-be-illuminated-for-the-holidays/",
+      "venue": "Morris Island Lighthouse",
+      "address": "",
+      "description": "Save The Light, the preservation group for the Morris Island Lighthouse, announced that the iconic structure will be illuminated in celebration of Christmas and the new year. According to a Facebook post from the organization, the lighthouse will be lit from 6 to 10 p.m. on Christmas Eve, Christmas Day and New Year\u2019s Eve.",
+      "price_text": "",
+      "source": "Holy City Sinner",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.6,
       "badge": null
     },
     {
@@ -6503,6 +6583,32 @@
       "badge": null
     },
     {
+      "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17727289",
+      "venue": "Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library",
+      "address": "",
+      "description": "Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids & Families Category: Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        5
+      ],
+      "price": 0.0,
+      "drive_minutes": 15,
+      "indoor": true,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
       "title": "Christmas Eve Candlelight Service in Downtown",
       "start": "2026-12-24T17:00:00-05:00",
       "end": null,
@@ -7359,6 +7465,29 @@
       "badge": null
     },
     {
+      "title": "Family Storytime",
+      "start": "2027-01-14T11:00:00-05:00",
+      "end": "2027-01-14T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198597",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "Family Friendly Sundays at Cannon Distillery",
       "start": "2026-12-27T12:00:00-05:00",
       "end": "2026-12-27T16:00:00-05:00",
@@ -7737,26 +7866,6 @@
       "badge": null
     },
     {
-      "title": "Farm Candle Making",
-      "start": "2026-12-26T12:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/farm-candle-making-698948e8",
-      "venue": "Flowertown Charm Mini-Farm, Summerville, SC",
-      "address": "",
-      "description": "Make your own candle while enjoying the company of silly farm animals! Categories: Classes & Courses",
-      "price_text": "$28.16 \u2013 $70.59",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 28.16,
-      "drive_minutes": 50,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
-      "badge": null
-    },
-    {
       "title": "Learn Braille with Legos",
       "start": "2027-01-13T15:30:00-05:00",
       "end": "2027-01-13T16:30:00-05:00",
@@ -7789,7 +7898,7 @@
       "venue": "The Windjammer, Charleston, SC",
       "address": "",
       "description": "\u2022 $10 \u2022 December 26, 2026 \u2022 Doors at 9:00 pm \u2022 21 Up ARTIST WEBSITE: Categories: Music",
-      "price_text": "See details",
+      "price_text": "$10",
       "source": "CHS Today",
       "category": "Santa & holiday",
       "ages": null,
