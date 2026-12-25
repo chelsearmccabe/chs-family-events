@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:23:15.722160-05:00",
+  "generated": "2026-12-25T05:40:25.942252-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -8,7 +8,7 @@
     },
     {
       "source": "Charleston Moms",
-      "count": 136,
+      "count": 130,
       "note": "ok via tribe_api"
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "Freshfields Village",
-      "count": 151,
+      "count": 149,
       "note": "ok via tribe_api"
     },
     {
@@ -153,7 +153,7 @@
     },
     {
       "source": "City of Isle of Palms",
-      "count": 17,
+      "count": 16,
       "note": "ok"
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "source": "Town of Summerville",
-      "count": 112,
+      "count": 111,
       "note": "ok"
     },
     {
@@ -189,7 +189,7 @@
     {
       "source": "Town of Seabrook Island",
       "count": 0,
-      "note": "tribe_api: HTTP 429; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 429"
+      "note": "tribe_api: HTTP 404; ical: HTTP 404; jsonld: HTTP 404; discover: HTTP 404"
     },
     {
       "source": "Town of Sullivan's Island",
@@ -218,7 +218,7 @@
     },
     {
       "source": "Pour House",
-      "count": 94,
+      "count": 93,
       "note": "ok via tribe_api"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 305,
+      "count": 277,
       "note": "ok"
     },
     {
@@ -373,26 +373,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Candlelight Christmas Eve Service",
-      "start": "2026-12-24T18:00:00-05:00",
-      "end": "2026-12-24T19:00:00-05:00",
-      "all_day": false,
-      "url": "https://charlestonmoms.com/event/candlelight-christmas-eve-service/",
-      "venue": "Pinecrest Baptist Church",
-      "address": "1285 Ashley Hall Rd, Charleston, 29407",
-      "description": "Looking for a family friendly Christmas Eve service near you in West Ashley, Charleston? Join us at Pinecrest Baptist Church on Thursday, December 24, for a candlelight service celebrating the gift of our Savior. *Battery operated candles will be provided for kids. When: Thursday, December 24 at 6PM (the service will last about an hour!) Where: Pinecrest Baptist Church, 1285 Ashley Hall Rd, Charleston, SC 29407 What to expect: a warm, welcoming candlelight service with carols, Scripture, and a message about the hope of Christmas. Come as you are, whether this is your first visit or you\u2019ve been",
-      "price_text": "Free",
-      "source": "Charleston Moms",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.68,
-      "badge": null
-    },
     {
       "title": "Christmas & New Year\u2019s Kids Camps + Holiday Family Fun at Charleston Adventure Forest",
       "start": "2026-12-25T08:30:00-05:00",
@@ -655,46 +635,6 @@
       "indoor": false,
       "register": false,
       "score": 0.48,
-      "badge": null
-    },
-    {
-      "title": "Christmas Eve",
-      "start": "2026-12-24T16:00:00-05:00",
-      "end": "2026-12-24T22:00:00-05:00",
-      "all_day": false,
-      "url": "https://resy.com/cities/charleston-sc/venues/beautiful-south/events/christmas-eve-at-beautiful-south-2026-12-24-6?date=2026-11-23&seats=2",
-      "venue": "Beautiful South, 128 Columbus St., Suite 101, Charleston, SC",
-      "address": "",
-      "description": "Gather your favorite people and pull up a chair this Christmas Eve at Beautiful South. Celebrate with a special family-style feast designed for sharing, with a six-course banquet where you can choose one or two dishes from each menu category. Every table comes with steamed bok choy, jasmine rice, and house-made chili crisp, with the option to make the meal your own through additions like Cantonese-style Roast Duck. Gluten-free, vegetarian, and vegan options will also be available so everyone has a seat at the table. Celebrating at home? Beautiful South is bringing the feast to you with a Chris",
-      "price_text": "",
-      "source": "Holy City Sinner",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.68,
-      "badge": null
-    },
-    {
-      "title": "Holiday Festival of Lights",
-      "start": "2026-12-24T17:30:00-05:00",
-      "end": "2026-12-24T22:00:00-05:00",
-      "all_day": false,
-      "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
-      "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
-      "address": "",
-      "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026. The Holiday Festival of Lights features over 750 light displays along a three-mile drive through James Island County Park. After parking the car, guests will find themselves walking in a winter wonderland of family activities, holiday shopping, delicious treats, and much more including: the magical Festival Express train the 50-ton sand sculpture the old-fashioned carousel the climbing wall marshmallow roa",
-      "price_text": "",
-      "source": "Holy City Sinner",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 15,
-      "indoor": false,
-      "register": false,
-      "score": 0.61,
       "badge": null
     },
     {
@@ -1161,6 +1101,46 @@
       "title": "Holiday Festival of Lights",
       "start": "2026-12-30T17:30:00-05:00",
       "end": "2026-12-30T22:00:00-05:00",
+      "all_day": false,
+      "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
+      "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
+      "address": "",
+      "description": "The Holiday Festival of Lights at James Island County Park officially opens on Nov. 13. The Lowcountry\u2019s beloved holiday light show will be open nightly 5:30 \u2013 10 p.m. through Dec. 31, 2026. The Holiday Festival of Lights features over 750 light displays along a three-mile drive through James Island County Park. After parking the car, guests will find themselves walking in a winter wonderland of family activities, holiday shopping, delicious treats, and much more including: the magical Festival Express train the 50-ton sand sculpture the old-fashioned carousel the climbing wall marshmallow roa",
+      "price_text": "",
+      "source": "Holy City Sinner",
+      "category": "Santa & holiday",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 15,
+      "indoor": false,
+      "register": false,
+      "score": 0.61,
+      "badge": null
+    },
+    {
+      "title": "Aquarium Aglow",
+      "start": "2026-12-31T17:30:00-05:00",
+      "end": "2026-12-31T21:00:00-05:00",
+      "all_day": false,
+      "url": "https://holycitysinner.com/entertainment/tickets-on-sale-now-for-aquarium-aglow-at-the-south-carolina_1/",
+      "venue": "South Carolina Aquarium, 100 Aquarium Wharf, Charleston, SC",
+      "address": "",
+      "description": "See the South Carolina Aquarium in a whole new light! Aquarium Aglow returns on select nights in November and December, transforming the waterfront attraction in historic downtown Charleston into a holiday experience featuring hundreds of thousands of dazzling lights. The Experience Explore immersive and iconic light displays inspired by South Carolina wildlife. Enjoy light bites and beverages, catch a glimpse of Scuba Claus and celebrate the holiday season with friends, family and loved ones \u2014 all while supporting the South Carolina Aquarium. Early Bird and Special Pricing Early bird pricing:",
+      "price_text": "",
+      "source": "Holy City Sinner",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Holiday Festival of Lights",
+      "start": "2026-12-31T17:30:00-05:00",
+      "end": "2026-12-31T22:00:00-05:00",
       "all_day": false,
       "url": "https://holycitysinner.com/entertainment/the-holiday-festival-of-lights-opens-nov-13-at-james-island-/",
       "venue": "James Island County Park, 871 Riverland Dr, Charleston, SC",
@@ -3363,26 +3343,6 @@
       "badge": null
     },
     {
-      "title": "Holiday Festival of Lights",
-      "start": "2026-12-31T17:30:00-05:00",
-      "end": "2026-12-31T22:00:00-05:00",
-      "all_day": false,
-      "url": "https://charlestonmoms.com/event/holiday-festival-of-lights/2026-12-31/",
-      "venue": "James Island County Park",
-      "address": "871 Riverland Drive, Charleston, 29412",
-      "description": "The Holiday Festival of Lights at James Island County Park features more than 750 illuminated displays, millions of twinkling lights, festive gift shops, a holiday train ride, giant sand sculpture, marshmallow roasting, visits with Santa, and more! Whether you\u2019re home for the holidays or visiting the Lowcountry for a holiday getaway, we promise you\u2019ll create lasting memories with millions of multicolored lights, fun family activities, holiday shopping, delicious treats, and so much more!",
-      "price_text": "$25 \u2013 $35",
-      "source": "Charleston Moms",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 25.0,
-      "drive_minutes": 15,
-      "indoor": false,
-      "register": false,
-      "score": 0.61,
-      "badge": null
-    },
-    {
       "title": "STEAM Saturday: Snow Science",
       "start": "2027-01-09T10:00:00-05:00",
       "end": "2027-01-09T11:30:00-05:00",
@@ -3510,26 +3470,6 @@
       "register": false,
       "score": 0.65,
       "badge": null
-    },
-    {
-      "title": "Reindeer Scavenger Hunt",
-      "start": "2026-12-24T10:00:00-05:00",
-      "end": "2026-12-24T22:00:00-05:00",
-      "all_day": false,
-      "url": "https://kiawahresort.com/event/reindeer-scavenger-hunt/2026-12-24/",
-      "venue": "Treehouse Activity Center",
-      "address": "4000 Seaforest Drive, Kiawah Island, 29455",
-      "description": "Oh, no! All of Santa\u2019s reindeer have gone missing and we need your help finding them! Grab a sheet from the Treehouse Activity Center to start your adventure. Keep your eyes peeled while you search the park for Dasher and Dancer and Comet and Cupid and friends! Make your reindeer list and check it twice to bring it back to the Nature Center for a special Christmas prize. This event is complimentary, no reservations are required. Don\u2019t forget a pen or pencil!",
-      "price_text": "Complimentary",
-      "source": "Kiawah Island Resort",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 5,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
-      "badge": "Resort guests \u2014 check access"
     },
     {
       "title": "Reindeer Scavenger Hunt",
@@ -3907,32 +3847,6 @@
       "indoor": true,
       "register": false,
       "score": 0.51,
-      "badge": null
-    },
-    {
-      "title": "Amazing Animal Stories",
-      "start": "2027-01-14T15:30:00-05:00",
-      "end": "2027-01-14T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17533908",
-      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
-      "address": "",
-      "description": "Each month, meet a new creature through the pages of a book! Hear an amazing tale about an animal's unique adaptations, an incredible wildlife rescue, or inspiring conservation efforts. Then enjoy an activity to help you about the species. This month: Where there's a Whale, There's a Way. Designed for ages 5-11. Audience: Kids & Families Category: Gardening/Outdoors/Nature",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Animals & nature",
-      "ages": [
-        5,
-        11
-      ],
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.6,
       "badge": null
     },
     {
@@ -4380,29 +4294,6 @@
       "badge": null
     },
     {
-      "title": "Yoga for Kids",
-      "start": "2027-01-14T15:30:00-05:00",
-      "end": "2027-01-14T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18310470",
-      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
-      "address": "",
-      "description": "Yoga for Kids blends playful activities, storytelling, and yoga poses to nurture physical fitness, mindfulness, and creativity in a supportive environment. These sessions are tailored for kids and families with a selection of yoga mats available for use on a first come, first serve basis. Audience: Kids & Families Category: Health/Wellness",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.53,
-      "badge": null
-    },
-    {
       "title": "TIMELESS NIGHTS CANDLELIGHT \u2014 The Romance of the Saxophone",
       "start": "2027-02-20T19:30:00-05:00",
       "end": "2027-02-20T22:00:00-05:00",
@@ -4502,26 +4393,6 @@
       "indoor": true,
       "register": false,
       "score": 0.57,
-      "badge": null
-    },
-    {
-      "title": "Morris Island Lighthouse will be lit up for the Holidays",
-      "start": "2026-12-24T18:00:00-05:00",
-      "end": "2026-12-24T22:00:00-05:00",
-      "all_day": false,
-      "url": "https://holycitysinner.com/news/morris-island-lighthouse-to-be-illuminated-for-the-holidays/",
-      "venue": "Morris Island Lighthouse",
-      "address": "",
-      "description": "Save The Light, the preservation group for the Morris Island Lighthouse, announced that the iconic structure will be illuminated in celebration of Christmas and the new year. According to a Facebook post from the organization, the lighthouse will be lit from 6 to 10 p.m. on Christmas Eve, Christmas Day and New Year\u2019s Eve.",
-      "price_text": "",
-      "source": "Holy City Sinner",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
       "badge": null
     },
     {
@@ -5648,6 +5519,29 @@
       "badge": null
     },
     {
+      "title": "Rookie",
+      "start": "2026-12-29T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/rookie-12149547",
+      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
+      "address": "",
+      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
+      "price_text": "$35",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": [
+        7,
+        11
+      ],
+      "price": 35.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "Holiday Pop-Up at Lamar's Sporting Club",
       "start": "2026-12-07T16:00:00-05:00",
       "end": "2027-01-03T23:59:00-05:00",
@@ -5667,6 +5561,26 @@
       "indoor": false,
       "register": false,
       "score": 0.77,
+      "badge": null
+    },
+    {
+      "title": "D&D & Chill",
+      "start": "2026-12-29T15:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/d-and-d-and-chill-89f5d5c4",
+      "venue": "Otranto Road Library, North Charleston, SC",
+      "address": "",
+      "description": "All current and prospective D&D players are welcome to join our chill session! We will work on character sheets, paint figurines, and talk all things D&D! No experience required, everyone is welcome. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.45,
       "badge": null
     },
     {
@@ -5899,6 +5813,26 @@
       "badge": null
     },
     {
+      "title": "The Farm Snuggle Sanctuary at Flowertown Charm",
+      "start": "2026-12-29T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/the-farm-snuggle-sanctuary-at-flowertown-charm-ae174f78",
+      "venue": "Flowertown Charm, Summerville, SC",
+      "address": "",
+      "description": "The Farm Snuggle Sanctuary at Flowertown Charm offers an engaging Goat & Highland Cow Experience. Visitors can interact with and enjoy the delightful company of these gentle animals in a charming\u2026 Categories: Attractions",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 50,
+      "indoor": false,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
       "title": "Gator Walk",
       "start": "2026-12-26T13:15:00-05:00",
       "end": null,
@@ -5924,6 +5858,26 @@
       "end": null,
       "all_day": false,
       "url": "https://6amcity.com/sc/charleston/events/aquarium-aglow-8007dcf1",
+      "venue": "South Carolina Aquarium, Charleston, SC",
+      "address": "",
+      "description": "What a BRIGHT time \u2014 Aquarium Aglow is back! Visit the South Carolina Aquarium select nights this November\u2013December to explore immersive holiday light installations inspired by the beauty of the\u2026 Categories: Attractions",
+      "price_text": "$25.95",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 25.95,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Aquarium Aglow",
+      "start": "2026-12-29T17:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/aquarium-aglow-62b0cfc0",
       "venue": "South Carolina Aquarium, Charleston, SC",
       "address": "",
       "description": "What a BRIGHT time \u2014 Aquarium Aglow is back! Visit the South Carolina Aquarium select nights this November\u2013December to explore immersive holiday light installations inspired by the beauty of the\u2026 Categories: Attractions",
@@ -6019,6 +5973,26 @@
       "badge": null
     },
     {
+      "title": "Early Morning Bird Walk at Caw Caw",
+      "start": "2027-01-13T00:00:00-05:00",
+      "end": null,
+      "all_day": true,
+      "url": "https://www.ccprc.com/event/early-morning-bird-walk-at-caw-caw/846/",
+      "venue": "",
+      "address": "",
+      "description": "Join us on one or more of our regular bird walks. Our trek through many distinct habitats will allow us to view and discuss a variety of birds, butterflies, and other organisms. Spanning 1,046 acres, Categories: Nature",
+      "price_text": "",
+      "source": "Charleston County Parks",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "Art Room Suprise",
       "start": "2026-12-26T13:00:00-05:00",
       "end": null,
@@ -6079,23 +6053,23 @@
       "badge": null
     },
     {
-      "title": "Christmas Eve Service",
-      "start": "2026-12-24T20:00:00-05:00",
+      "title": "D&D & Chill",
+      "start": "2026-12-29T15:30:00-05:00",
       "end": null,
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-eve-service-3c05f071",
-      "venue": "Sanctuary, North Charleston, SC",
+      "url": "https://6amcity.com/sc/charleston/events/d-and-d-and-chill-415d452d",
+      "venue": "Otranto Road, Charleston, SC",
       "address": "",
-      "description": "Come and join us for a traditional Christmas Eve Service here at Midland Park UMC! We will have open communion beginning at 5:00 pm and concluding at 5:45 pm. The service will begin at 6:00 p.m. Categories: Community",
+      "description": "All current and prospective D&D players are welcome to join our chill session! We will work on character sheets, paint figurines, and talk all things D&D! No experience required, everyone is welcome. Categories: Arts",
       "price_text": "See details",
       "source": "CHS Today",
-      "category": "Santa & holiday",
+      "category": "STEAM & crafts",
       "ages": null,
       "price": null,
-      "drive_minutes": 35,
+      "drive_minutes": 25,
       "indoor": false,
       "register": false,
-      "score": 0.48,
+      "score": 0.52,
       "badge": null
     },
     {
@@ -6414,26 +6388,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Eve: Candlelight & Communion Services",
-      "start": "2026-12-24T21:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-eve-candlelight-and-communion-services-910dca41",
-      "venue": "Mount Pleasant Presbyterian Church, Mount Pleasant, SC",
-      "address": "",
-      "description": "6:30* & 9:00 pm \u2013 Candlelight & Communion Services Our traditional Christmas Eve worship, rich with scripture, beloved carols, and the sound of brass and the full Chancel Choir. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
-      "badge": null
-    },
-    {
       "title": "Fun Friday!",
       "start": "2027-01-08T10:00:00-05:00",
       "end": "2027-01-08T11:00:00-05:00",
@@ -6660,55 +6614,6 @@
       "indoor": true,
       "register": false,
       "score": 0.7,
-      "badge": null
-    },
-    {
-      "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
-      "start": "2027-01-14T10:00:00-05:00",
-      "end": "2027-01-14T11:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17727289",
-      "venue": "Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library",
-      "address": "",
-      "description": "Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids & Families Category: Family Literacy, Storytimes",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": [
-        3,
-        5
-      ],
-      "price": 0.0,
-      "drive_minutes": 15,
-      "indoor": true,
-      "register": false,
-      "score": 0.47,
-      "badge": null
-    },
-    {
-      "title": "Winter Folktales",
-      "start": "2027-01-14T15:30:00-05:00",
-      "end": "2027-01-14T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18329526",
-      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
-      "address": "",
-      "description": "WANDO LIBRARY- Warm your heart with some winter folktales and a craft. All ages. Under 6 with an adult. Audience: Kids & Families Category: After School, Family Literacy, Storytimes",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": true,
-      "register": false,
-      "score": 0.53,
       "badge": null
     },
     {
@@ -6997,26 +6902,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Eve \u2013 Nativity of Our Lord Candlelight Eucharist",
-      "start": "2026-12-24T22:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-eve-nativity-of-our-lord-candlelight-eucharist-39f73b57",
-      "venue": "St. Matthew\u2019s Nave",
-      "address": "",
-      "description": "A beautiful, traditional service marking one of the holiest nights of the year. The service will be preceded by special music at 10:30pm. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
-      "badge": null
-    },
-    {
       "title": "A Night Out with New Friends: Charleston | Giving Back Edition",
       "start": "2026-12-25T19:00:00-05:00",
       "end": null,
@@ -7204,6 +7089,26 @@
       "badge": null
     },
     {
+      "title": "Kwanzaa Celebration with Harambee Dance Company",
+      "start": "2026-12-29T17:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/kwanzaa-celebration-with-harambee-dance-company-9fcef175",
+      "venue": "4800 Park Cir North Charleston, SC 29405 United States, North Charleston, SC",
+      "address": "",
+      "description": "Get ready to vibe with the Harambee Dance Company and celebrate the spirit of Kwanzaa through dance and culture! Categories: Community",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
       "title": "Big Traffic Jam: An Art Workshop (grades 1-5)",
       "start": "2027-01-13T15:30:00-05:00",
       "end": "2027-01-13T16:30:00-05:00",
@@ -7333,26 +7238,6 @@
       "badge": null
     },
     {
-      "title": "Dog-Friendly Trivia & Bingo Night at Broken Leash",
-      "start": "2026-12-24T18:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/dog-friendly-trivia-and-bingo-night-at-broken-leash-43c9189b",
-      "venue": "Broken Leash Dog Park & Bar, North Charleston, SC",
-      "address": "",
-      "description": "Weekly Trivia and Bingo with prizes, drink specials, Dogtown Hotdogs, high energy, and off-leash dogs. Categories: Nightlife",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.56,
-      "badge": null
-    },
-    {
       "title": "Family Storytime",
       "start": "2027-01-05T16:30:00-05:00",
       "end": "2027-01-05T17:00:00-05:00",
@@ -7419,29 +7304,6 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
-      "badge": null
-    },
-    {
-      "title": "Family Storytime",
-      "start": "2027-01-14T11:00:00-05:00",
-      "end": "2027-01-14T12:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18198597",
-      "venue": "John's Island, John's Island Library",
-      "address": "",
-      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 5,
-      "indoor": true,
-      "register": false,
-      "score": 0.51,
       "badge": null
     },
     {
@@ -7658,26 +7520,6 @@
     },
     {
       "title": "Dog-Friendly Mingle + Bark",
-      "start": "2026-12-24T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/dog-friendly-mingle-bark-7570e803",
-      "venue": "Broken Leash Dog Park & Bar, North Charleston, SC",
-      "address": "",
-      "description": "Weekly Spotlight Breed Meetup with drinks, casual mingling, and relaxed playtime for dogs. Categories: Attractions",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.56,
-      "badge": null
-    },
-    {
-      "title": "Dog-Friendly Mingle + Bark",
       "start": "2026-12-25T16:00:00-05:00",
       "end": null,
       "all_day": false,
@@ -7783,29 +7625,6 @@
       "badge": null
     },
     {
-      "title": "After-School Art for Kids: Winter Trees",
-      "start": "2027-01-14T15:15:00-05:00",
-      "end": "2027-01-14T16:15:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18039520",
-      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
-      "address": "",
-      "description": "Use a variety of materials and artistic techniques to create a stunning work of art! Audience: Kids & Families",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 30,
-      "indoor": true,
-      "register": false,
-      "score": 0.53,
-      "badge": null
-    },
-    {
       "title": "The Sunday Sessions",
       "start": "2026-12-27T21:00:00-05:00",
       "end": null,
@@ -7887,26 +7706,6 @@
       "indoor": false,
       "register": false,
       "score": 0.55,
-      "badge": null
-    },
-    {
-      "title": "Trivia Wednesday's!",
-      "start": "2026-12-24T19:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/trivia-wednesday-s-ea4048a3",
-      "venue": "DIG In The Park, North Charleston, SC",
-      "address": "",
-      "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.56,
       "badge": null
     },
     {
@@ -8010,26 +7809,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Eve at Holy Spirit",
-      "start": "2026-12-24T22:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-eve-at-holy-spirit-c54aff79",
-      "venue": "Holy Spirit Lutheran Church, Charleston, SC",
-      "address": "",
-      "description": "When: Thursday, December 24 \u00b7 10:30 p.m.\u201312:30 a.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.55,
-      "badge": null
-    },
-    {
       "title": "Friday Night DJ Set!",
       "start": "2026-12-25T22:00:00-05:00",
       "end": null,
@@ -8087,26 +7866,6 @@
       "indoor": false,
       "register": false,
       "score": 0.7,
-      "badge": null
-    },
-    {
-      "title": "Christmas Eve Worship",
-      "start": "2026-12-24T23:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-eve-worship-9879958d",
-      "venue": "",
-      "address": "",
-      "description": "When: Thursday, December 24 \u00b7 11 p.m.\u201312 a.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
       "badge": null
     },
     {
@@ -8247,26 +8006,6 @@
       "indoor": false,
       "register": false,
       "score": 0.57,
-      "badge": null
-    },
-    {
-      "title": "Christmas Eve Service",
-      "start": "2026-12-24T22:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-eve-service-4f71bcc9",
-      "venue": "1101 Camp Rd., Charleston, SC",
-      "address": "",
-      "description": "When: Thursday, December 24 \u00b7 10\u201311 p.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.55,
       "badge": null
     },
     {
@@ -8412,26 +8151,6 @@
     },
     {
       "title": "Holiday Festival of Lights",
-      "start": "2026-12-25T00:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/holiday-festival-of-lights-283b47ce",
-      "venue": "James Island County Park, Charleston, SC",
-      "address": "",
-      "description": "When: Friday, December 25 \u00b7 All day Categories: Festivals",
-      "price_text": "Tickets",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 15,
-      "indoor": false,
-      "register": false,
-      "score": 0.61,
-      "badge": null
-    },
-    {
-      "title": "Holiday Festival of Lights",
       "start": "2026-12-27T00:00:00-05:00",
       "end": null,
       "all_day": false,
@@ -8511,28 +8230,6 @@
       "badge": null
     },
     {
-      "title": "Homeschool Kids",
-      "start": "2026-12-23T11:00:00-05:00",
-      "end": "2027-12-15T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/homeschool-kids-8d2d7613",
-      "venue": "Gracie Barra West Ashley, Charleston, SC",
-      "address": "",
-      "description": "Kids classes for all ages Categories: Kids & Family",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Wednesday, December 15 \u00b7 11\u201311:50 a.m.",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.46,
-      "badge": null
-    },
-    {
       "title": "Movies in the Park",
       "start": "2027-03-05T18:00:00-05:00",
       "end": "2027-03-05T21:30:00-05:00",
@@ -8550,50 +8247,6 @@
       "indoor": false,
       "register": false,
       "score": 0.58,
-      "badge": null
-    },
-    {
-      "title": "Little Champions I",
-      "start": "2026-12-23T16:30:00-05:00",
-      "end": "2027-12-15T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/little-champions-i-82f465f8",
-      "venue": "Gracie Barra West Ashley, Charleston, SC",
-      "address": "",
-      "description": "Kids classes for all ages Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Wednesday, December 15 \u00b7 4:30\u20135:15 p.m.",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.46,
-      "badge": null
-    },
-    {
-      "title": "Little Champions II (7-9)",
-      "start": "2026-12-23T17:15:00-05:00",
-      "end": "2027-12-15T23:59:00-05:00",
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/little-champions-ii-7-9-6e13b85e",
-      "venue": "Gracie Barra West Ashley, Charleston, SC",
-      "address": "",
-      "description": "Kids classes for all ages Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "ongoing": true,
-      "when_text": "Through Wednesday, December 15 \u00b7 5:15\u20136 p.m.",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.46,
       "badge": null
     },
     {
@@ -10034,6 +9687,26 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
+      "badge": "Resort guests \u2014 check access"
+    },
+    {
+      "title": "Tails & Tales : Stories in the Park",
+      "start": "2027-01-29T16:30:00-05:00",
+      "end": "2027-01-29T17:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiawahresort.com/event/tails-tales-stories-in-the-park/2027-01-29/",
+      "venue": "Night Heron Park Nature Center",
+      "address": "",
+      "description": "",
+      "price_text": "$10",
+      "source": "Kiawah Island Resort",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 10.0,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.51,
       "badge": "Resort guests \u2014 check access"
     }
   ]
