@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T05:40:25.942252-05:00",
+  "generated": "2026-12-25T13:45:31.000887-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -138,7 +138,7 @@
     },
     {
       "source": "City of Folly Beach",
-      "count": 45,
+      "count": 43,
       "note": "ok"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 277,
+      "count": 289,
       "note": "ok"
     },
     {
@@ -3263,26 +3263,6 @@
       "badge": null
     },
     {
-      "title": "Building Buddies",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T12:00:00-05:00",
-      "all_day": false,
-      "url": "https://explorecml.org/events/building-buddies-2-114/",
-      "venue": "Children's Museum of the Lowcountry",
-      "address": "Downtown",
-      "description": "Get ready to build, play, and make new friends! Building Buddies is a hands-on, interactive program at the Children\u00e2\u0080\u0099s Museum that encourages kids to work together as they explore, stack, snap, and build using a variety of fun materials like LEGOs, wooden blocks, magnetic tiles, and more. Designed to spark creativity and teamwork, this program helps children develop problem-solving skills, fine motor abilities, and social confidence through shared play. Whether they\u00e2\u0080\u0099re constructing a towering cas",
-      "price_text": "",
-      "source": "Lowcountry Little Ones",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.65,
-      "badge": null
-    },
-    {
       "title": "Fossil Friday with Curator of Natural History Matthew Gibson",
       "start": "2027-01-08T15:30:00-05:00",
       "end": "2027-01-08T16:30:00-05:00",
@@ -3512,29 +3492,6 @@
       "badge": null
     },
     {
-      "title": "Sensory Storytime at Wando (All ages with adult)",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T12:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18328490",
-      "venue": "Wando Mount Pleasant",
-      "address": "Mount Pleasant",
-      "description": "Date: Saturday, January 2, 2027 Time: 11:00am - 12:00pm Location: Wando Mount Pleasant Branch: Wando Mount Pleasant WANDO LIBRARY - Sensory Storytime is geared toward, but not restricted to children ages 3-7 who are neurodivergent. If you have any questions about this program's potential sensory triggers or would like to request a personal tour up to one week before the event, email WMTP-ChildrensServices@ccpl.org. All ages with adult.",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "Library & storytime",
-      "ages": [
-        3,
-        7
-      ],
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.66,
-      "badge": null
-    },
-    {
       "title": "New Dirty Shoes",
       "start": "2026-12-26T18:00:00-05:00",
       "end": "2026-12-26T21:00:00-05:00",
@@ -3612,26 +3569,6 @@
       "indoor": true,
       "register": false,
       "score": 0.48,
-      "badge": null
-    },
-    {
-      "title": "Full STEAM Ahead (5-8)",
-      "start": "2027-01-03T13:00:00-05:00",
-      "end": "2027-01-03T14:00:00-05:00",
-      "all_day": false,
-      "url": "https://explorecml.org/events/full-steam-ahead-sun/",
-      "venue": "Children's Museum of the Lowcountry",
-      "address": "Downtown",
-      "description": "Children are invited to explore STEM (science, technology, engineering, and math) concepts through Art! Children use both their creativity and analytical skills to tackle STEAM projects. From painting with robots, to building bugs that dance, to creating art through chemical reactions, this program provides engaging enrichment activities. This class is FREE with CML Membership or Admission. No pre-registration is required.",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.81,
       "badge": null
     },
     {
@@ -3847,6 +3784,32 @@
       "indoor": true,
       "register": false,
       "score": 0.51,
+      "badge": null
+    },
+    {
+      "title": "Sensory Storytime at Wando (All ages with adult)",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18328490",
+      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
+      "address": "",
+      "description": "WANDO LIBRARY - Sensory Storytime is geared toward, but not restricted to children ages 3-7 who are neurodivergent. If you have any questions about this program's potential sensory triggers or would like to request a personal tour up to one week before the event, email WMTP-ChildrensServices@ccpl.org. All ages with adult. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        7
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.66,
       "badge": null
     },
     {
@@ -4134,6 +4097,29 @@
     },
     {
       "title": "Full STEAM Ahead (ages 5-8)",
+      "start": "2027-01-03T13:00:00-05:00",
+      "end": "2027-01-03T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/full-steam-ahead-ages-5-8",
+      "venue": "Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC, 29403, United States",
+      "address": "",
+      "description": "Children explore STEM concepts through art! Kids use creativity and analytical skills on STEAM projects, from painting with robots to building bugs that dance to creating art through chemical reactions. No pre-registration required. Cost: Free with CML membership or museum admission. Location: Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC 29403",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "STEAM & crafts",
+      "ages": [
+        5,
+        8
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.8,
+      "badge": null
+    },
+    {
+      "title": "Full STEAM Ahead (ages 5-8)",
       "start": "2027-01-07T13:00:00-05:00",
       "end": "2027-01-07T14:00:00-05:00",
       "all_day": false,
@@ -4153,26 +4139,6 @@
       "indoor": true,
       "register": false,
       "score": 0.48,
-      "badge": null
-    },
-    {
-      "title": "STAR Therapy Dogs",
-      "start": "2027-01-02T10:30:00-05:00",
-      "end": "2027-01-02T11:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18176552",
-      "venue": "Bees Ferry West Ashley",
-      "address": "West Ashley",
-      "description": "Date: Saturday, January 2, 2027 Time: 10:30am - 11:30am Location: Bees Ferry West Ashley Branch: Bees Ferry West Ashley Build confidence in reading by practicing with the STAR Therapy Dogs. Many studies show that reading skills can often be improved by reading aloud to a therapy dog, an audience that is nonjudgmental. Call 843-805-6892 for more information.",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.81,
       "badge": null
     },
     {
@@ -4571,6 +4537,29 @@
       "badge": "Resort guests \u2014 check access"
     },
     {
+      "title": "STAR Therapy Dogs",
+      "start": "2027-01-02T10:30:00-05:00",
+      "end": "2027-01-02T11:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18176552",
+      "venue": "Bees Ferry West Ashley, Bees Ferry West Ashley Library",
+      "address": "",
+      "description": "Build confidence in reading by practicing with the STAR Therapy Dogs. Many studies show that reading skills can often be improved by reading aloud to a therapy dog, an audience that is nonjudgmental. Call 843-805-6892 for more information. Audience: Kids & Families Category: Early Literacy",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 20,
+      "indoor": true,
+      "register": false,
+      "score": 0.81,
+      "badge": null
+    },
+    {
       "title": "Maker Muses",
       "start": "2027-01-07T15:30:00-05:00",
       "end": "2027-01-07T16:30:00-05:00",
@@ -4663,26 +4652,6 @@
       "badge": "Resort guests \u2014 check access"
     },
     {
-      "title": "Family Storytime at Keith Summey North Charleston",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T12:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18310327",
-      "venue": "Keith Summey North Charleston",
-      "address": "North Charleston",
-      "description": "Date: Saturday, January 2, 2027 Time: 11:00am - 12:00pm Location: Keith Summey North Charleston Branch: Keith Summey North Charleston Read, talk, sing, write, and play your way to early literacy excellence at our interactive Storytime! Ages birth-5 with a caregiver.",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.66,
-      "badge": null
-    },
-    {
       "title": "Family Craft: 2027 Mood Board Making",
       "start": "2026-12-26T13:00:00-05:00",
       "end": "2026-12-26T14:00:00-05:00",
@@ -4746,46 +4715,6 @@
       "title": "Art Room Surprise (3+)",
       "start": "2026-12-28T13:00:00-05:00",
       "end": "2026-12-28T14:00:00-05:00",
-      "all_day": false,
-      "url": "https://explorecml.org/events/art-room-surprise-534/",
-      "venue": "Children's Museum of the Lowcountry",
-      "address": "Downtown",
-      "description": "Join CML staff for a guided exploration of a new artistic media or process each week. We\u00e2\u0080\u0099ll try our hands at different kinds of painting, drawing, mixed media, and more! This class is FREE with CML Membership or Admission. No pre-registration is required.",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.48,
-      "badge": null
-    },
-    {
-      "title": "Art Room Surprise (3+)",
-      "start": "2027-01-02T13:00:00-05:00",
-      "end": "2027-01-02T14:00:00-05:00",
-      "all_day": false,
-      "url": "https://explorecml.org/events/art-room-surprise/",
-      "venue": "Children's Museum of the Lowcountry",
-      "address": "Downtown",
-      "description": "Join CML staff for a guided exploration of a new artistic media or process each week. We\u00e2\u0080\u0099ll try our hands at different kinds of painting, drawing, mixed media, and more! This class is FREE with CML Membership or Admission. No pre-registration is required.",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.81,
-      "badge": null
-    },
-    {
-      "title": "Art Room Surprise (3+)",
-      "start": "2027-01-04T13:00:00-05:00",
-      "end": "2027-01-04T14:00:00-05:00",
       "all_day": false,
       "url": "https://explorecml.org/events/art-room-surprise-534/",
       "venue": "Children's Museum of the Lowcountry",
@@ -5581,29 +5510,6 @@
       "indoor": true,
       "register": false,
       "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "Johns Island Youth Wrestling Ages 5-12",
-      "start": "2026-12-28T00:00:00-05:00",
-      "end": null,
-      "all_day": true,
-      "url": "https://www.ccprc.com/event/johns-island-youth-wrestling-ages-5-12/583/",
-      "venue": "",
-      "address": "",
-      "description": "This program is an ideal introduction to the sport of wrestling, focusing on the development of motor skills, techniques, rules, safety, and having fun. Participants will learn proper body position of Categories: Youth Sports",
-      "price_text": "",
-      "source": "Charleston County Parks",
-      "category": "Family fun",
-      "ages": [
-        5,
-        12
-      ],
-      "price": null,
-      "drive_minutes": 5,
-      "indoor": false,
-      "register": false,
-      "score": 0.49,
       "badge": null
     },
     {
@@ -6617,6 +6523,55 @@
       "badge": null
     },
     {
+      "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17727289",
+      "venue": "Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library",
+      "address": "",
+      "description": "Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids & Families Category: Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        5
+      ],
+      "price": 0.0,
+      "drive_minutes": 15,
+      "indoor": true,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime at Keith Summey North Charleston",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310327",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Read, talk, sing, write, and play your way to early literacy excellence at our interactive Storytime! Ages birth-5 with a caregiver. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.66,
+      "badge": null
+    },
+    {
       "title": "Family Storytime at Keith Summey North Charleston",
       "start": "2027-01-09T11:00:00-05:00",
       "end": "2027-01-09T12:00:00-05:00",
@@ -7009,26 +6964,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Day Service",
-      "start": "2026-12-25T10:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-day-service-9432c90f",
-      "venue": "Resurrection Hall",
-      "address": "",
-      "description": "Join us at 10AM Christmas morning for our Christmas Day Service at Resurrection Hall: 1811 Paulette Drive Johns Island, SC 29455. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 5,
-      "indoor": false,
-      "register": false,
-      "score": 0.61,
-      "badge": null
-    },
-    {
       "title": "Movie Mondays on the Rooftop",
       "start": "2026-12-28T19:00:00-05:00",
       "end": null,
@@ -7304,6 +7239,29 @@
       "indoor": true,
       "register": false,
       "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Family Storytime",
+      "start": "2027-01-14T11:00:00-05:00",
+      "end": "2027-01-14T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198597",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
       "badge": null
     },
     {
@@ -7909,46 +7867,6 @@
       "badge": null
     },
     {
-      "title": "Christmas Mass",
-      "start": "2026-12-25T09:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-mass-f3be77a2",
-      "venue": "3921 Saint Johns Avenue, North Charleston, SC",
-      "address": "",
-      "description": "When: Friday, December 25 \u00b7 9:30\u201310:30 a.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
-      "badge": null
-    },
-    {
-      "title": "Christmas Mass",
-      "start": "2026-12-25T11:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-mass-2c5ab35e",
-      "venue": "3921 Saint Johns Avenue, North Charleston, SC",
-      "address": "",
-      "description": "When: Friday, December 25 \u00b7 11 a.m.\u201312 p.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
-      "badge": null
-    },
-    {
       "title": "Little Leapers",
       "start": "2026-12-26T09:00:00-05:00",
       "end": null,
@@ -8127,26 +8045,6 @@
       "indoor": false,
       "register": false,
       "score": 0.77,
-      "badge": null
-    },
-    {
-      "title": "Christmas Mass",
-      "start": "2026-12-25T08:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/christmas-mass-3fad4332",
-      "venue": "3921 Saint Johns Avenue, North Charleston, SC",
-      "address": "",
-      "description": "When: Friday, December 25 \u00b7 8\u20139 a.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.48,
       "badge": null
     },
     {
