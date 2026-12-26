@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:45:31.000887-05:00",
+  "generated": "2026-12-25T20:14:08.486475-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 289,
+      "count": 305,
       "note": "ok"
     },
     {
@@ -3787,6 +3787,32 @@
       "badge": null
     },
     {
+      "title": "Amazing Animal Stories",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17533908",
+      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
+      "address": "",
+      "description": "Each month, meet a new creature through the pages of a book! Hear an amazing tale about an animal's unique adaptations, an incredible wildlife rescue, or inspiring conservation efforts. Then enjoy an activity to help you about the species. This month: Where there's a Whale, There's a Way. Designed for ages 5-11. Audience: Kids & Families Category: Gardening/Outdoors/Nature",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Animals & nature",
+      "ages": [
+        5,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.6,
+      "badge": null
+    },
+    {
       "title": "Sensory Storytime at Wando (All ages with adult)",
       "start": "2027-01-02T11:00:00-05:00",
       "end": "2027-01-02T12:00:00-05:00",
@@ -4257,6 +4283,29 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Yoga for Kids",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310470",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Yoga for Kids blends playful activities, storytelling, and yoga poses to nurture physical fitness, mindfulness, and creativity in a supportive environment. These sessions are tailored for kids and families with a selection of yoga mats available for use on a first come, first serve basis. Audience: Kids & Families Category: Health/Wellness",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -5382,26 +5431,6 @@
       "badge": null
     },
     {
-      "title": "Leeward: Christmas Brunch",
-      "start": "2026-12-25T07:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/leeward-christmas-brunch-d8eb2a",
-      "venue": "The Lowline Hotel, Charleston, SC",
-      "address": "",
-      "description": "Enjoy a delicious Christmas Eve brunch at Leeward, perfect for those preparing for festivities or indulging in a leisurely meal. Seats are available for all who want to savor a festive dining experience. Categories: Food & Drink",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.68,
-      "badge": null
-    },
-    {
       "title": "Rookie",
       "start": "2026-12-26T11:00:00-05:00",
       "end": null,
@@ -5636,26 +5665,6 @@
       "indoor": true,
       "register": false,
       "score": 0.46,
-      "badge": null
-    },
-    {
-      "title": "Community Christmas Dinner",
-      "start": "2026-12-25T17:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/community-christmas-dinner-e19904a2",
-      "venue": "Grace City Church, North Charleston, SC",
-      "address": "",
-      "description": "Charleston\u2019s Community Christmas Dinner 2026 With Gathered Charleston at Grace City Church When: Christmas Day, December 25th, 5-7 PM Where: Grace City Church, 2105 Cosgrove Avenue, North Charleston\u2026 Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.6,
       "badge": null
     },
     {
@@ -6546,6 +6555,29 @@
       "indoor": true,
       "register": false,
       "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Winter Folktales",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18329526",
+      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
+      "address": "",
+      "description": "WANDO LIBRARY- Warm your heart with some winter folktales and a craft. All ages. Under 6 with an adult. Audience: Kids & Families Category: After School, Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -7583,6 +7615,29 @@
       "badge": null
     },
     {
+      "title": "After-School Art for Kids: Winter Trees",
+      "start": "2027-01-14T15:15:00-05:00",
+      "end": "2027-01-14T16:15:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18039520",
+      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
+      "address": "",
+      "description": "Use a variety of materials and artistic techniques to create a stunning work of art! Audience: Kids & Families",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
+      "badge": null
+    },
+    {
       "title": "The Sunday Sessions",
       "start": "2026-12-27T21:00:00-05:00",
       "end": null,
@@ -7732,6 +7787,26 @@
       "end": null,
       "all_day": false,
       "url": "https://6amcity.com/sc/charleston/events/trivia-wednesday-s-5e705f59",
+      "venue": "DIG In The Park, North Charleston, SC",
+      "address": "",
+      "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.56,
+      "badge": null
+    },
+    {
+      "title": "Trivia Wednesday's!",
+      "start": "2026-12-29T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/trivia-wednesday-s-9fdce46b",
       "venue": "DIG In The Park, North Charleston, SC",
       "address": "",
       "description": "Join us every Wednesday for Tip of the Tongue Trivia! Categories: Nightlife",
@@ -7964,26 +8039,6 @@
       "indoor": false,
       "register": false,
       "score": 0.65,
-      "badge": null
-    },
-    {
-      "title": "Bills @ Broncos MERRY CHRISTMAS!",
-      "start": "2026-12-25T15:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/bills-broncos-merry-christmas-afa28b38",
-      "venue": "",
-      "address": "",
-      "description": "When: Friday, December 25 \u00b7 3:30\u20137 p.m. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Santa & holiday",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 30,
-      "indoor": false,
-      "register": false,
-      "score": 0.6,
       "badge": null
     },
     {
