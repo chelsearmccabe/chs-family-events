@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:42:26.984223-05:00",
+  "generated": "2026-12-26T16:55:24.351151-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -194,7 +194,7 @@
     {
       "source": "Town of Sullivan's Island",
       "count": 0,
-      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: ConnectTimeout; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
     },
     {
       "source": "North Charleston Coliseum & PAC",
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 288,
+      "count": 298,
       "note": "ok"
     },
     {
@@ -3604,6 +3604,32 @@
       "badge": null
     },
     {
+      "title": "Amazing Animal Stories",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17533908",
+      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
+      "address": "",
+      "description": "Each month, meet a new creature through the pages of a book! Hear an amazing tale about an animal's unique adaptations, an incredible wildlife rescue, or inspiring conservation efforts. Then enjoy an activity to help you about the species. This month: Where there's a Whale, There's a Way. Designed for ages 5-11. Audience: Kids & Families Category: Gardening/Outdoors/Nature",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Animals & nature",
+      "ages": [
+        5,
+        11
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.6,
+      "badge": null
+    },
+    {
       "title": "Sensory Storytime at Wando (All ages with adult)",
       "start": "2027-01-02T11:00:00-05:00",
       "end": "2027-01-02T12:00:00-05:00",
@@ -4094,6 +4120,29 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Yoga for Kids",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310470",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Yoga for Kids blends playful activities, storytelling, and yoga poses to nurture physical fitness, mindfulness, and creativity in a supportive environment. These sessions are tailored for kids and families with a selection of yoga mats available for use on a first come, first serve basis. Audience: Kids & Families Category: Health/Wellness",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -5265,7 +5314,7 @@
       "start": "2026-12-26T19:00:00-05:00",
       "end": null,
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/fun-and-easy-way-to-play-more-tennis-please-read-event-description-for-details-14ca88ba",
+      "url": "https://6amcity.com/sc/charleston/events/fun-and-easy-way-to-play-more-tennis-please-read-event-description-for-details-53f47a73",
       "venue": "",
       "address": "",
       "description": "We\u2019re still working to get more people into these Meetups, but our goal is to give PlayYourCourt members a few social tennis outings each week in addition to your practice sessions and Challenge\u2026 Categories: Sports & Leisure",
@@ -5407,26 +5456,6 @@
       "badge": null
     },
     {
-      "title": "Gator Walk",
-      "start": "2026-12-26T13:15:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/gator-walk-c7cd9f68",
-      "venue": "Kiawah Island Golf Resort, Kiawah Island, SC",
-      "address": "",
-      "description": "The American Alligator is a guest favorite and one of our most intriguing wildlife species. Join a naturalist as we visit some gator habitats and learn how these prehistoric creatures survive on\u2026 Categories: Attractions",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.65,
-      "badge": null
-    },
-    {
       "title": "Aquarium Aglow",
       "start": "2026-12-28T17:30:00-05:00",
       "end": null,
@@ -5564,26 +5593,6 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "Art Room Suprise",
-      "start": "2026-12-26T13:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/art-room-suprise-3bc0fcd8",
-      "venue": "Children's Museum of the Lowcountry, Charleston, SC",
-      "address": "",
-      "description": "Join CML staff for a guided exploration of a new artistic media or process each week. We\u2019ll try our hands at different kinds of painting, drawing, mixed media and more! Children 3 and up. Categories: Classes & Courses",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.65,
       "badge": null
     },
     {
@@ -5786,26 +5795,6 @@
       "indoor": true,
       "register": false,
       "score": 0.81,
-      "badge": null
-    },
-    {
-      "title": "In the Know About Indigo",
-      "start": "2026-12-26T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/in-the-know-about-indigo-d7441cc9",
-      "venue": "May Forest State Park, Charleston, SC",
-      "address": "",
-      "description": "Step back in time at May Forest State Park as you look out over the Charleston Harbor. Discover how Indigo colored its way into history and helped to make Charleston the city it is today. Categories: Attractions",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.65,
       "badge": null
     },
     {
@@ -6122,6 +6111,26 @@
       "badge": null
     },
     {
+      "title": "Pok\u00e9mon Trading Day",
+      "start": "2027-01-09T13:00:00-05:00",
+      "end": "2027-01-09T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/pokemon-trading-day",
+      "venue": "John's Island Library, 3531 Maybank Hwy, Johns Island, SC, 29455, United States",
+      "address": "",
+      "description": "Meet other Pok\u00e9mon Trainers, show off your favorites, compare/trade cards, and maybe even battle! Cost: Free. Location: John's Island Library, 3531 Maybank Hwy, Johns Island, SC 29455",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.85,
+      "badge": null
+    },
+    {
       "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
       "start": "2027-01-07T10:00:00-05:00",
       "end": "2027-01-07T11:00:00-05:00",
@@ -6197,6 +6206,29 @@
       "badge": null
     },
     {
+      "title": "Winter Folktales",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18329526",
+      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
+      "address": "",
+      "description": "WANDO LIBRARY- Warm your heart with some winter folktales and a craft. All ages. Under 6 with an adult. Audience: Kids & Families Category: After School, Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
+      "badge": null
+    },
+    {
       "title": "Family Storytime at Keith Summey North Charleston",
       "start": "2027-01-02T11:00:00-05:00",
       "end": "2027-01-02T12:00:00-05:00",
@@ -6260,26 +6292,6 @@
       "indoor": true,
       "register": false,
       "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "Tandem Kayaking",
-      "start": "2026-12-26T13:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/tandem-kayaking-02052fd5",
-      "venue": "Kiawah Island Golf Resort, Kiawah Island, SC",
-      "address": "",
-      "description": "This tour offers a chance to view wildlife and enjoy Kiawah\u2019s pristine salt marshes. Bring the whole family and experience this unique coastal habitat. Categories: Attractions",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.65,
       "badge": null
     },
     {
@@ -6399,26 +6411,6 @@
       "badge": null
     },
     {
-      "title": "Adoption Event at Dorchester Petsmart",
-      "start": "2026-12-26T11:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/adoption-event-at-dorchester-petsmart-87503e12",
-      "venue": "PetSmart \u2013 Dorchester Road, North Charleston, SC",
-      "address": "",
-      "description": "Join us at Dorchester PetSmart for an adoption event! We\u2019ll have adorable, adoptable dogs onsite who are ready to meet their forever families. Categories: Community",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "Family fun",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
-      "badge": null
-    },
-    {
       "title": "How-To Tuesday at St. Paul's/Hollywood Library",
       "start": "2027-01-12T16:00:00-05:00",
       "end": "2027-01-12T17:00:00-05:00",
@@ -6488,30 +6480,6 @@
       "badge": null
     },
     {
-      "title": "Pok\u00e9mon Trading Day",
-      "start": "2027-01-09T13:00:00-05:00",
-      "end": "2027-01-09T14:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18196153",
-      "venue": "John's Island, John's Island Library",
-      "address": "",
-      "description": "Meet other Pok\u00e9mon Trainers, show off your favorites, compare/trade cards, and maybe even battle! Audience: Kids & Families, Teens Category: Games/Activities",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families",
-        "Teens"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 5,
-      "indoor": true,
-      "register": false,
-      "score": 0.85,
-      "badge": null
-    },
-    {
       "title": "GiGi's Playhouse Kids Club",
       "start": "2026-12-26T13:00:00-05:00",
       "end": null,
@@ -6529,26 +6497,6 @@
       "indoor": false,
       "register": false,
       "score": 0.57,
-      "badge": null
-    },
-    {
-      "title": "Gullaxy: Gullah Metaverse 1.0",
-      "start": "2026-12-26T14:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/gullaxy-gullah-metaverse-1-0-23e1ed97",
-      "venue": "Hanahan, Hanahan",
-      "address": "",
-      "description": "COSPLAY. ENTERTAINMENT. COMPETITIONS. NATURE. EXPLORATION. GULLAH METAVERSE PROVIDED BY QUAPONDA TRIBE\u00a9 BECOME LIVING HISTORY TOGETHER! Categories: Arts",
-      "price_text": "$5 \u2013 $10",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 5.0,
-      "drive_minutes": 40,
-      "indoor": false,
-      "register": false,
-      "score": 0.53,
       "badge": null
     },
     {
@@ -7062,6 +7010,29 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "After-School Art for Kids: Winter Trees",
+      "start": "2027-01-14T15:15:00-05:00",
+      "end": "2027-01-14T16:15:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18039520",
+      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
+      "address": "",
+      "description": "Use a variety of materials and artistic techniques to create a stunning work of art! Audience: Kids & Families",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
