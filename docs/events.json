@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T06:38:48.637643-05:00",
+  "generated": "2026-12-28T17:32:40.797684-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -199,7 +199,7 @@
     {
       "source": "North Charleston Coliseum & PAC",
       "count": 0,
-      "note": "error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.northcharlestoncoliseumpac.com/events/calendar/2027/1?v=2&detail_p"
+      "note": "error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.northcharlestoncoliseumpac.com/events/calendar/2026/12?v=2&detail_"
     },
     {
       "source": "Charleston Gaillard Center",
@@ -218,7 +218,7 @@
     },
     {
       "source": "Pour House",
-      "count": 92,
+      "count": 94,
       "note": "ok via tribe_api"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 277,
+      "count": 304,
       "note": "ok"
     },
     {
@@ -949,6 +949,26 @@
       "badge": null
     },
     {
+      "title": "The Headstrings Collective \u2013 Monday Muse",
+      "start": "2027-01-04T18:30:00-05:00",
+      "end": "2027-01-04T21:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonpourhouse.com/event/the-headstrings-collective-monday-muse-8-2026-09-14-2-2-2026-10-26/2027-01-04/",
+      "venue": "",
+      "address": "",
+      "description": "The Headstrings Duo Monday Muse (feat. Scott Baston & Bill Jarrett) Charleston Pour House | Deck Stage 5pm doors /6:00pm shows 2 x sets The Headstrings Collective The Headstrings Collective is the latest creative project from longtime friends and collaborators Scott Baston and Bill Jarrett. Known for their years together in the beloved Southern jam band Moonshine Still (1996\u20132007) and later in St. Francis, Scott and Bill have spent decades weaving soulful songs and sharing stages with an array of incredible musicians across the country. With The Headstrings Collective, they bring that same spi",
+      "price_text": "FREE",
+      "source": "Pour House",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.65,
+      "badge": null
+    },
+    {
       "title": "54 Bicycles",
       "start": "2027-01-08T21:00:00-05:00",
       "end": "2027-01-08T23:59:00-05:00",
@@ -986,6 +1006,26 @@
       "indoor": false,
       "register": false,
       "score": 0.69,
+      "badge": null
+    },
+    {
+      "title": "The Headstrings Collective \u2013 Monday Muse",
+      "start": "2027-01-11T18:30:00-05:00",
+      "end": "2027-01-11T21:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonpourhouse.com/event/the-headstrings-collective-monday-muse-8-2026-09-14-2-2-2026-10-26/2027-01-11/",
+      "venue": "",
+      "address": "",
+      "description": "The Headstrings Duo Monday Muse (feat. Scott Baston & Bill Jarrett) Monday, December 21, 2026 Charleston Pour House | Deck Stage 5pm doors /6:00pm shows 2 x sets The Headstrings Collective The Headstrings Collective is the latest creative project from longtime friends and collaborators Scott Baston and Bill Jarrett. Known for their years together in the beloved Southern jam band Moonshine Still (1996\u20132007) and later in St. Francis, Scott and Bill have spent decades weaving soulful songs and sharing stages with an array of incredible musicians across the country. With The Headstrings Collective",
+      "price_text": "FREE",
+      "source": "Pour House",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.65,
       "badge": null
     },
     {
@@ -2554,26 +2594,6 @@
       "badge": "Resort guests \u2014 check access"
     },
     {
-      "title": "Kanika Moore & The Brown Eyed Bois",
-      "start": "2026-12-29T18:00:00-05:00",
-      "end": "2026-12-29T21:00:00-05:00",
-      "all_day": false,
-      "url": "https://charlestonpourhouse.com/event/kanika-moore-the-brown-eyed-bois-8/2026-12-29/",
-      "venue": "Charleston Pour House \u2013 Deck Stage",
-      "address": "1977 Maybank Hwy, Charleston",
-      "description": "Kanika Moore & The Brown Eyed Bois featuring Sean Bing (Doom Flamingo, Runaway Gin, Psycodelics) Noah Jones (Psycodelics, Little Bird) James Rubush (Psycodelics, Whut?, Little Bird ) with special guest Ben Mossman (Bass) (Little Bird, Wolf Mask, Lureto) Deck Stage 5pm doors/6pm shows 2x sets $10 @ the door *By purchasing a ticket, you agree to receive emails from ARTIST and PROMOTER. * Show is for all ages. Attendees under 18 must be accompanied by a parent. Attendees under 21 will be subject to a $5 surcharge. The surcharge must be paid in cash at the door on the day of the event.",
-      "price_text": "$10",
-      "source": "Pour House",
-      "category": "Family fun",
-      "ages": null,
-      "price": 10.0,
-      "drive_minutes": 10,
-      "indoor": false,
-      "register": false,
-      "score": 0.51,
-      "badge": null
-    },
-    {
       "title": "Repair Caf\u00e9 Charleston \u2014 FREE Community Repair Event",
       "start": "2027-02-06T10:00:00-05:00",
       "end": "2027-02-06T14:00:00-05:00",
@@ -2671,6 +2691,26 @@
       "indoor": true,
       "register": false,
       "score": 0.5,
+      "badge": null
+    },
+    {
+      "title": "The Brown Eyed Bois",
+      "start": "2026-12-29T18:00:00-05:00",
+      "end": "2026-12-29T21:00:00-05:00",
+      "all_day": false,
+      "url": "https://charlestonpourhouse.com/event/kanika-moore-the-brown-eyed-bois-8-2026-12-29/",
+      "venue": "Charleston Pour House \u2013 Deck Stage",
+      "address": "1977 Maybank Hwy, Charleston",
+      "description": "The Brown Eyed Bois featuring Sean Bing (Doom Flamingo, Runaway Gin, Psycodelics) Noah Jones (Psycodelics, Little Bird) James Rubush (Psycodelics, Whut?, Little Bird ) with special guest Dan Chicaro (Restless Natives) Deck Stage 5pm doors/6pm shows 2x sets $10 @ the door *By purchasing a ticket, you agree to receive emails from ARTIST and PROMOTER. * Show is for all ages. Attendees under 18 must be accompanied by a parent. Attendees under 21 will be subject to a $5 surcharge. The surcharge must be paid in cash at the door on the day of the event.",
+      "price_text": "$10",
+      "source": "Pour House",
+      "category": "Family fun",
+      "ages": null,
+      "price": 10.0,
+      "drive_minutes": 10,
+      "indoor": false,
+      "register": false,
+      "score": 0.51,
       "badge": null
     },
     {
@@ -2954,26 +2994,6 @@
       "badge": null
     },
     {
-      "title": "Early Connections (birth-3)",
-      "start": "2027-01-01T10:00:00-05:00",
-      "end": "2027-01-01T11:00:00-05:00",
-      "all_day": false,
-      "url": "https://explorecml.org/events/early-connections-3-680/",
-      "venue": "Children's Museum of the Lowcountry",
-      "address": "Downtown",
-      "description": "Our youngest visitors (ages birth \u00e2\u0080\u0093 3 years) and their grown-ups are invited to join us for special programming each week designed to strengthen connections between the child and grown-up by developing rituals, modeling attunement, and promoting self-regulation skills. Still not sure what Early Connections is? Check out the video below! This program is FREE with CML Membership or admission. No pre-registration is required. Please let the Front Desk know you are here for Early Connections when yo",
-      "price_text": "$0",
-      "source": "Lowcountry Little Ones",
-      "category": "Family fun",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.51,
-      "badge": null
-    },
-    {
       "title": "KSNC Kids Cinema Club",
       "start": "2026-12-30T15:30:00-05:00",
       "end": "2026-12-30T16:45:00-05:00",
@@ -3117,6 +3137,29 @@
       "badge": null
     },
     {
+      "title": "Sensory Storytime at Wando (All ages with adult)",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18328490",
+      "venue": "Wando Mount Pleasant",
+      "address": "Mount Pleasant",
+      "description": "Date: Saturday, January 2, 2027 Time: 11:00am - 12:00pm Location: Wando Mount Pleasant Branch: Wando Mount Pleasant WANDO LIBRARY - Sensory Storytime is geared toward, but not restricted to children ages 3-7 who are neurodivergent. If you have any questions about this program's potential sensory triggers or would like to request a personal tour up to one week before the event, email WMTP-ChildrensServices@ccpl.org. All ages with adult.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        7
+      ],
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.66,
+      "badge": null
+    },
+    {
       "title": "Full STEAM Ahead (5-8)",
       "start": "2026-12-31T13:00:00-05:00",
       "end": "2026-12-31T14:00:00-05:00",
@@ -3134,6 +3177,26 @@
       "indoor": true,
       "register": false,
       "score": 0.48,
+      "badge": null
+    },
+    {
+      "title": "Full STEAM Ahead (5-8)",
+      "start": "2027-01-03T13:00:00-05:00",
+      "end": "2027-01-03T14:00:00-05:00",
+      "all_day": false,
+      "url": "https://explorecml.org/events/full-steam-ahead-sun/",
+      "venue": "Children's Museum of the Lowcountry",
+      "address": "Downtown",
+      "description": "Children are invited to explore STEM (science, technology, engineering, and math) concepts through Art! Children use both their creativity and analytical skills to tackle STEAM projects. From painting with robots, to building bugs that dance, to creating art through chemical reactions, this program provides engaging enrichment activities. This class is FREE with CML Membership or Admission. No pre-registration is required.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.81,
       "badge": null
     },
     {
@@ -3294,29 +3357,29 @@
       "badge": null
     },
     {
-      "title": "Sensory Storytime at Wando (All ages with adult)",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T12:00:00-05:00",
+      "title": "Amazing Animal Stories",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
       "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18328490",
-      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
+      "url": "https://ccplsc.libcal.com/event/17533908",
+      "venue": "Mt. Pleasant - Community Room, Mt. Pleasant Library",
       "address": "",
-      "description": "WANDO LIBRARY - Sensory Storytime is geared toward, but not restricted to children ages 3-7 who are neurodivergent. If you have any questions about this program's potential sensory triggers or would like to request a personal tour up to one week before the event, email WMTP-ChildrensServices@ccpl.org. All ages with adult. Audience: Kids & Families Category: Storytimes",
+      "description": "Each month, meet a new creature through the pages of a book! Hear an amazing tale about an animal's unique adaptations, an incredible wildlife rescue, or inspiring conservation efforts. Then enjoy an activity to help you about the species. This month: Where there's a Whale, There's a Way. Designed for ages 5-11. Audience: Kids & Families Category: Gardening/Outdoors/Nature",
       "price_text": "Free",
       "source": "Charleston County Library",
       "audiences": [
         "Kids & Families"
       ],
-      "category": "Library & storytime",
+      "category": "Animals & nature",
       "ages": [
-        3,
-        7
+        5,
+        11
       ],
       "price": 0.0,
       "drive_minutes": 35,
       "indoor": true,
       "register": false,
-      "score": 0.66,
+      "score": 0.6,
       "badge": null
     },
     {
@@ -3604,29 +3667,6 @@
     },
     {
       "title": "Full STEAM Ahead (ages 5-8)",
-      "start": "2027-01-03T13:00:00-05:00",
-      "end": "2027-01-03T14:00:00-05:00",
-      "all_day": false,
-      "url": "https://kiddingaroundcharleston.com/events/full-steam-ahead-ages-5-8",
-      "venue": "Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC, 29403, United States",
-      "address": "",
-      "description": "Children explore STEM concepts through art! Kids use creativity and analytical skills on STEAM projects, from painting with robots to building bugs that dance to creating art through chemical reactions. No pre-registration required. Cost: Free with CML membership or museum admission. Location: Children's Museum of the Lowcountry, 25 Ann St, Charleston, SC 29403",
-      "price_text": "",
-      "source": "Kidding Around Charleston",
-      "category": "STEAM & crafts",
-      "ages": [
-        5,
-        8
-      ],
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.8,
-      "badge": null
-    },
-    {
-      "title": "Full STEAM Ahead (ages 5-8)",
       "start": "2027-01-07T13:00:00-05:00",
       "end": "2027-01-07T14:00:00-05:00",
       "all_day": false,
@@ -3827,6 +3867,29 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Yoga for Kids",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310470",
+      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "address": "",
+      "description": "Yoga for Kids blends playful activities, storytelling, and yoga poses to nurture physical fitness, mindfulness, and creativity in a supportive environment. These sessions are tailored for kids and families with a selection of yoga mats available for use on a first come, first serve basis. Audience: Kids & Families Category: Health/Wellness",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -4157,6 +4220,26 @@
       "register": false,
       "score": 0.5,
       "badge": "Resort guests \u2014 check access"
+    },
+    {
+      "title": "Family Storytime at Keith Summey North Charleston",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18310327",
+      "venue": "Keith Summey North Charleston",
+      "address": "North Charleston",
+      "description": "Date: Saturday, January 2, 2027 Time: 11:00am - 12:00pm Location: Keith Summey North Charleston Branch: Keith Summey North Charleston Read, talk, sing, write, and play your way to early literacy excellence at our interactive Storytime! Ages birth-5 with a caregiver.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.66,
+      "badge": null
     },
     {
       "title": "Family Craft: 2027 Mood Board Making",
@@ -4804,29 +4887,6 @@
     },
     {
       "title": "Rookie",
-      "start": "2026-12-28T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/rookie-cc315edd",
-      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
-      "address": "",
-      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
-      "price_text": "$35",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": [
-        7,
-        11
-      ],
-      "price": 35.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
-      "badge": null
-    },
-    {
-      "title": "Rookie",
       "start": "2026-12-29T16:00:00-05:00",
       "end": null,
       "all_day": false,
@@ -5141,26 +5201,6 @@
     },
     {
       "title": "Solo Art Exhibit - Christine D. Johnson",
-      "start": "2026-12-28T09:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/solo-art-exhibit-christine-d-johnson-5ccb2eca",
-      "venue": "James Island Town Hall Lobby, Charleston, SC",
-      "address": "",
-      "description": "Christine D. Johnson, 2026 TEDxCharleston artist, author, and wellness workshop creator, presents a captivating solo exhibition featuring her mixed media paintings, collages, and poetry that explore\u2026 Categories: Arts",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 15,
-      "indoor": false,
-      "register": false,
-      "score": 0.54,
-      "badge": null
-    },
-    {
-      "title": "Solo Art Exhibit - Christine D. Johnson",
       "start": "2026-12-29T09:00:00-05:00",
       "end": null,
       "all_day": false,
@@ -5205,6 +5245,26 @@
       "end": null,
       "all_day": false,
       "url": "https://6amcity.com/sc/charleston/events/solo-art-exhibit-christine-d-johnson-da0b5142",
+      "venue": "James Island Town Hall Lobby, Charleston, SC",
+      "address": "",
+      "description": "Christine D. Johnson, 2026 TEDxCharleston artist, author, and wellness workshop creator, presents a captivating solo exhibition featuring her mixed media paintings, collages, and poetry that explore\u2026 Categories: Arts",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 15,
+      "indoor": false,
+      "register": false,
+      "score": 0.54,
+      "badge": null
+    },
+    {
+      "title": "Solo Art Exhibit - Christine D. Johnson",
+      "start": "2026-12-31T09:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/solo-art-exhibit-christine-d-johnson-e4b5bf66",
       "venue": "James Island Town Hall Lobby, Charleston, SC",
       "address": "",
       "description": "Christine D. Johnson, 2026 TEDxCharleston artist, author, and wellness workshop creator, presents a captivating solo exhibition featuring her mixed media paintings, collages, and poetry that explore\u2026 Categories: Arts",
@@ -5302,26 +5362,6 @@
       "badge": null
     },
     {
-      "title": "Bird Walk at the Sanctuary",
-      "start": "2026-12-30T15:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/bird-walk-at-the-sanctuary-f5a3b258",
-      "venue": "Sanctuary Hotel, Kiawah Island, SC",
-      "address": "",
-      "description": "Join a naturalist for a leisurely one-hour bird walk near the grounds of The Sanctuary. With binoculars provided, explore Kiawah\u2019s diverse birdlife\u2014from birds of prey to songbirds, finches\u2026 Categories: Attractions",
-      "price_text": "$25",
-      "source": "CHS Today",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 25.0,
-      "drive_minutes": 20,
-      "indoor": false,
-      "register": false,
-      "score": 0.52,
-      "badge": null
-    },
-    {
       "title": "Nature Rx: Forest Bathing Fridays",
       "start": "2027-01-08T00:00:00-05:00",
       "end": null,
@@ -5379,30 +5419,6 @@
       "indoor": false,
       "register": false,
       "score": 0.72,
-      "badge": null
-    },
-    {
-      "title": "American MahJongg at McClellanville",
-      "start": "2026-12-28T11:00:00-05:00",
-      "end": "2026-12-28T13:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17862415",
-      "venue": "McClellanville, McClellanville Library",
-      "address": "",
-      "description": "Play American Mahjongg in a fun, social setting. This popular variation features the Charleston tile exchange and uses the official yearly Mahjongg card. Audience: *All Ages, Adults Category: Games/Activities",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "*All Ages",
-        "Adults"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 25,
-      "indoor": true,
-      "register": false,
-      "score": 0.46,
       "badge": null
     },
     {
@@ -5724,14 +5740,40 @@
       "badge": null
     },
     {
-      "title": "Family Storytime at Keith Summey North Charleston",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T12:00:00-05:00",
+      "title": "Preschool Storytime at Baxter-Patrick James Island (ages 3-5)",
+      "start": "2027-01-14T10:00:00-05:00",
+      "end": "2027-01-14T11:00:00-05:00",
       "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18310327",
-      "venue": "Keith Summey North Charleston, Keith Summey North Charleston Library",
+      "url": "https://ccplsc.libcal.com/event/17727289",
+      "venue": "Baxter-Patrick James Island - Combined Community Rooms, Baxter-Patrick James Island Library",
       "address": "",
-      "description": "Read, talk, sing, write, and play your way to early literacy excellence at our interactive Storytime! Ages birth-5 with a caregiver. Audience: Kids & Families Category: Storytimes",
+      "description": "Join us for a storytime designed to promote school readiness and success as we share stories, songs, rhymes, and more. Audience: Kids & Families Category: Family Literacy, Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": [
+        3,
+        5
+      ],
+      "price": 0.0,
+      "drive_minutes": 15,
+      "indoor": true,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Winter Folktales",
+      "start": "2027-01-14T15:30:00-05:00",
+      "end": "2027-01-14T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18329526",
+      "venue": "Wando Mount Pleasant, Wando Mount Pleasant Library",
+      "address": "",
+      "description": "WANDO LIBRARY- Warm your heart with some winter folktales and a craft. All ages. Under 6 with an adult. Audience: Kids & Families Category: After School, Family Literacy, Storytimes",
       "price_text": "Free",
       "source": "Charleston County Library",
       "audiences": [
@@ -5743,7 +5785,7 @@
       "drive_minutes": 35,
       "indoor": true,
       "register": false,
-      "score": 0.66,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -6193,6 +6235,29 @@
       "badge": null
     },
     {
+      "title": "Family Storytime",
+      "start": "2027-01-14T11:00:00-05:00",
+      "end": "2027-01-14T12:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18198597",
+      "venue": "John's Island, John's Island Library",
+      "address": "",
+      "description": "Join us for stories, songs, rhymes, movement, and fun. Space may be limited. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "Family Friendly Sundays at Cannon Distillery",
       "start": "2027-01-03T12:00:00-05:00",
       "end": "2027-01-03T16:00:00-05:00",
@@ -6365,23 +6430,26 @@
       "badge": null
     },
     {
-      "title": "NYE Celebration w/Dan's Tramp Stamp",
-      "start": "2026-12-31T18:00:00-05:00",
-      "end": "2026-12-31T18:00:00-05:00",
+      "title": "After-School Art for Kids: Winter Trees",
+      "start": "2027-01-14T15:15:00-05:00",
+      "end": "2027-01-14T16:15:00-05:00",
       "all_day": false,
-      "url": "https://www.facebook.com/TheWashoutFolly",
-      "venue": "The Washout, 41 Center St, Folly Beach, SC",
+      "url": "https://ccplsc.libcal.com/event/18039520",
+      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
       "address": "",
-      "description": "Every Wednesday 6-9pm Every Saturday 8-11pm 12/19: Carolina Kingsnakes 12/31: NYE Celebration w/Dan's Tramp Stamp",
-      "price_text": "",
-      "source": "Holy City Sinner",
-      "category": "Animals & nature",
+      "description": "Use a variety of materials and artistic techniques to create a stunning work of art! Audience: Kids & Families",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
       "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
       "register": false,
-      "score": 0.52,
+      "score": 0.53,
       "badge": null
     },
     {
@@ -6489,26 +6557,6 @@
       "badge": null
     },
     {
-      "title": "Science Hill Girls Varsity Basketball @ First Baptist School",
-      "start": "2026-12-28T16:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/science-hill-girls-varsity-basketball-first-baptist-school-27fdaea5",
-      "venue": "First Baptist School, Charleston, SC",
-      "address": "",
-      "description": "When: Monday, December 28 \u00b7 4:30 p.m. Categories: Sports & Leisure",
-      "price_text": "See details",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.52,
-      "badge": null
-    },
-    {
       "title": "Mini Golf",
       "start": "2026-12-30T17:00:00-05:00",
       "end": null,
@@ -6567,6 +6615,26 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "The Hop Drop",
+      "start": "2026-12-31T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/the-hop-drop-3b8600ac",
+      "venue": "Frothy Beard Brewing Company, Charleston, SC",
+      "address": "",
+      "description": "A family friendly New Years Event! Categories: Community",
+      "price_text": "$7.18",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": 7.18,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.46,
       "badge": null
     },
     {
