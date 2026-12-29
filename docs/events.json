@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T02:15:01.974002-05:00",
+  "generated": "2026-12-29T12:19:16.513269-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -148,7 +148,7 @@
     },
     {
       "source": "Town of James Island",
-      "count": 56,
+      "count": 57,
       "note": "ok"
     },
     {
@@ -194,7 +194,7 @@
     {
       "source": "Town of Sullivan's Island",
       "count": 0,
-      "note": "tribe_api: ConnectTimeout; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
+      "note": "tribe_api: ConnectionError; ical: ConnectionError; jsonld: ConnectionError; discover: ConnectionError"
     },
     {
       "source": "North Charleston Coliseum & PAC",
@@ -253,7 +253,7 @@
     },
     {
       "source": "Charleston Animal Society",
-      "count": 3,
+      "count": 1,
       "note": "ok via tribe_api"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 303,
+      "count": 301,
       "note": "ok"
     },
     {
@@ -4523,26 +4523,6 @@
       "badge": null
     },
     {
-      "title": "PetSmart North Charleston Adoptions",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T15:00:00-05:00",
-      "all_day": false,
-      "url": "https://charlestonanimalsociety.org/event/petsmart-north-charleston-adoptions-2/",
-      "venue": "PetSmart North Charleston",
-      "address": "7620 Rivers Ave #120b, North Charleston, 29406",
-      "description": "Come out and meet some lovable, adoptable pets at PetSmart North Charleston on Saturday from 11 AM to 3PM! Whether you\u2019re looking to add a new furry friend to your family or simply want to support animal adoption, we\u2019d love to see you there.",
-      "price_text": "",
-      "source": "Charleston Animal Society",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.57,
-      "badge": null
-    },
-    {
       "title": "Smart Cents - Evenings",
       "start": "2027-01-04T18:30:00-05:00",
       "end": "2027-01-04T19:30:00-05:00",
@@ -4561,26 +4541,6 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
-      "badge": null
-    },
-    {
-      "title": "PetSmart Mount Pleasant Adoptions",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": "2027-01-02T15:00:00-05:00",
-      "all_day": false,
-      "url": "https://charlestonanimalsociety.org/event/petsmart-mount-pleasant-adoptions-2/",
-      "venue": "PetSmart Mount Pleasant",
-      "address": "676 Long Point Rd, Mt Pleasant, 29464",
-      "description": "Come out and meet some lovable, adoptable pets at PetSmart Mount Pleasant on Saturday from 11 AM to 3PM! Whether you\u2019re looking to add a new furry friend to your family or simply want to support animal adoption, we\u2019d love to see you there.",
-      "price_text": "",
-      "source": "Charleston Animal Society",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": null,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.57,
       "badge": null
     },
     {
@@ -5616,6 +5576,46 @@
       "badge": null
     },
     {
+      "title": "2027 Race the Landing 5K New Years Day Pajama Run -Recycle, Reuse and Renew",
+      "start": "2027-01-01T07:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/2027-race-the-landing-5k-new-years-day-pajama-run-recycle-reuse-and-renew-af91d80f",
+      "venue": "Charles Towne Landing State Historic Site, Charleston, SC",
+      "address": "",
+      "description": "Start off 2027 on the right foot with a 5K at Charles Towne Landing State Park. As you run or walk, enjoy the spectacular river, marsh views, and majestic oaks. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "2027 Race the Landing 5K New Years Day Pajama Run -Recycle, Reuse and Renew",
+      "start": "2027-01-01T09:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/2027-race-the-landing-5k-new-years-day-pajama-run-recycle-reuse-and-renew-ebc7157d",
+      "venue": "Charles Towne Landing State Historic Site, Charleston, SC",
+      "address": "",
+      "description": "Start off 2027 on the right foot with a 5K at Charles Towne Landing State Park. As you run or walk, enjoy the spectacular river, marsh views, and majestic oaks. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
       "title": "Building Bonanza",
       "start": "2027-01-11T15:30:00-05:00",
       "end": "2027-01-11T16:30:00-05:00",
@@ -5806,6 +5806,46 @@
       "badge": null
     },
     {
+      "title": "Corinne Letourneau",
+      "start": "2026-12-31T22:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/corinne-letourneau-01faa465",
+      "venue": "My Father's Moustache, Charleston, SC",
+      "address": "",
+      "description": "Originally from Hendersonville, North Carolina, Corinne has a diverse musical background, and has been teaching and performing professionally for over 20 years. Categories: Music",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Shows & movies",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
+      "title": "Bill Murray Polar Plunge",
+      "start": "2027-01-01T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/bill-murray-polar-plunge-ee44c637",
+      "venue": "Beachside at the Tides Hotel, Folly Beach, SC",
+      "address": "",
+      "description": "Event Details Time: 11am Thursday, January 1, 2027 | Beachside at the Tides Hotel We will pay homage to one of Charleston's funniest residents, Bill Murray! Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
       "title": "Animal Adventures: Arctic Animals",
       "start": "2027-01-12T15:30:00-05:00",
       "end": "2027-01-12T16:30:00-05:00",
@@ -5834,6 +5874,29 @@
       "end": "2027-01-08T11:30:00-05:00",
       "all_day": false,
       "url": "https://ccplsc.libcal.com/event/18193642",
+      "venue": "Village, Village Library",
+      "address": "",
+      "description": "Bond with your baby and introduce them to the wonders of storytime when you join us for simple stories, songs, rhymes, and fun. Audience: Kids & Families Category: Storytimes",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "Baby Storytime at Village",
+      "start": "2027-01-15T11:00:00-05:00",
+      "end": "2027-01-15T11:30:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18193643",
       "venue": "Village, Village Library",
       "address": "",
       "description": "Bond with your baby and introduce them to the wonders of storytime when you join us for simple stories, songs, rhymes, and fun. Audience: Kids & Families Category: Storytimes",
