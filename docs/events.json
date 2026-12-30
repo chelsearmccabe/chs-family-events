@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:03:37.469032-05:00",
+  "generated": "2026-12-30T18:40:51.446237-05:00",
   "sources": [
     {
       "source": "Manual picks",
@@ -58,8 +58,8 @@
     },
     {
       "source": "Visit Folly Beach",
-      "count": 1,
-      "note": "ok via jsonld"
+      "count": 0,
+      "note": "tribe_api: none; ical: none; jsonld: ReadTimeout; discover: ConnectionError"
     },
     {
       "source": "Daniel Island POA",
@@ -148,7 +148,7 @@
     },
     {
       "source": "Town of James Island",
-      "count": 58,
+      "count": 59,
       "note": "ok"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "source": "Town of Mount Pleasant",
-      "count": 14,
+      "count": 21,
       "note": "ok"
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "source": "Town of Summerville",
-      "count": 107,
+      "count": 110,
       "note": "ok"
     },
     {
@@ -199,7 +199,7 @@
     {
       "source": "North Charleston Coliseum & PAC",
       "count": 0,
-      "note": "error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.northcharlestoncoliseumpac.com/events/calendar/2027/1?v=2&detail_p"
+      "note": "error: HTTPError: 406 Client Error: Not Acceptable for url: https://www.northcharlestoncoliseumpac.com/events/calendar/2026/12?v=2&detail_"
     },
     {
       "source": "Charleston Gaillard Center",
@@ -253,7 +253,7 @@
     },
     {
       "source": "Charleston Animal Society",
-      "count": 9,
+      "count": 11,
       "note": "ok via tribe_api"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "source": "Charleston County Library",
-      "count": 298,
+      "count": 303,
       "note": "ok"
     },
     {
@@ -3320,6 +3320,29 @@
       "badge": null
     },
     {
+      "title": "Baby Storytime at Main at Morrison (ages 0-24 months)",
+      "start": "2027-01-04T09:30:00-05:00",
+      "end": "2027-01-04T10:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18203228",
+      "venue": "Main at Morrison - Second Floor Programming Room",
+      "address": "Downtown",
+      "description": "Date: Monday, January 4, 2027 Time: 9:30am - 10:00am Location: Main at Morrison - Second Floor Programming Room Branch: Main at Morrison Main Library - Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs, rhymes, a book and plenty of movement that's developmentally appropriate. Recommended for children ages 0- 24 months and their caregivers. Limited capacity, first come, first served.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Library & storytime",
+      "ages": [
+        0,
+        24
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "Setting a Patriot Table at Charles Towne Landing",
       "start": "2027-01-09T11:00:00-05:00",
       "end": "2027-01-09T12:00:00-05:00",
@@ -3514,6 +3537,29 @@
       "badge": "Resort guests \u2014 check access"
     },
     {
+      "title": "Baby Storytime at Dart Library (ages 0-24 months)",
+      "start": "2027-01-05T10:00:00-05:00",
+      "end": "2027-01-05T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18035475",
+      "venue": "John L. Dart - Community Room",
+      "address": "Downtown",
+      "description": "Date: Tuesday, January 5, 2027 Time: 10:00am - 11:00am Location: John L. Dart - Community Room Branch: John L. Dart Just for babies and their caregivers! Designed for meaningful one-on-one interaction between baby and caregiver with songs, rhymes, a book and plenty of movement that's developmentally appropriate. Recommended for children ages 0- 24 months and their caregivers.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Library & storytime",
+      "ages": [
+        0,
+        24
+      ],
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": true,
+      "register": false,
+      "score": 0.51,
+      "badge": null
+    },
+    {
       "title": "Amazing Animal Stories",
       "start": "2027-01-14T15:30:00-05:00",
       "end": "2027-01-14T16:30:00-05:00",
@@ -3537,6 +3583,26 @@
       "indoor": true,
       "register": false,
       "score": 0.6,
+      "badge": null
+    },
+    {
+      "title": "Paws For Reading",
+      "start": "2027-01-04T15:30:00-05:00",
+      "end": "2027-01-04T17:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/17409114",
+      "venue": "Hurd/St. Andrews - Community Room",
+      "address": "West Ashley",
+      "description": "Date: Monday, January 4, 2027 Time: 3:30pm - 5:00pm Location: Hurd/St. Andrews - Community Room Branch: Hurd/St. Andrews Build your literacy skills by reading out loud to a friendly STAR therapy dog. Bring a book from home or choose one at the library. For children in 2nd - 4th grade. Registration is required. Please call 843-766-2546 to register for a 15-minute session.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 20,
+      "indoor": false,
+      "register": true,
+      "score": 0.65,
       "badge": null
     },
     {
@@ -4293,26 +4359,26 @@
       "badge": null
     },
     {
-      "title": "Paws For Reading",
-      "start": "2027-01-04T15:30:00-05:00",
+      "title": "Green Thumbs",
+      "start": "2027-01-04T16:00:00-05:00",
       "end": "2027-01-04T17:00:00-05:00",
       "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/17409114",
-      "venue": "Hurd/St. Andrews - Community Room, Hurd/St. Andrews Library",
-      "address": "",
-      "description": "Build your literacy skills by reading out loud to a friendly STAR therapy dog. Bring a book from home or choose one at the library. For children in 2nd \u2013 4th grade. Registration is required. Please call 843-766-2546 to register for a 15-minute session. Audience: Kids & Families",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
+      "url": "https://ccplsc.libcal.com/event/18176607",
+      "venue": "Bees Ferry West Ashley",
+      "address": "West Ashley",
+      "description": "Date: Monday, January 4, 2027 Time: 4:00pm - 5:00pm Location: Bees Ferry West Ashley Branch: Bees Ferry West Ashley Join the Clemson Tri-County Master Gardeners to learn about nature! This program is geared to kids ages 5-11. Limited capacity, first come, first served.",
+      "price_text": "$0",
+      "source": "Lowcountry Little Ones",
+      "category": "Animals & nature",
+      "ages": [
+        5,
+        11
       ],
-      "category": "STEAM & crafts",
-      "ages": null,
       "price": 0.0,
-      "drive_minutes": 30,
-      "indoor": true,
-      "register": true,
-      "score": 0.56,
+      "drive_minutes": 20,
+      "indoor": false,
+      "register": false,
+      "score": 0.69,
       "badge": null
     },
     {
@@ -5054,6 +5120,30 @@
       "badge": null
     },
     {
+      "title": "Paws for Reading",
+      "start": "2027-01-09T10:00:00-05:00",
+      "end": "2027-01-09T11:00:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18360486",
+      "venue": "Poe/Sullivan's Island, Poe/Sullivan's Island Library",
+      "address": "",
+      "description": "Paws for Reading with Ginny, the STAR Therapy Dog! Read a book (or a story of your own) to a non-judgmental, tail-wagging friend! Audience: *All Ages, Kids & Families Category: Community Engagement, Early Literacy, Family Literacy",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "*All Ages",
+        "Kids & Families"
+      ],
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 40,
+      "indoor": true,
+      "register": false,
+      "score": 0.55,
+      "badge": null
+    },
+    {
       "title": "Movie Night in the Park (Peter Pan 1953)",
       "start": "2027-01-02T16:00:00-05:00",
       "end": "2027-01-02T18:30:00-05:00",
@@ -5091,55 +5181,6 @@
       "indoor": true,
       "register": false,
       "score": 0.54,
-      "badge": null
-    },
-    {
-      "title": "Green Thumbs",
-      "start": "2027-01-04T16:00:00-05:00",
-      "end": "2027-01-04T17:00:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18176607",
-      "venue": "Bees Ferry West Ashley, Bees Ferry West Ashley Library",
-      "address": "",
-      "description": "Join the Clemson Tri-County Master Gardeners to learn about nature! This program is geared to kids ages 5-11. Limited capacity, first come, first served. Audience: Kids & Families Category: After School, Gardening/Outdoors/Nature",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families"
-      ],
-      "category": "Animals & nature",
-      "ages": [
-        5,
-        11
-      ],
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": true,
-      "register": false,
-      "score": 0.69,
-      "badge": null
-    },
-    {
-      "title": "Rookie",
-      "start": "2026-12-30T16:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/rookie-3a621588",
-      "venue": "D1 Training - East Cooper, Mount Pleasant, SC",
-      "address": "",
-      "description": "D1 Rookie, designed for ages 7-11, creates the foundation for coordination and athleticism. Learning how to train, Rookies build confidence through proper running technique and body-weight exercises\u2026 Categories: Sports & Leisure",
-      "price_text": "$35",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": [
-        7,
-        11
-      ],
-      "price": 35.0,
-      "drive_minutes": 35,
-      "indoor": false,
-      "register": false,
-      "score": 0.45,
       "badge": null
     },
     {
@@ -5211,6 +5252,26 @@
       "badge": null
     },
     {
+      "title": "Fun & easy way to play more tennis (please read event description for details)",
+      "start": "2027-01-02T19:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/fun-and-easy-way-to-play-more-tennis-please-read-event-description-for-details-cdee0acf",
+      "venue": "",
+      "address": "",
+      "description": "We\u2019re still working to get more people into these Meetups, but our goal is to give PlayYourCourt members a few social tennis outings each week in addition to your practice sessions and Challenge\u2026 Categories: Sports & Leisure",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.54,
+      "badge": null
+    },
+    {
       "title": "Gator Walk",
       "start": "2027-01-01T10:00:00-05:00",
       "end": null,
@@ -5231,6 +5292,46 @@
       "badge": null
     },
     {
+      "title": "Children's Church",
+      "start": "2027-01-03T08:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/children-s-church-8e3147dd",
+      "venue": "All Saints Lutheran Church in Mt. Pleasant SC, Mt. Pleasant, SC",
+      "address": "",
+      "description": "This opportunity seeks to share the Gospel with children pre-K through 5th grade on the 1st and 3rd Sundays of each month, and will involve age-appropriate gospel-themed interactive learning and\u2026 Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
+      "title": "Children's Church",
+      "start": "2027-01-03T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/children-s-church-0eedfcb9",
+      "venue": "All Saints Lutheran Church in Mt. Pleasant SC, Mt. Pleasant, SC",
+      "address": "",
+      "description": "This opportunity seeks to share the Gospel with children pre-K through 5th grade on the 1st and 3rd Sundays of each month, and will involve age-appropriate gospel-themed interactive learning and\u2026 Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "Team Trivia",
       "start": "2026-12-30T19:00:00-05:00",
       "end": null,
@@ -5245,6 +5346,26 @@
       "ages": null,
       "price": 0.0,
       "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.58,
+      "badge": null
+    },
+    {
+      "title": "The Farm Snuggle Sanctuary at Flowertown Charm",
+      "start": "2027-01-02T16:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/the-farm-snuggle-sanctuary-at-flowertown-charm-d99f255b",
+      "venue": "Flowertown Charm, Summerville, SC",
+      "address": "",
+      "description": "The Farm Snuggle Sanctuary at Flowertown Charm offers an engaging Goat & Highland Cow Experience. Visitors can interact with and enjoy the delightful company of these gentle animals in a charming\u2026 Categories: Attractions",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 50,
       "indoor": false,
       "register": false,
       "score": 0.58,
@@ -5472,26 +5593,6 @@
     },
     {
       "title": "Solo Art Exhibit - Christine D. Johnson",
-      "start": "2026-12-30T09:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/solo-art-exhibit-christine-d-johnson-da0b5142",
-      "venue": "James Island Town Hall Lobby, Charleston, SC",
-      "address": "",
-      "description": "Christine D. Johnson, 2026 TEDxCharleston artist, author, and wellness workshop creator, presents a captivating solo exhibition featuring her mixed media paintings, collages, and poetry that explore\u2026 Categories: Arts",
-      "price_text": "Free",
-      "source": "CHS Today",
-      "category": "STEAM & crafts",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 15,
-      "indoor": false,
-      "register": false,
-      "score": 0.54,
-      "badge": null
-    },
-    {
-      "title": "Solo Art Exhibit - Christine D. Johnson",
       "start": "2026-12-31T09:00:00-05:00",
       "end": null,
       "all_day": false,
@@ -5548,6 +5649,26 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Macelyn Batten",
+      "start": "2027-01-02T22:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/macelyn-batten-d8e6725f",
+      "venue": "Frontier Lounge, Charleston, SC",
+      "address": "",
+      "description": "Macelyn Batten is a country artist rooted in storytelling, soul, and blues. Music has been a constant companion throughout her life\u2014a source of energy, purpose, and connection well before she ever\u2026 Categories: Music",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.62,
       "badge": null
     },
     {
@@ -5893,6 +6014,26 @@
       "badge": null
     },
     {
+      "title": "Sonic Muscle Car Meet",
+      "start": "2027-01-02T17:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/sonic-muscle-car-meet-89eab5a0",
+      "venue": "660 College Park Rd, Ladson, SC",
+      "address": "",
+      "description": "The Sonic Muscle Car Meet occurs every 1st and 3rd Saturday from 5 PM to 7 PM at 660 College Park Rd, Ladson, SC 29456. The event is hosted by Low Country Muscle Car. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 45,
+      "indoor": false,
+      "register": false,
+      "score": 0.47,
+      "badge": null
+    },
+    {
       "title": "Shamrock Shuffle",
       "start": "2027-03-13T07:00:00-05:00",
       "end": "2027-03-13T10:00:00-05:00",
@@ -6120,6 +6261,26 @@
       "badge": null
     },
     {
+      "title": "GiGi's Playhouse Teen Tastic",
+      "start": "2027-01-02T13:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/gigi-s-playhouse-teen-tastic-bb0d1c2f",
+      "venue": "1213 Remount Rd, North Charleston, SC",
+      "address": "",
+      "description": "* Teen Tastic: Focuses on building social skills with friends without Down syndrome by participating in team-based activities in a casual and fun setting. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "Family Storytime at Keith Summey North Charleston",
       "start": "2027-01-09T11:00:00-05:00",
       "end": "2027-01-09T12:00:00-05:00",
@@ -6177,6 +6338,46 @@
       "ages": null,
       "price": null,
       "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Eco-Explorers",
+      "start": "2027-01-01T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/eco-explorers-e8851a4d",
+      "venue": "Legar Waring House, Charleston, SC",
+      "address": "",
+      "description": "Embrace Your Creativity in Nature! Prepare to unleash your artistic side in the park as you discover the marvels of the natural world with Eco-Explorers! Categories: Attractions",
+      "price_text": "$3",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 3.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.58,
+      "badge": null
+    },
+    {
+      "title": "Tandem Kayaking",
+      "start": "2027-01-01T11:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/tandem-kayaking-8ce505a3",
+      "venue": "Mingo Point, Kiawah Island, SC",
+      "address": "",
+      "description": "This tour offers a chance to view wildlife and enjoy Kiawah\u2019s pristine salt marshes. Bring the whole family and experience this unique coastal habitat. Categories: Attractions",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 20,
       "indoor": false,
       "register": false,
       "score": 0.52,
@@ -6249,6 +6450,49 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "Frozen Film Showing",
+      "start": "2027-01-15T15:00:00-05:00",
+      "end": "2027-01-15T16:45:00-05:00",
+      "all_day": false,
+      "url": "https://ccplsc.libcal.com/event/18079341",
+      "venue": "John L. Dart - Community Room, John L. Dart Library",
+      "address": "",
+      "description": "Come and watch Disney's Frozen with us at the John L. Dart Library. Singing along, and wearing Frozen merch, is encouraged! Audience: Kids & Families Category: After School",
+      "price_text": "Free",
+      "source": "Charleston County Library",
+      "audiences": [
+        "Kids & Families"
+      ],
+      "category": "Shows & movies",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.63,
+      "badge": null
+    },
+    {
+      "title": "Mini Golf",
+      "start": "2026-12-30T17:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/mini-golf-85ad2f47",
+      "venue": "Night Heron Park, Kiawah Island, SC",
+      "address": "",
+      "description": "Join us for an evening of family fun at our Mini Golf Extravaganza! Putt your way through 9 dynamic holes with exciting challenges and obstacles. Categories: Kids & Family",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 20,
+      "indoor": false,
+      "register": false,
+      "score": 0.65,
       "badge": null
     },
     {
@@ -6410,6 +6654,26 @@
       "badge": null
     },
     {
+      "title": "Arcangel Nick & Animal West Coast Take Over",
+      "start": "2027-01-02T21:45:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/arcangel-nick-and-animal-west-coast-take-over-88136f58",
+      "venue": "Villa Cantina, Charleston, SC",
+      "address": "",
+      "description": "From Los Angeles to Charleston\u2014Arcangel Nick & Animal take over Villa Cantina January 2! With a huge TikTok following and parties across the Categories: Music",
+      "price_text": "$23.18",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 23.18,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.65,
+      "badge": null
+    },
+    {
       "title": "Saturday Drop-in: Winter Bookmarks",
       "start": "2027-01-09T09:00:00-05:00",
       "end": "2027-01-09T17:00:00-05:00",
@@ -6433,6 +6697,26 @@
       "badge": null
     },
     {
+      "title": "Gullaxy: Gullah Metaverse 1.0",
+      "start": "2027-01-02T14:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/gullaxy-gullah-metaverse-1-0-eb438788",
+      "venue": "Hanahan, Hanahan",
+      "address": "",
+      "description": "COSPLAY. ENTERTAINMENT. COMPETITIONS. NATURE. EXPLORATION. GULLAH METAVERSE PROVIDED BY QUAPONDA TRIBE\u00a9 BECOME LIVING HISTORY TOGETHER! Categories: Arts",
+      "price_text": "$5 \u2013 $10",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": 5.0,
+      "drive_minutes": 40,
+      "indoor": false,
+      "register": false,
+      "score": 0.53,
+      "badge": null
+    },
+    {
       "title": "Moxy's NYE Bash",
       "start": "2026-12-31T21:00:00-05:00",
       "end": null,
@@ -6450,6 +6734,26 @@
       "indoor": false,
       "register": false,
       "score": 0.46,
+      "badge": null
+    },
+    {
+      "title": "Rise & Shine: Sweet & Savory Brunch Baking",
+      "start": "2027-01-03T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/rise-and-shine-sweet-and-savory-brunch-baking-bc59ee9f",
+      "venue": "Chef's Collective, Charleston, SC",
+      "address": "",
+      "description": "Start the new year with the irresistible aroma of freshly baked pastries in this hands-on brunch baking workshop! Categories: Classes & Courses",
+      "price_text": "$138.38",
+      "source": "CHS Today",
+      "category": "STEAM & crafts",
+      "ages": null,
+      "price": 138.38,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.5,
       "badge": null
     },
     {
@@ -6539,26 +6843,6 @@
       "badge": null
     },
     {
-      "title": "Adult Ballet",
-      "start": "2026-12-30T17:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/adult-ballet-debc7af3",
-      "venue": "Get Move Breathe, Charleston, SC",
-      "address": "",
-      "description": "This isn\u2019t your childhood ballet class \u2014its a playful, feel-good ballet class for every body and any background. Categories: Arts",
-      "price_text": "$28",
-      "source": "CHS Today",
-      "category": "Shows & movies",
-      "ages": null,
-      "price": 28.0,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.47,
-      "badge": null
-    },
-    {
       "title": "First Day Hike - River Bluff Trail",
       "start": "2027-01-01T10:00:00-05:00",
       "end": null,
@@ -6596,6 +6880,26 @@
       "indoor": false,
       "register": false,
       "score": 0.52,
+      "badge": null
+    },
+    {
+      "title": "Page Turner's Book Club",
+      "start": "2027-01-02T15:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/page-turner-s-book-club-26b8a220",
+      "venue": "Cottageville Library, Cottageville, SC",
+      "address": "",
+      "description": "Join us every 1st Saturday of the month for Page Turner's Book Club and enjoy talking about our latest books. Categories: Arts",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": true,
+      "register": false,
+      "score": 0.54,
       "badge": null
     },
     {
@@ -6880,6 +7184,46 @@
       "badge": null
     },
     {
+      "title": "Learn Braille with Legos",
+      "start": "2027-01-13T15:30:00-05:00",
+      "end": "2027-01-13T16:30:00-05:00",
+      "all_day": false,
+      "url": "https://kiddingaroundcharleston.com/events/learn-braille-with-legos",
+      "venue": "John's Island Library, 3531 Maybank Hwy, Johns Island, SC, 29455, United States",
+      "address": "",
+      "description": "Learn a new language using Legos. Cost: Free. Location: John's Island Library, 3531 Maybank Hwy, Johns Island, SC 29455",
+      "price_text": "",
+      "source": "Kidding Around Charleston",
+      "category": "Library & storytime",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 5,
+      "indoor": true,
+      "register": false,
+      "score": 0.68,
+      "badge": null
+    },
+    {
+      "title": "Live Music by Tbd",
+      "start": "2027-01-03T00:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/live-music-by-tbd-dd933d28",
+      "venue": "The Commodore, Charleston, SC",
+      "address": "",
+      "description": "Live music on multiple dates at The Commodore in Charleston. The performer is still to be determined. Categories: Music",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Music & outdoor fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "BINGO Trivia - Try It Tuesday @ St. Paul's Hollywood Library",
       "start": "2027-01-12T16:00:00-05:00",
       "end": "2027-01-12T17:00:00-05:00",
@@ -6926,52 +7270,6 @@
       "badge": null
     },
     {
-      "title": "Youth: Foundations",
-      "start": "2027-01-02T09:30:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/youth-foundations-8a7bca6b",
-      "venue": "Ethos Sports Performance, Charleston, SC",
-      "address": "",
-      "description": "Ages 8-12 Learn the foundations of movement, coordination, balance, and acceleration Categories: Kids & Family",
-      "price_text": "Tickets",
-      "source": "CHS Today",
-      "category": "Family fun",
-      "ages": [
-        8,
-        12
-      ],
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.49,
-      "badge": null
-    },
-    {
-      "title": "Youth: Foundations",
-      "start": "2027-01-02T11:00:00-05:00",
-      "end": null,
-      "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/youth-foundations-c17873e9",
-      "venue": "Ethos Sports Performance, Charleston, SC",
-      "address": "",
-      "description": "Ages 8-12 Learn the foundations of movement, coordination, balance, and acceleration Categories: Kids & Family",
-      "price_text": "Tickets",
-      "source": "CHS Today",
-      "category": "Family fun",
-      "ages": [
-        8,
-        12
-      ],
-      "price": null,
-      "drive_minutes": 25,
-      "indoor": false,
-      "register": false,
-      "score": 0.49,
-      "badge": null
-    },
-    {
       "title": "After-School Art for Kids: Winter Trees",
       "start": "2027-01-14T15:15:00-05:00",
       "end": "2027-01-14T16:15:00-05:00",
@@ -6992,30 +7290,6 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
-      "badge": null
-    },
-    {
-      "title": "Learn Braille with Legos",
-      "start": "2027-01-13T15:30:00-05:00",
-      "end": "2027-01-13T16:30:00-05:00",
-      "all_day": false,
-      "url": "https://ccplsc.libcal.com/event/18190633",
-      "venue": "John's Island, John's Island Library",
-      "address": "",
-      "description": "Learn a new language using Legos. Audience: Kids & Families, Teens Category: Games/Activities",
-      "price_text": "Free",
-      "source": "Charleston County Library",
-      "audiences": [
-        "Kids & Families",
-        "Teens"
-      ],
-      "category": "Library & storytime",
-      "ages": null,
-      "price": 0.0,
-      "drive_minutes": 5,
-      "indoor": true,
-      "register": false,
-      "score": 0.68,
       "badge": null
     },
     {
@@ -7099,23 +7373,23 @@
       "badge": null
     },
     {
-      "title": "Mini Golf",
-      "start": "2026-12-30T17:00:00-05:00",
+      "title": "Toddler Time: 0-4 Years",
+      "start": "2027-01-03T11:00:00-05:00",
       "end": null,
       "all_day": false,
-      "url": "https://6amcity.com/sc/charleston/events/mini-golf-85ad2f47",
-      "venue": "Night Heron Park, Kiawah Island, SC",
+      "url": "https://6amcity.com/sc/charleston/events/toddler-time-0-4-years-eb8e893c",
+      "venue": "Bizzy Bee Indoor Play Center, North Charleston, SC",
       "address": "",
-      "description": "When: Wednesday, December 30 \u00b7 5\u20138 p.m. Categories: Kids & Family",
-      "price_text": "Free",
+      "description": "When: Sunday, January 3 \u00b7 11 a.m.\u20131 p.m. Categories: Kids & Family",
+      "price_text": "See details",
       "source": "CHS Today",
-      "category": "Animals & nature",
+      "category": "Family fun",
       "ages": null,
-      "price": 0.0,
-      "drive_minutes": 20,
-      "indoor": false,
+      "price": null,
+      "drive_minutes": 35,
+      "indoor": true,
       "register": false,
-      "score": 0.65,
+      "score": 0.45,
       "badge": null
     },
     {
@@ -7159,6 +7433,26 @@
       "badge": null
     },
     {
+      "title": "LifeGroups, All Ages",
+      "start": "2027-01-03T09:15:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/lifegroups-all-ages-80869d23",
+      "venue": "",
+      "address": "",
+      "description": "When: Sunday, January 3 \u00b7 9:15\u201310:15 a.m. Categories: Community",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.45,
+      "badge": null
+    },
+    {
       "title": "Mini Golf",
       "start": "2027-01-01T12:00:00-05:00",
       "end": null,
@@ -7176,6 +7470,46 @@
       "indoor": false,
       "register": false,
       "score": 0.65,
+      "badge": null
+    },
+    {
+      "title": "VYNL @ Republic Garden & Lounge",
+      "start": "2027-01-02T20:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/vynl-republic-garden-and-lounge-f60ad819",
+      "venue": "Republic Garden & Lounge",
+      "address": "",
+      "description": "When: Saturday, January 2 \u00b7 8\u201311 p.m. Categories: Attractions",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Animals & nature",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 30,
+      "indoor": false,
+      "register": false,
+      "score": 0.57,
+      "badge": null
+    },
+    {
+      "title": "Joe Fisher Band",
+      "start": "2027-01-02T21:30:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/joe-fisher-band-b54c7dd5",
+      "venue": "The Bounty Bar, Folly Beach, SC",
+      "address": "",
+      "description": "Music: 9:30pm | No Cover \u2693\ufe0e Joe Fisher Band Categories: Music",
+      "price_text": "Free",
+      "source": "CHS Today",
+      "category": "Music & outdoor fun",
+      "ages": null,
+      "price": 0.0,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.55,
       "badge": null
     },
     {
@@ -7197,6 +7531,26 @@
       "indoor": true,
       "register": false,
       "score": 0.53,
+      "badge": null
+    },
+    {
+      "title": "Angelo The Kid",
+      "start": "2027-01-02T21:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/angelo-the-kid-287cd641",
+      "venue": "Trio, Charleston, SC",
+      "address": "",
+      "description": "When: Saturday, January 2 \u00b7 9 p.m. Categories: Kids & Family",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Family fun",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 25,
+      "indoor": false,
+      "register": false,
+      "score": 0.52,
       "badge": null
     },
     {
@@ -7321,6 +7675,26 @@
       "indoor": false,
       "register": false,
       "score": 0.46,
+      "badge": null
+    },
+    {
+      "title": "sunday brunch farmers market",
+      "start": "2027-01-03T11:00:00-05:00",
+      "end": null,
+      "all_day": false,
+      "url": "https://6amcity.com/sc/charleston/events/sunday-brunch-farmers-market-6540da43",
+      "venue": "1977 Maybank Hwy, Charleston, SC",
+      "address": "",
+      "description": "Categories: Food & Drink",
+      "price_text": "See details",
+      "source": "CHS Today",
+      "category": "Markets",
+      "ages": null,
+      "price": null,
+      "drive_minutes": 10,
+      "indoor": false,
+      "register": false,
+      "score": 0.54,
       "badge": null
     },
     {
@@ -7641,26 +8015,6 @@
       "indoor": false,
       "register": false,
       "score": 0.45,
-      "badge": "Resort guests \u2014 check access"
-    },
-    {
-      "title": "Gator Walk",
-      "start": "2027-01-03T11:00:00-05:00",
-      "end": "2027-01-03T12:00:00-05:00",
-      "all_day": false,
-      "url": "https://kiawahresort.com/event/gator-walk-22/2027-01-03/",
-      "venue": "The Sanctuary",
-      "address": "1 Sanctuary Beach Drive, Kiawah Island, 29455",
-      "description": "",
-      "price_text": "$25",
-      "source": "Kiawah Island Resort",
-      "category": "Animals & nature",
-      "ages": null,
-      "price": 25.0,
-      "drive_minutes": 5,
-      "indoor": false,
-      "register": false,
-      "score": 0.58,
       "badge": "Resort guests \u2014 check access"
     },
     {
